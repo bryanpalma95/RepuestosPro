@@ -1,0 +1,274 @@
+{
+ "metadata": {
+  "block": 32,
+  "title": "Bujías, bobinas, bombas de agua, termostatos y sensores (NGK, NTK, Gates, Dolz)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques anteriores. Algunas fichas son de EE.UU. o México y dan solo la cilindrada; se dice en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "chevrolet",
+   "modelo": "cruze",
+   "categoria": "Bujias",
+   "años": [
+    2010,
+    2020
+   ],
+   "codigo": "ZFR6F-11",
+   "referencias": [
+    "ZFR6FIX-11",
+    "IFR7X7G",
+    "IFR6Z7G"
+   ],
+   "fuente": "NGK ZFR6F-11",
+   "url": "https://www.ngkpartfinder.co.uk/assets/Uploads/NGK_Spk_GP_Lowres-2021.pdf",
+   "aplicabilidad": "NGK Reino Unido: Cruze 1.8 F18D4 desde 07/09 ZFR6F-11 (iridio ZFR6FIX-11). Para el 1.4T LUJ, NGK lista IFR7X7G (Trax 1.4 LUJ y Cruze 1.4 2011-2016). El catálogo NGK de EE.UU. da IFR6Z7G para el Cruze 1.8 2011-2016"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "optra",
+   "categoria": "Bujias",
+   "años": [
+    2005,
+    2012
+   ],
+   "codigo": "BKR6E-11",
+   "referencias": [
+    "BKR6EIX-11"
+   ],
+   "fuente": "NGK BKR6E-11",
+   "url": "https://www.ngkpartfinder.co.uk/assets/Uploads/NGK_Spk_GP_Lowres-2021.pdf",
+   "aplicabilidad": "NGK Reino Unido: Lacetti (Optra) 1.6 F16D3 desde 01/05 (iridio BKR6EIX-11). También Aveo 1.4 F14D3"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "optra",
+   "categoria": "Bobina",
+   "años": [
+    2005,
+    2011
+   ],
+   "codigo": "U2062",
+   "referencias": [],
+   "fuente": "NGK U2062",
+   "url": "https://www.ngkpartfinder.co.uk/assets/Uploads/ngk_ignition_coils_2017.pdf",
+   "aplicabilidad": "NGK Reino Unido: Lacetti (Optra) 1.6 F16D3 2005-2011. También Lacetti 1.4 F14D3 y Nubira 1.6"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "optra",
+   "categoria": "Sensor Oxigeno",
+   "años": [
+    2005,
+    2011
+   ],
+   "codigo": "OZA629-W2",
+   "referencias": [],
+   "fuente": "NTK OZA629-W2",
+   "url": "https://www.ngkpartfinder.co.uk/assets/Uploads/NGK-Lambda-Sensors-Catalogue-2022.pdf",
+   "aplicabilidad": "NTK Reino Unido: Lacetti (Optra) 1.6 F16D3 01/05-12/11, sensor delantero de 4 cables"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "spark-gt",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "DCPR8E",
+   "referencias": [
+    "DCPR8EIX"
+   ],
+   "fuente": "NGK DCPR8E",
+   "url": "https://www.ngkpartfinder.co.uk/assets/Uploads/NGK_Spk_GP_Lowres-2021.pdf",
+   "aplicabilidad": "NGK Reino Unido: Spark (M300) 1.2 B12D1 desde 11/09 (iridio DCPR8EIX). También Spark 1.0 B10D1 y Aveo 1.2 B12D1",
+   "motorContiene": "B12D1"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "spark-gt",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "O271",
+   "referencias": [
+    "96416294"
+   ],
+   "fuente": "Dolz O271",
+   "url": "https://www.idolz.com/fichas-producto/O271.pdf",
+   "aplicabilidad": "Dolz: Spark (M300) 1.2 B12D1 desde 03/2010. También Aveo T200/T250 1.2 B12D1 y 1.4 F14D4",
+   "motorContiene": "B12D1"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "elantra",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "SILZKR7B11",
+   "referencias": [],
+   "fuente": "NGK SILZKR7B11",
+   "url": "https://ngksparkplugs.com/en/media-vault/attachment/2019-digital-automotive-spark-plug-catalog_opt_secured",
+   "aplicabilidad": "NGK EE.UU.: Elantra 2.0 2014-2015 (sin código de motor). También Tucson 2.0, Kia Forte (Cerato) 2.0 y Soul 2.0"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "tucson",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "SILZKR7B11",
+   "referencias": [],
+   "fuente": "NGK SILZKR7B11",
+   "url": "https://ngksparkplugs.com/en/media-vault/attachment/2019-digital-automotive-spark-plug-catalog_opt_secured",
+   "aplicabilidad": "NGK EE.UU.: Tucson 2.0 2014-2017 (sin código de motor). También Elantra 2.0 y Kia Forte (Cerato) 2.0"
+  },
+  {
+   "marca": "kia",
+   "modelo": "cerato",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "SILZKR7B11",
+   "referencias": [],
+   "fuente": "NGK SILZKR7B11",
+   "url": "https://ngksparkplugs.com/en/media-vault/attachment/2019-digital-automotive-spark-plug-catalog_opt_secured",
+   "aplicabilidad": "NGK EE.UU.: Kia Forte (Cerato) 2.0 2014-2017 (sin código de motor). También Hyundai Elantra y Tucson 2.0"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "elantra",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "34801",
+   "referencias": [],
+   "fuente": "Gates 34801",
+   "url": "https://navigates.gates.com/emea/wordpresscontent/gates/mex/2019/09/Nuevos-productos_Bolet%C3%ADn_MEX0719.pdf",
+   "aplicabilidad": "Gates México: Elantra 2.0 2014-2018, 192 °C con sello (sin código de motor). También Tucson 2.0, Kia Forte (Cerato) y Soul 2.0"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "tucson",
+   "categoria": "Termostato",
+   "años": [
+    2016,
+    2018
+   ],
+   "codigo": "34801",
+   "referencias": [],
+   "fuente": "Gates 34801",
+   "url": "https://navigates.gates.com/emea/wordpresscontent/gates/mex/2019/09/Nuevos-productos_Bolet%C3%ADn_MEX0719.pdf",
+   "aplicabilidad": "Gates México: Tucson 2.0 2016-2018, 192 °C con sello (sin código de motor)"
+  },
+  {
+   "marca": "kia",
+   "modelo": "cerato",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "34801",
+   "referencias": [],
+   "fuente": "Gates 34801",
+   "url": "https://navigates.gates.com/emea/wordpresscontent/gates/mex/2019/09/Nuevos-productos_Bolet%C3%ADn_MEX0719.pdf",
+   "aplicabilidad": "Gates México: Kia Forte (Cerato) 2.0 2014-2018, 192 °C con sello (sin código de motor)"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "grand-i10",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2017
+   ],
+   "codigo": "34802",
+   "referencias": [],
+   "fuente": "Gates 34802",
+   "url": "https://navigates.gates.com/emea/wordpresscontent/gates/mex/2019/09/Nuevos-productos_Bolet%C3%ADn_MEX0719.pdf",
+   "aplicabilidad": "Gates México: Grand i10 1.2 2015-2017, 180 °C con sello (sin código de motor). También Accent 1.6 y Kia Rio 1.6"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "ILKAR7L11",
+   "referencias": [],
+   "fuente": "NGK ILKAR7L11",
+   "url": "https://ngksparkplugs.com/en/media-vault/attachment/2019-digital-automotive-spark-plug-catalog_opt_secured",
+   "aplicabilidad": "NGK EE.UU.: Mazda 3 2.0 2012-2016 y 2.5 2014-2016 (sin código de motor). También CX-5"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-5",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "ILKAR7L11",
+   "referencias": [],
+   "fuente": "NGK ILKAR7L11",
+   "url": "https://ngksparkplugs.com/en/media-vault/attachment/2019-digital-automotive-spark-plug-catalog_opt_secured",
+   "aplicabilidad": "NGK EE.UU.: CX-5 2.0 2013-2016 y 2.5 2014-2016 (sin código de motor). También Mazda 3"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-vitara",
+   "categoria": "Bujias",
+   "años": [
+    2009,
+    2012
+   ],
+   "codigo": "SILFR6A11",
+   "referencias": [],
+   "fuente": "NGK SILFR6A11",
+   "url": "https://ngksparkplugs.com/en/media-vault/attachment/2019-digital-automotive-spark-plug-catalog_opt_secured",
+   "aplicabilidad": "NGK EE.UU.: Grand Vitara 2.4 2009-2012 (sin código de motor); no sirve para el 1.6",
+   "motorContiene": "J24B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-nomade",
+   "categoria": "Bujias",
+   "años": [
+    2009,
+    2012
+   ],
+   "codigo": "SILFR6A11",
+   "referencias": [],
+   "fuente": "NGK SILFR6A11",
+   "url": "https://ngksparkplugs.com/en/media-vault/attachment/2019-digital-automotive-spark-plug-catalog_opt_secured",
+   "aplicabilidad": "NGK EE.UU.: Grand Vitara 2.4 2009-2012 (sin código de motor); no sirve para el 1.6",
+   "motorContiene": "J24B"
+  }
+ ],
+ "unresolved": [
+  "Catálogos probados: NGK Reino Unido y EE.UU., Gates México, Dolz, NTK, Denso Europa, Bosch India. La mayoría de buscadores oficiales (Bosch, Gates, SKF, Mahle, Denso) funcionan solo en un navegador real y no dejaron leer datos.",
+  "Cruze bobina: NGK da tres bobinas distintas para el 1.8 según el catálogo (U6035, U6053, U6041); no se aplica.",
+  "Denso sensores de oxígeno: filas agrupadas por varios modelos y cilindradas, sin posición; no se aplican.",
+  "Sail, Spark B10S1, Suzuki K10B/K12C/K14B/K15B, Toyota y Nissan HR16DE: sin dato oficial legible.",
+  "Dolz K101/K102 (bomba de agua D4CB): solo lista H-1 y Kia Sorento, no Porter ni Kia Frontier."
+ ]
+}
