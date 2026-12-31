@@ -1,0 +1,351 @@
+{
+ "metadata": {
+  "block": 29,
+  "title": "Mercedes-Benz: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-c",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2021
+   ],
+   "codigo": "P 50 119",
+   "referencias": [
+    "P 50 123"
+   ],
+   "fuente": "Brembo P 50 119",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-c-class-w205-c-200-205-042/000100551-1",
+   "aplicabilidad": "Clase C (W205) desde 12/13 (ficha C 200): P 50 119 sin paquete deportivo; P 50 123 con paquete deportivo AMG"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-c",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2021
+   ],
+   "codigo": "09.D526.13",
+   "referencias": [
+    "09.D527.23",
+    "09.D527.13",
+    "09.D528.13"
+   ],
+   "fuente": "Brembo 09.D526.13",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-c-class-w205-c-200-205-042/000100551-1",
+   "aplicabilidad": "Clase C (W205): 09.D526.13 (305 mm) sin paquete deportivo; 09.D527.23 (318 mm) con paquete deportivo; 09.D527.13 y 09.D528.13 según código de equipamiento"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-c",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "C 28 004",
+   "referencias": [
+    "A 274 094 01 04",
+    "A 274 094 02 04"
+   ],
+   "fuente": "MANN-FILTER C 28 004",
+   "url": "https://www.mann-filter.com/sg-en/catalog/search-results/product.html/c28004_mann-filter.html",
+   "aplicabilidad": "Clase C (205) M 274 03/14-08/18; la ficha no lista el M 264"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-c",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2021
+   ],
+   "codigo": "CUK 26 023",
+   "referencias": [
+    "A 205 835 00 47",
+    "A 205 835 01 47",
+    "A 205 835 27 00"
+   ],
+   "fuente": "MANN-FILTER CUK 26 023",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cuk26023_mann-filter.html",
+   "aplicabilidad": "Clase C (205) todos los motores desde 03/14, filtro de carbón activado. También GLC y Clase E"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "glc",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "P 50 159",
+   "referencias": [
+    "P 50 139"
+   ],
+   "fuente": "Brembo P 50 159",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-glc-x253-220-d-4-matic-253-915/000136130-1",
+   "aplicabilidad": "GLC (X253): P 50 159 sin paquete deportivo; P 50 139 con paquete deportivo AMG"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "glc",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "09.D529.13",
+   "referencias": [
+    "09.D528.13",
+    "09.D524.13"
+   ],
+   "fuente": "Brembo 09.D529.13",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-glc-x253-220-d-4-matic-253-915/000136130-1",
+   "aplicabilidad": "GLC (X253): 09.D529.13 (342 mm) freno estándar; 09.D528.13 código 801; 09.D524.13 (360 mm) con paquete deportivo"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "glc",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "C 28 004",
+   "referencias": [
+    "A 274 094 01 04",
+    "A 274 094 02 04"
+   ],
+   "fuente": "MANN-FILTER C 28 004",
+   "url": "https://www.mann-filter.com/sg-en/catalog/search-results/product.html/c28004_mann-filter.html",
+   "aplicabilidad": "GLC (253) M 274.920 08/15-04/19"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "glc",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "CUK 26 023",
+   "referencias": [
+    "A 205 835 00 47",
+    "A 205 835 01 47",
+    "A 205 835 27 00"
+   ],
+   "fuente": "MANN-FILTER CUK 26 023",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cuk26023_mann-filter.html",
+   "aplicabilidad": "GLC (253) todos los motores desde 11/15"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-a",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "P 50 146",
+   "referencias": [
+    "P 50 152"
+   ],
+   "fuente": "Brembo P 50 146",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-a-class-w177-a-200-177-087/000130594-1",
+   "aplicabilidad": "Clase A (W177) desde 03/18 (ficha A 200): P 50 146 sin paquete deportivo; P 50 152 con paquete deportivo"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-e",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2016,
+    2023
+   ],
+   "codigo": "P 50 124",
+   "referencias": [
+    "P 50 120"
+   ],
+   "fuente": "Brembo P 50 124",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mercedes-benz-e-class-w213-e-200-213-042/000118513-1",
+   "aplicabilidad": "Clase E (W213) desde 01/16 (ficha E 200): P 50 124 freno de 18\" sin paquete deportivo; P 50 120 con paquete deportivo"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-e",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2023
+   ],
+   "codigo": "09.D526.13",
+   "referencias": [
+    "09.D528.13",
+    "09.D529.23"
+   ],
+   "fuente": "Brembo 09.D526.13",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mercedes-benz-e-class-w213-e-200-213-042/000118513-1",
+   "aplicabilidad": "Clase E (W213): 09.D526.13 (305 mm) sin paquete deportivo; 09.D528.13 código 088; 09.D529.23 (342 mm) con paquete deportivo"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-e",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2023
+   ],
+   "codigo": "C 28 004",
+   "referencias": [
+    "A 274 094 01 04",
+    "A 274 094 02 04"
+   ],
+   "fuente": "MANN-FILTER C 28 004",
+   "url": "https://www.mann-filter.com/sg-en/catalog/search-results/product.html/c28004_mann-filter.html",
+   "aplicabilidad": "Clase E (213) M 274.920 desde 03/16 y M 264.920 desde 10/18"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "clase-e",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2023
+   ],
+   "codigo": "CUK 26 023",
+   "referencias": [
+    "A 205 835 00 47",
+    "A 205 835 01 47",
+    "A 205 835 27 00"
+   ],
+   "fuente": "MANN-FILTER CUK 26 023",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cuk26023_mann-filter.html",
+   "aplicabilidad": "Clase E (213) desde 03/16"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "gla",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "P 50 157",
+   "referencias": [
+    "P 50 152"
+   ],
+   "fuente": "Brembo P 50 157",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mercedes-benz-gla-h247-gla-200-247-787/000139652-1",
+   "aplicabilidad": "GLA (H247) desde 02/20: P 50 157 freno estándar; P 50 152 con paquete deportivo"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "gla",
+   "categoria": "Disco Del.",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "09.D985.11",
+   "referencias": [
+    "09.D986.11"
+   ],
+   "fuente": "Brembo 09.D985.11",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mercedes-benz-gla-h247-gla-200-247-787/000139652-1",
+   "aplicabilidad": "GLA (H247): 09.D985.11 (318 mm) freno estándar; 09.D986.11 (330 mm) con paquete AMG"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "sprinter",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "P 50 085",
+   "referencias": [],
+   "fuente": "Brembo P 50 085",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-sprinter-3-t-bus-b906-213-cdi-906-711-906-713/000057306-1",
+   "aplicabilidad": "Sprinter (906) 06/06-12/16 (ficha 213 CDI)"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "sprinter",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "09.9508.11",
+   "referencias": [],
+   "fuente": "Brembo 09.9508.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mercedes-benz-sprinter-3-t-bus-b906-213-cdi-906-711-906-713/000057306-1",
+   "aplicabilidad": "Sprinter (906), disco ventilado 300 mm (ficha 213 CDI)"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "sprinter",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "P 50 085",
+   "referencias": [
+    "P 50 059"
+   ],
+   "fuente": "Brembo P 50 085",
+   "url": "https://www.bremboparts.com/africa/ar/catalogue/mercedes-benz-sprinter-3-5-t-platform-chassis-b907-b910-314-cdi-rwd-907-131-907-133-907-135-907-231-907-233/000131256-1",
+   "aplicabilidad": "Sprinter (907/910) desde 02/18 (ficha 314 CDI): P 50 085 o P 50 059 sin condición"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "sprinter",
+   "categoria": "Disco Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "09.A895.11",
+   "referencias": [],
+   "fuente": "Brembo 09.A895.11",
+   "url": "https://www.bremboparts.com/africa/ar/catalogue/mercedes-benz-sprinter-3-5-t-platform-chassis-b907-b910-314-cdi-rwd-907-131-907-133-907-135-907-231-907-233/000131256-1",
+   "aplicabilidad": "Sprinter (907/910) desde 02/18, disco 300 mm (ficha 314 CDI)"
+  },
+  {
+   "marca": "mercedes-benz",
+   "modelo": "sprinter",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "HU 7010 z",
+   "referencias": [
+    "A 651 180 00 09",
+    "A 651 180 01 09",
+    "A 651 180 03 09",
+    "A 651 184 00 25"
+   ],
+   "fuente": "MANN-FILTER HU 7010 z",
+   "url": "https://www.mann-filter.com/us-en/catalog/search-results/product.html/hu7010z_mann-filter.html",
+   "aplicabilidad": "Sprinter 906 y 907/910 con motor OM 651. También Clase C y GLC diésel"
+  }
+ ],
+ "unresolved": [
+  "Clase A (W177) disco: la condición de 09.E022.11 se leyó de dos formas; no se aplica.",
+  "Clase C W206 y GLC X254: sin ficha Brembo.",
+  "Clase A y GLA: CUK 28 013 (cabina) tiene tabla pero no números OE.",
+  "Filtro de aceite bencina HU 7044 z: tabla sí, números OE no."
+ ]
+}

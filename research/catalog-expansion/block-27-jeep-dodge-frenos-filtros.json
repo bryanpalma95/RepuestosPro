@@ -1,0 +1,246 @@
+{
+ "metadata": {
+  "block": 27,
+  "title": "Jeep y Dodge: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "jeep",
+   "modelo": "compass",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "P 54 030",
+   "referencias": [
+    "P 18 001"
+   ],
+   "fuente": "Brembo P 54 030",
+   "url": "https://www.bremboparts.com/europe/is/catalogue/jeep-compass-mk49-2-4/000021591-1",
+   "aplicabilidad": "Compass (MK49) 2.4 08/06-12/17: P 54 030 freno de 17\"; P 18 001 freno de 18\""
+  },
+  {
+   "marca": "jeep",
+   "modelo": "compass",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "09.A637.11",
+   "referencias": [
+    "09.C004.11"
+   ],
+   "fuente": "Brembo 09.A637.11",
+   "url": "https://www.bremboparts.com/europe/is/catalogue/jeep-compass-mk49-2-4/000021591-1",
+   "aplicabilidad": "Compass (MK49) 2.4: 09.A637.11 (294 mm); 09.C004.11 (302 mm) sin suspensión reforzada"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "compass",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "W 7030",
+   "referencias": [
+    "04884900AB",
+    "4884900AB",
+    "4892339AA",
+    "04892339AA"
+   ],
+   "fuente": "MANN-FILTER W 7030",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7030_mann-filter.html",
+   "aplicabilidad": "Compass 2.4 16V ED3/EDG/ERZ desde 08/06 y 2.0 ECN desde 05/11. También Patriot y Cherokee KL 2.4"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "renegade",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "C 21 002",
+   "referencias": [
+    "K68247339AA",
+    "68247339AA",
+    "51977574"
+   ],
+   "fuente": "MANN-FILTER C 21 002",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c21002_mann-filter.html",
+   "aplicabilidad": "Renegade (BU) 2.4 Tigershark ED6 desde 09/15; la ficha no lista el 1.3T. También Fiat 500X"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "grand-cherokee",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2011,
+    2021
+   ],
+   "codigo": "P 37 017",
+   "referencias": [
+    "P 37 022",
+    "P 37 015",
+    "P 37 027",
+    "P 37 018"
+   ],
+   "fuente": "Brembo P 37 017",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/jeep-grand-cherokee-iv-wk-wk2-3-6-v6-4x4/000004664-1",
+   "aplicabilidad": "Grand Cherokee IV (WK2) 3.6 desde 11/10: P 37 017; P 37 022 desde 2016; P 37 015 freno de 18\"; P 37 027 y P 37 018 según código RPO de freno"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "grand-cherokee",
+   "categoria": "Disco Del.",
+   "años": [
+    2011,
+    2021
+   ],
+   "codigo": "09.N234.11",
+   "referencias": [
+    "09.N236.21",
+    "09.N246.21"
+   ],
+   "fuente": "Brembo 09.N234.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/jeep-grand-cherokee-iv-wk-wk2-3-6-v6-4x4/000004664-1",
+   "aplicabilidad": "Grand Cherokee IV (WK2) 3.6: 09.N234.11 freno de 17\" (330 mm); 09.N236.21 freno de 18\" (350 mm); 09.N246.21 código BR4 (380 mm). También Dodge Durango"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "grand-cherokee",
+   "categoria": "Filtro Aire",
+   "años": [
+    2011,
+    2021
+   ],
+   "codigo": "C 22 039",
+   "referencias": [
+    "04861756AA",
+    "K04861756AA"
+   ],
+   "fuente": "MANN-FILTER C 22 039",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c22039_mann-filter.html",
+   "aplicabilidad": "Grand Cherokee IV (WK/WK2) 3.6 ERB desde 02/11"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "grand-cherokee",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2011,
+    2021
+   ],
+   "codigo": "CU 27008",
+   "referencias": [
+    "68079487AA",
+    "68079487AB",
+    "71778532"
+   ],
+   "fuente": "MANN-FILTER CU 27008",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu27008_mann-filter.html",
+   "aplicabilidad": "Grand Cherokee IV (WK/WK2) 3.6 desde 12/10"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "grand-cherokee",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2011,
+    2013
+   ],
+   "codigo": "HU 6009 z",
+   "referencias": [
+    "68079744AB",
+    "05184526AA",
+    "68079744AA",
+    "68079744AC",
+    "68079744AD"
+   ],
+   "fuente": "MANN-FILTER HU 6009 z",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu6009z_mann-filter.html",
+   "aplicabilidad": "Grand Cherokee IV 3.6 ERB hasta 12/13"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "wrangler",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "P 11 022",
+   "referencias": [
+    "P 11 025"
+   ],
+   "fuente": "Brembo P 11 022",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/jeep-wrangler-iii-jk-3-6-v6/000012487-1",
+   "aplicabilidad": "Wrangler III (JK) 3.6 desde 10/11, sin suspensión reforzada: P 11 022 o P 11 025"
+  },
+  {
+   "marca": "jeep",
+   "modelo": "wrangler",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "09.C003.11",
+   "referencias": [
+    "09.D444.11"
+   ],
+   "fuente": "Brembo 09.C003.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/jeep-wrangler-iii-jk-3-6-v6/000012487-1",
+   "aplicabilidad": "Wrangler III (JK) 3.6: 09.C003.11 (302 mm) sin suspensión reforzada; 09.D444.11 (332 mm) con suspensión reforzada"
+  },
+  {
+   "marca": "dodge",
+   "modelo": "durango",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "P 37 017",
+   "referencias": [
+    "P 37 015"
+   ],
+   "fuente": "Brembo P 37 017",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/dodge-durango-wd-3-6/000055161-1",
+   "aplicabilidad": "Durango (WD) 3.6 desde 01/11: P 37 017 códigos RPO BR6/BRY/X84; P 37 015 códigos BR8/BUX"
+  },
+  {
+   "marca": "dodge",
+   "modelo": "durango",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "09.N234.11",
+   "referencias": [
+    "09.N236.21"
+   ],
+   "fuente": "Brembo 09.N234.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/dodge-durango-wd-3-6/000055161-1",
+   "aplicabilidad": "Durango (WD) 3.6: 09.N234.11 (330 mm); 09.N236.21 (350 mm) códigos BR6/BR8"
+  }
+ ],
+ "unresolved": [
+  "Renegade frenos: solo hay ficha Brembo del Renegade fabricado por GAC en China.",
+  "Compass MP (2017+) filtro de aire C 21 002: la fila no dice si es MP.",
+  "Cherokee KL: W 7030 solo para el 2.4; el catálogo dice 3.6.",
+  "Wrangler JK: P 18 024 aparece como delantera con suspensión reforzada, pero su medida es de pastilla trasera.",
+  "Grand Cherokee WL, Wrangler JL, Compass MP (frenos), Cherokee KL (frenos), Gladiator, RAM 1500/2500: sin ficha útil."
+ ]
+}
