@@ -1,0 +1,679 @@
+{
+  "metadata": {
+    "block": 19,
+    "title": "Hyundai y Kia: frenos delanteros (Brembo) y filtros (MANN-FILTER)",
+    "generatedAt": "2026-12-31",
+    "market": "Chile",
+    "status": "research-candidates",
+    "method": "Mismo criterio de los bloques 14-18. Alternativas por pinza, tamaño de freno o año de fabricación guardadas juntas y explicadas en details.",
+    "constraints": [
+      "Nada desde memoria.",
+      "Años limitados a la generación de la ficha."
+    ]
+  },
+  "candidates": [
+    {
+      "marca": "hyundai",
+      "modelo": "tucson",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2016,
+        2020
+      ],
+      "codigo": "P 30 056",
+      "referencias": [
+        "P 30 093",
+        "P 30 039"
+      ],
+      "fuente": "Brembo P 30 056 / P 30 093 / P 30 039",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-tucson-tl-tle-2-0/000117220-1",
+      "aplicabilidad": "Tucson (TL) 06/15-09/20: P 30 056 con frenos de 17\" (hasta 05/2018); P 30 093 con 16\" desde 06/2018; P 30 039 en 1.7 CRDi de 16\""
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "tucson",
+      "categoria": "Disco Del.",
+      "años": [
+        2016,
+        2020
+      ],
+      "codigo": "09.D428.11",
+      "referencias": [
+        "09.C245.11"
+      ],
+      "fuente": "Brembo 09.D428.11 / 09.C245.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-tucson-tl-tle-2-0/000117220-1",
+      "aplicabilidad": "Tucson (TL): 305 mm 09.D428.11 con frenos de 16\", 320 mm 09.C245.11 con 17\""
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "h-1",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "P 30 041",
+      "referencias": [],
+      "fuente": "Brembo P 30 041",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-h-1-travel-tq-2-5-crdi/000011235-1",
+      "aplicabilidad": "H-1 (TQ) 2.5 CRDi desde 07/08 (Brembo P 30 041)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "h-1",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "09.B611.10",
+      "referencias": [],
+      "fuente": "Brembo 09.B611.10",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-h-1-travel-tq-2-5-crdi/000011235-1",
+      "aplicabilidad": "H-1 (TQ) 2.5 CRDi desde 07/08, disco 300 mm (Brembo 09.B611.10)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "h-1",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "C 26 032",
+      "referencias": [
+        "28113-4H000"
+      ],
+      "fuente": "MANN-FILTER C 26 032",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c26032_mann-filter.html",
+      "aplicabilidad": "H-1 (TQ) 2.5 CRDi D4CB desde 02/08 (MANN C 26 032)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "h-1",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "CU 21 005-2",
+      "referencias": [
+        "97617-4H000",
+        "97617-4H900"
+      ],
+      "fuente": "MANN-FILTER CU 21 005-2",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu21005-2_mann-filter.html",
+      "aplicabilidad": "H-1 (TQ) 2.5 CRDi D4CB desde 02/08 (MANN CU 21 005-2)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "h-1",
+      "categoria": "Filtro Combustible",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "WK 8019/1",
+      "referencias": [
+        "31922-4H001",
+        "31922-4H000",
+        "31922-4H900"
+      ],
+      "fuente": "MANN-FILTER WK 8019/1",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/wk8019/1_mann-filter.html",
+      "aplicabilidad": "H-1 (TQ) 2.5 CRDi D4CB desde 02/08 (MANN WK 8019/1)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "porter",
+      "categoria": "Filtro Combustible",
+      "años": [
+        2014,
+        2024
+      ],
+      "codigo": "WK 8019/1",
+      "referencias": [
+        "31922-4H001",
+        "31922-4H000",
+        "31922-4H900"
+      ],
+      "fuente": "MANN-FILTER WK 8019/1",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/wk8019/1_mann-filter.html",
+      "aplicabilidad": "Porter / H100 2.5 CRDi D4CB (MANN WK 8019/1)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "palisade",
+      "categoria": "Filtro Aire",
+      "años": [
+        2020,
+        2026
+      ],
+      "codigo": "C 31 037",
+      "referencias": [
+        "28113-A9100"
+      ],
+      "fuente": "MANN-FILTER C 31 037",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c31037_mann-filter.html",
+      "aplicabilidad": "Palisade 3.8 GDI G6DN desde 12/18 (MANN C 31 037)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "palisade",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2020,
+        2026
+      ],
+      "codigo": "CUK 24 017",
+      "referencias": [
+        "97133-C5000"
+      ],
+      "fuente": "MANN-FILTER CUK 24 017",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cuk24017_mann-filter.html",
+      "aplicabilidad": "Palisade 3.8 GDI y 2.2 CRDi desde 12/18 (MANN CUK 24 017)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "i30",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2012,
+        2016
+      ],
+      "codigo": "P 30 073",
+      "referencias": [
+        "P 30 065",
+        "P 30 034"
+      ],
+      "fuente": "Brembo P 30 073 / P 30 065 / P 30 034",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-i30-gd-1-6-crdi/000056806-1",
+      "aplicabilidad": "i30 (GD) 12/11-12/16 con frenos de 15\": P 30 073 (Bosch), P 30 065 (Sumitomo) o P 30 034 (Mando), según pinza"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "i30",
+      "categoria": "Disco Del.",
+      "años": [
+        2012,
+        2016
+      ],
+      "codigo": "09.C249.11",
+      "referencias": [
+        "09.A532.21"
+      ],
+      "fuente": "Brembo 09.C249.11 / 09.A532.21",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-i30-gd-1-6-crdi/000056806-1",
+      "aplicabilidad": "i30 (GD): 280 mm 09.C249.11 con 15\", 300 mm 09.A532.21 con 16\""
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "sonata",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2015,
+        2019
+      ],
+      "codigo": "P 30 093",
+      "referencias": [],
+      "fuente": "Brembo P 30 093",
+      "url": "https://www.bremboparts.com/america/en/catalogue/hyundai-sonata-vii-lf-2-0-hybrid/000105638-1",
+      "aplicabilidad": "Sonata VII (LF) 09/14-12/19 (Brembo P 30 093)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "sonata",
+      "categoria": "Disco Del.",
+      "años": [
+        2015,
+        2019
+      ],
+      "codigo": "09.A532.11",
+      "referencias": [],
+      "fuente": "Brembo 09.A532.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/hyundai-sonata-vii-lf-2-0-hybrid/000105638-1",
+      "aplicabilidad": "Sonata VII (LF) 09/14-12/19, disco 300 mm (Brembo 09.A532.11)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "veloster",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2012,
+        2017
+      ],
+      "codigo": "P 30 073",
+      "referencias": [],
+      "fuente": "Brembo P 30 073",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-veloster-fs-1-6-gdi/000009815-1",
+      "aplicabilidad": "Veloster (FS) 1.6 GDI 03/11-12/17 (Brembo P 30 073)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "veloster",
+      "categoria": "Disco Del.",
+      "años": [
+        2012,
+        2017
+      ],
+      "codigo": "09.C249.11",
+      "referencias": [],
+      "fuente": "Brembo 09.C249.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-veloster-fs-1-6-gdi/000009815-1",
+      "aplicabilidad": "Veloster (FS) 03/11-12/17, disco 280 mm (Brembo 09.C249.11)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "santa-fe",
+      "categoria": "Disco Del.",
+      "años": [
+        2010,
+        2012
+      ],
+      "codigo": "09.A601.11",
+      "referencias": [],
+      "fuente": "Brembo 09.A601.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/hyundai-santa-f%C3%A9-ii-cm-2-7/000019731-1",
+      "aplicabilidad": "Santa Fe II (CM) 03/06-12/12, disco 321 mm (Brembo 09.A601.11)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "grand-i10",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "C 36 020",
+      "referencias": [
+        "28113-B9000"
+      ],
+      "fuente": "MANN-FILTER C 36 020",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c36020_mann-filter.html",
+      "aplicabilidad": "i10 II / Grand i10 (BA) 1.0 G3LA desde 08/13 y 1.2 G4LA desde 09/14 (MANN C 36 020)"
+    },
+    {
+      "marca": "hyundai",
+      "modelo": "grand-i10",
+      "categoria": "Filtro Aire",
+      "años": [
+        2020,
+        2026
+      ],
+      "codigo": "C 25 051",
+      "referencias": [
+        "28113-K7000"
+      ],
+      "fuente": "MANN-FILTER C 25 051",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c25051_mann-filter.html",
+      "aplicabilidad": "i10 III / Grand i10 (AC3) 1.0 G3LD y 1.2 G4LF desde 09/19 (MANN C 25 051)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "morning",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2017
+      ],
+      "codigo": "P 30 115",
+      "referencias": [
+        "P 30 053"
+      ],
+      "fuente": "Brembo P 30 115 / P 30 053",
+      "url": "https://www.bremboparts.com/africa/ar/catalogue/kia-picanto-ii-ta-1-2/000007072-1",
+      "aplicabilidad": "Picanto/Morning II (TA) 09/11-03/17: P 30 115 (frenos 13\"/14\"); P 30 053 hasta 08/2014"
+    },
+    {
+      "marca": "kia",
+      "modelo": "morning",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2017
+      ],
+      "codigo": "09.9503.10",
+      "referencias": [
+        "09.A867.10"
+      ],
+      "fuente": "Brembo 09.9503.10 / 09.A867.10",
+      "url": "https://www.bremboparts.com/africa/ar/catalogue/kia-picanto-ii-ta-1-2/000007072-1",
+      "aplicabilidad": "Picanto/Morning II (TA): 09.9503.10; 09.A867.10 con frenos y llantas de 14\""
+    },
+    {
+      "marca": "kia",
+      "modelo": "morning",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2017
+      ],
+      "codigo": "C 22 015",
+      "referencias": [
+        "28113-1Y100",
+        "28113-04000"
+      ],
+      "fuente": "MANN-FILTER C 22 015",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c22015_mann-filter.html",
+      "aplicabilidad": "Picanto/Morning II (TA) 1.0 G3LA y 1.2 G4LA 05/11-03/17 (MANN C 22 015)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "rio",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2017
+      ],
+      "codigo": "P 18 025",
+      "referencias": [],
+      "fuente": "Brembo P 18 025",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/kia-rio-iii-ub-1-4-cvvt/000056087-1",
+      "aplicabilidad": "Rio III (UB) 09/11-12/17, frenos de 14\"/15\" (Brembo P 18 025)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "rio",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2017
+      ],
+      "codigo": "09.C173.11",
+      "referencias": [
+        "09.C171.11",
+        "09.C174.11"
+      ],
+      "fuente": "Brembo 09.C173.11 / 09.C171.11 / 09.C174.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/kia-rio-iii-ub-1-4-cvvt/000056087-1",
+      "aplicabilidad": "Rio III (UB): 256 mm 09.C173.11 (14\") o 09.C171.11 (15\" con llanta 14\"), 280 mm 09.C174.11 (15\")"
+    },
+    {
+      "marca": "kia",
+      "modelo": "rio",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2018,
+        2024
+      ],
+      "codigo": "P 18 025",
+      "referencias": [
+        "P 30 122",
+        "P 30 098"
+      ],
+      "fuente": "Brembo P 18 025 / P 30 122 / P 30 098",
+      "url": "https://www.bremboparts.com/america/es/catalogue/kia-rio-iv-yb-sc-fb-1-4/000125840-1",
+      "aplicabilidad": "Rio IV (YB/SC) desde 01/17: P 18 025 o P 30 122 (pinza Mando), P 30 098 (Akebono)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "rio",
+      "categoria": "Disco Del.",
+      "años": [
+        2018,
+        2024
+      ],
+      "codigo": "09.D227.11",
+      "referencias": [
+        "09.C174.11"
+      ],
+      "fuente": "Brembo 09.D227.11 / 09.C174.11",
+      "url": "https://www.bremboparts.com/america/es/catalogue/kia-rio-iv-yb-sc-fb-1-4/000125840-1",
+      "aplicabilidad": "Rio IV (YB/SC): 256 mm 09.D227.11 (14\") o 280 mm 09.C174.11 (15\")"
+    },
+    {
+      "marca": "kia",
+      "modelo": "stonic",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2018,
+        2025
+      ],
+      "codigo": "P 30 098",
+      "referencias": [],
+      "fuente": "Brembo P 30 098",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/kia-stonic-yb-1-0-t-gdi/000128508-1",
+      "aplicabilidad": "Stonic (YB) 07/17-12/25 (Brembo P 30 098)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "stonic",
+      "categoria": "Disco Del.",
+      "años": [
+        2018,
+        2025
+      ],
+      "codigo": "09.D880.11",
+      "referencias": [],
+      "fuente": "Brembo 09.D880.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/kia-stonic-yb-1-0-t-gdi/000128508-1",
+      "aplicabilidad": "Stonic (YB), disco ventilado 280 mm (Brembo 09.D880.11)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "cerato",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2017
+      ],
+      "codigo": "P 30 073",
+      "referencias": [
+        "P 30 123",
+        "P 30 065"
+      ],
+      "fuente": "Brembo P 30 073 / P 30 123 / P 30 065",
+      "url": "https://www.bremboparts.com/america/en/catalogue/kia-cerato-iii-saloon-yd-1-6-mpi/000052005-1",
+      "aplicabilidad": "Cerato III (YD) 06/13-05/17, frenos de 15\": P 30 073 (Bosch); desde 03/2016 P 30 123 (Bosch) o P 30 065 (Sumitomo)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "cerato",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2017
+      ],
+      "codigo": "09.C249.11",
+      "referencias": [
+        "09.A532.21"
+      ],
+      "fuente": "Brembo 09.C249.11 / 09.A532.21",
+      "url": "https://www.bremboparts.com/america/en/catalogue/kia-cerato-iii-saloon-yd-1-6-mpi/000052005-1",
+      "aplicabilidad": "Cerato III (YD): 280 mm 09.C249.11 con 15\", 300 mm 09.A532.21 con 16\""
+    },
+    {
+      "marca": "kia",
+      "modelo": "sportage",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2015
+      ],
+      "codigo": "P 30 056",
+      "referencias": [],
+      "fuente": "Brembo P 30 056",
+      "url": "https://www.bremboparts.com/america/en/catalogue/kia-sportage-iii-sl-1-7-crdi/000008454-1",
+      "aplicabilidad": "Sportage III (SL) 12/10-12/15 (Brembo P 30 056)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "sportage",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2015
+      ],
+      "codigo": "09.A532.11",
+      "referencias": [],
+      "fuente": "Brembo 09.A532.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/kia-sportage-iii-sl-1-7-crdi/000008454-1",
+      "aplicabilidad": "Sportage III (SL) 12/10-12/15, disco 300 mm (Brembo 09.A532.11)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "sportage",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2016,
+        2021
+      ],
+      "codigo": "P 30 056",
+      "referencias": [
+        "P 30 093"
+      ],
+      "fuente": "Brembo P 30 056 / P 30 093",
+      "url": "https://www.bremboparts.com/america/en/catalogue/kia-sportage-iv-ql-qle-2-0-awd/000133973-1",
+      "aplicabilidad": "Sportage IV (QL) 12/15-09/22: P 30 056 hasta 04/2018, P 30 093 desde 05/2018"
+    },
+    {
+      "marca": "kia",
+      "modelo": "sportage",
+      "categoria": "Disco Del.",
+      "años": [
+        2016,
+        2021
+      ],
+      "codigo": "09.D428.11",
+      "referencias": [
+        "09.C245.11"
+      ],
+      "fuente": "Brembo 09.D428.11 / 09.C245.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/kia-sportage-iv-ql-qle-2-0-awd/000133973-1",
+      "aplicabilidad": "Sportage IV (QL): 305 mm 09.D428.11 con llanta 16\", 320 mm 09.C245.11 con 17\""
+    },
+    {
+      "marca": "kia",
+      "modelo": "sorento",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2010,
+        2014
+      ],
+      "codigo": "P 30 036",
+      "referencias": [
+        "P 30 086"
+      ],
+      "fuente": "Brembo P 30 036 / P 30 086",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/kia-sorento-ii-xm-2-4-cvvt/000058651-1",
+      "aplicabilidad": "Sorento II (XM): P 30 036; P 30 086 en fabricados desde 09/2014"
+    },
+    {
+      "marca": "kia",
+      "modelo": "sorento",
+      "categoria": "Disco Del.",
+      "años": [
+        2010,
+        2014
+      ],
+      "codigo": "09.B614.10",
+      "referencias": [],
+      "fuente": "Brembo 09.B614.10",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/kia-sorento-ii-xm-2-4-cvvt/000058651-1",
+      "aplicabilidad": "Sorento II (XM), disco ventilado 321 mm (Brembo 09.B614.10)"
+    },
+    {
+      "marca": "kia",
+      "modelo": "sorento",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2015,
+        2020
+      ],
+      "codigo": "P 30 086",
+      "referencias": [
+        "P 30 116"
+      ],
+      "fuente": "Brembo P 30 086 / P 30 116",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/kia-sorento-iii-um-2-4/000122205-1",
+      "aplicabilidad": "Sorento III (UM) 01/15-12/20: P 30 086; P 30 116 con frenos de 18\""
+    },
+    {
+      "marca": "kia",
+      "modelo": "sorento",
+      "categoria": "Disco Del.",
+      "años": [
+        2015,
+        2020
+      ],
+      "codigo": "09.B614.10",
+      "referencias": [
+        "09.D990.11"
+      ],
+      "fuente": "Brembo 09.B614.10 / 09.D990.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/kia-sorento-iii-um-2-4/000122205-1",
+      "aplicabilidad": "Sorento III (UM): 321 mm 09.B614.10 con 17\", 340 mm 09.D990.11 con 18\""
+    },
+    {
+      "marca": "kia",
+      "modelo": "optima-k5",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2016,
+        2019
+      ],
+      "codigo": "P 30 055",
+      "referencias": [
+        "P 30 093"
+      ],
+      "fuente": "Brembo P 30 055 / P 30 093",
+      "url": "https://www.bremboparts.com/europe/fr/catalogue/kia-optima-jf-2-0-cvvl/000118979-1",
+      "aplicabilidad": "Optima (JF) 09/15-12/19: P 30 055 (frenos de 17\", sin freno de mano eléctrico); P 30 093 en versiones no europeas"
+    },
+    {
+      "marca": "kia",
+      "modelo": "optima-k5",
+      "categoria": "Disco Del.",
+      "años": [
+        2016,
+        2019
+      ],
+      "codigo": "09.A532.11",
+      "referencias": [
+        "09.C245.11"
+      ],
+      "fuente": "Brembo 09.A532.11 / 09.C245.11",
+      "url": "https://www.bremboparts.com/europe/fr/catalogue/kia-optima-jf-2-0-cvvl/000118979-1",
+      "aplicabilidad": "Optima (JF): 300 mm 09.A532.11 con 16\"/17\", 320 mm 09.C245.11 con 18\""
+    },
+    {
+      "marca": "kia",
+      "modelo": "frontier",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "P 30 012",
+      "referencias": [
+        "P 30 155"
+      ],
+      "fuente": "Brembo P 30 012 / P 30 155",
+      "url": "https://www.bremboparts.com/america/es/catalogue/kia-k2500-platform-chassis-sd-2-5-crdi/000110766-1",
+      "aplicabilidad": "K2500/Frontier (SD) 2.5 CRDi desde 01/10: P 30 012 (reemplaza P 30 091) o P 30 155"
+    },
+    {
+      "marca": "kia",
+      "modelo": "frontier",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "C 16 006",
+      "referencias": [
+        "28113-4E500"
+      ],
+      "fuente": "MANN-FILTER C 16 006",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c16006_mann-filter.html",
+      "aplicabilidad": "K2500/Frontier 2.5 CRDi D4CB desde 01/10 (MANN C 16 006)"
+    }
+  ],
+  "unresolved": [
+    "Sin ficha Brembo: Accent, Grand i10, Elantra, Santa Fe DM/TM, Tucson NX4, Creta SU2, Palisade, Porter, Picanto JA, Cerato BD, Sportage NQ5, Sorento MQ4, Seltos, Sonet, Soluto, Niro, Carnival, Telluride.",
+    "Creta GS pastillas e Ioniq (ficha de la versión eléctrica): eje o motor sin confirmar.",
+    "Carnival KA4 aire C 27 310: MANN indica motor D4HE, el catálogo dice D4HB.",
+    "Porter / Frontier cabina y Telluride filtros: sin ficha MANN."
+  ]
+}
