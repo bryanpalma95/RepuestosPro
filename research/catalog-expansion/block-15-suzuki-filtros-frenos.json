@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "block": 15,
+    "title": "Suzuki: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+    "generatedAt": "2026-12-31",
+    "market": "Chile",
+    "status": "research-candidates",
+    "method": "Filtros: ficha oficial MANN-FILTER con número OE Suzuki y fila de aplicación del modelo y motor. Frenos: ficha de vehículo oficial de Brembo que asigna el código Brembo a la versión Suzuki; los números OE Suzuki de ese código salen de la ficha de producto Brembo y se guardan solo como referencia del código, no como asignación al modelo. Todo queda 'candidate'. Los años se limitan a la generación indicada en la ficha.",
+    "constraints": [
+      "No se infieren números desde memoria.",
+      "Pastillas traseras no se aplican: solo algunas versiones tienen disco trasero.",
+      "Brembo solo muestra fecha de inicio; se aplica hasta el fin conocido de la generación."
+    ]
+  },
+  "candidates": [
+    {"marca": "suzuki", "modelo": "jimny", "categoria": "Filtro Aire", "años": [2010, 2018], "codigo": "C 2074", "referencias": ["13780-81A00", "13780-82A00", "13780-81AU0"], "fuente": "MANN-FILTER C 2074", "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c2074_mann-filter.html", "aplicabilidad": "Jimny (FJ, JB43) 1.3 M13A desde 02/01 (MANN C 2074)"},
+    {"marca": "suzuki", "modelo": "jimny", "categoria": "Filtro Cabina", "años": [2010, 2018], "codigo": "CU 2129", "referencias": ["95860-81A00", "95860-81A01", "95860-81A10", "95860-81A20"], "fuente": "MANN-FILTER CU 2129", "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu2129_mann-filter.html", "aplicabilidad": "Jimny (FJ, JB43) 1.3 M13A desde 02/01 (MANN CU 2129)"},
+    {"marca": "suzuki", "modelo": "jimny", "categoria": "Filtro Aire", "años": [2019, 2026], "codigo": "C 25 077", "referencias": ["13780-78R00"], "fuente": "MANN-FILTER C 25 077", "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c25077_mann-filter.html", "aplicabilidad": "Jimny II (JB74) 1.5 K15B desde 09/18 (MANN C 25 077)"},
+    {"marca": "suzuki", "modelo": "carry", "categoria": "Filtro Aire", "años": [1999, 2004], "codigo": "C 2074", "referencias": ["13780-81A00", "13780-82A00", "13780-81AU0"], "fuente": "MANN-FILTER C 2074", "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c2074_mann-filter.html", "aplicabilidad": "Solo Carry 1.3 (FD) 03/99-09/04, por cilindrada (MANN C 2074)"},
+    {"marca": "suzuki", "modelo": "samurai", "categoria": "Filtro Aire", "años": [1990, 1999], "codigo": "C 1980", "referencias": ["13780-83000"], "fuente": "MANN-FILTER C 1980", "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c1980_mann-filter.html", "aplicabilidad": "Samurai SJ413 1.3 G13A hasta 12/04 (MANN C 1980)"},
+    {"marca": "suzuki", "modelo": "swift", "categoria": "Pastillas Del.", "años": [2017, 2023], "codigo": "P 16 013", "referencias": [], "fuente": "Brembo P 16 013", "url": "https://www.bremboparts.com/europe/en/catalogue/suzuki-swift-v-az-1-0-a2l310/000126919-1", "aplicabilidad": "Swift V (AZ) desde 04/17 (Brembo P 16 013)"},
+    {"marca": "suzuki", "modelo": "swift", "categoria": "Disco Del.", "años": [2017, 2023], "codigo": "09.D247.11", "referencias": [], "fuente": "Brembo 09.D247.11", "url": "https://www.bremboparts.com/europe/en/catalogue/suzuki-swift-v-az-1-0-a2l310/000126919-1", "aplicabilidad": "Swift V (AZ) desde 04/17, disco ventilado 252 mm; versión Sport usa 09.E533.11 de 285 mm (Brembo)"},
+    {"marca": "suzuki", "modelo": "baleno", "categoria": "Pastillas Del.", "años": [2016, 2021], "codigo": "P 16 013", "referencias": [], "fuente": "Brembo P 16 013", "url": "https://www.bremboparts.com/europe/en/catalogue/suzuki-baleno-fw-ew-1-2-a1k412/000118578-1", "aplicabilidad": "Baleno (FW, EW) desde 02/16 (Brembo P 16 013)"},
+    {"marca": "suzuki", "modelo": "baleno", "categoria": "Disco Del.", "años": [2016, 2021], "codigo": "09.D247.11", "referencias": [], "fuente": "Brembo 09.D247.11", "url": "https://www.bremboparts.com/europe/en/catalogue/suzuki-baleno-fw-ew-1-2-a1k412/000118578-1", "aplicabilidad": "Baleno (FW, EW) desde 02/16, disco ventilado 252 mm (Brembo)"},
+    {"marca": "suzuki", "modelo": "vitara", "motorContiene": "K12C", "categoria": "Pastillas Del.", "años": [2015, 2023], "codigo": "P 79 032", "referencias": [], "fuente": "Brembo P 79 032", "url": "https://www.bremboparts.com/europe/en/catalogue/suzuki-vitara-ly-1-6-apk-416/000110038-1", "aplicabilidad": "Vitara (LY) 1.6 desde 02/15 (Brembo P 79 032)"},
+    {"marca": "suzuki", "modelo": "vitara", "motorContiene": "K12C", "categoria": "Disco Del.", "años": [2015, 2023], "codigo": "09.C047.11", "referencias": [], "fuente": "Brembo 09.C047.11", "url": "https://www.bremboparts.com/europe/en/catalogue/suzuki-vitara-ly-1-6-apk-416/000110038-1", "aplicabilidad": "Vitara (LY) 1.6 desde 02/15 (Brembo 09.C047.11)"},
+    {"marca": "suzuki", "modelo": "celerio", "categoria": "Pastillas Del.", "años": [2015, 2020], "codigo": "P 79 012", "referencias": [], "fuente": "Brembo P 79 012", "url": "https://www.bremboparts.com/europe/en/catalogue/suzuki-celerio-lf-1-0-avk310/000107857-1", "aplicabilidad": "Celerio (LF) 1.0 desde 03/14; Brembo lista P 79 012 y P 61 108"},
+    {"marca": "suzuki", "modelo": "celerio", "categoria": "Disco Del.", "años": [2015, 2020], "codigo": "09.C935.11", "referencias": [], "fuente": "Brembo 09.C935.11", "url": "https://www.bremboparts.com/europe/en/catalogue/suzuki-celerio-lf-1-0-avk310/000107857-1", "aplicabilidad": "Celerio (LF) 1.0 desde 03/14 (Brembo 09.C935.11)"}
+  ],
+  "brandProductOE": {
+    "Brembo P 16 013": {"url": "https://www.bremboparts.com/europe/ro/catalogue/pad/P_16_013/pdf", "suzukiOE": ["55810-52R20", "55810-52R50", "55810-68L00", "55810-68L50", "55810-68R00", "55810-69P00", "55810-71L51"]},
+    "Brembo P 79 032": {"url": "https://www.bremboparts.com/europe/el/catalogue/pad/P_79_032/pdf", "suzukiOE": ["55810-61M00", "55810-61M01", "55810-61M02", "55810-61M50", "55810-61M51"]}
+  },
+  "unresolved": [
+    "APV, Fronx, Jimny II cabina y Carry 1.6/K-series: sin ficha MANN.",
+    "Pastillas traseras Swift/Baleno/Vitara (Brembo P 79 029): solo versiones con disco trasero.",
+    "Dzire, Ertiga, S-Cross, Ignis, Alto, Grand Vitara, XL7, Fronx: frenos sin revisar todavía."
+  ]
+}
