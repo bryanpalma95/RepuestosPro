@@ -1,0 +1,448 @@
+{
+  "metadata": {
+    "block": 18,
+    "title": "Toyota: frenos delanteros (Brembo) y filtros (MANN-FILTER)",
+    "generatedAt": "2026-12-31",
+    "market": "Chile",
+    "status": "research-candidates",
+    "method": "Mismo criterio de los bloques 14-17. Alternativas por versión (ESP, asistente de frenado, tamaño de disco, pinza) guardadas juntas y explicadas en details.",
+    "constraints": [
+      "Nada desde memoria.",
+      "Hilux se separa por el texto de motor del catálogo (2GD = 2016+, 'Hilux viejo' = 2006-2013)."
+    ]
+  },
+  "candidates": [
+    {
+      "marca": "toyota",
+      "modelo": "hilux",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "P 83 102",
+      "referencias": [
+        "P 83 167"
+      ],
+      "fuente": "Brembo P 83 102",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-hilux-viii-pickup-n1-2-4-d-4wd-gun125/000134325-1",
+      "aplicabilidad": "Hilux VIII (GUN125/135) desde 10/18: P 83 102; P 83 167 para versiones sin ESP",
+      "motorContiene": "2GD"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "hilux",
+      "categoria": "Disco Del.",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "09.D617.11",
+      "referencias": [],
+      "fuente": "Brembo 09.D617.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-hilux-viii-pickup-n1-2-4-d-4wd-gun125/000134325-1",
+      "aplicabilidad": "Hilux VIII (GUN125/135) desde 10/18, disco ventilado 319 mm (Brembo 09.D617.11)",
+      "motorContiene": "2GD"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "hilux",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2006,
+        2013
+      ],
+      "codigo": "P 83 102",
+      "referencias": [
+        "P 83 069",
+        "P 83 137",
+        "P 83 140"
+      ],
+      "fuente": "Brembo P 83 102 / P 83 069 / P 83 137 / P 83 140",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-hilux-vii-pickup-n1-n2-n3-3-0-d-4d-4wd-kun26/000025453-1",
+      "aplicabilidad": "Hilux VII (KUN25/KUN26): P 83 069 hasta 09-10/2008; desde 2008 P 83 137 (2.5) o P 83 140 (3.0) sin ESP; P 83 102 con ESP",
+      "motorContiene": "Hilux viejo"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "hilux",
+      "categoria": "Disco Del.",
+      "años": [
+        2006,
+        2013
+      ],
+      "codigo": "09.A634.11",
+      "referencias": [
+        "09.D617.11"
+      ],
+      "fuente": "Brembo 09.A634.11 / 09.D617.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-hilux-vii-pickup-n1-n2-n3-2-5-d-4wd-kun25/000025198-1",
+      "aplicabilidad": "Hilux VII (KUN25/KUN26): 297 mm 09.A634.11 sin ESP, 319 mm 09.D617.11 con ESP",
+      "motorContiene": "Hilux viejo"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "hilux",
+      "categoria": "Filtro Aire",
+      "años": [
+        2016,
+        2026
+      ],
+      "codigo": "C 33 017",
+      "referencias": [
+        "17801-0L040"
+      ],
+      "fuente": "MANN-FILTER C 33 017",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c33017_mann-filter.html",
+      "aplicabilidad": "Hilux VIII 2.4 2GD-FTV y 2.8 1GD-FTV desde 05/15 (MANN C 33 017)",
+      "motorContiene": "2GD"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "hilux",
+      "categoria": "Filtro Aire",
+      "años": [
+        2006,
+        2013
+      ],
+      "codigo": "C 23 107",
+      "referencias": [
+        "17801-0C010",
+        "17801-0C020",
+        "17801-0C030"
+      ],
+      "fuente": "MANN-FILTER C 23 107",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c23107_mann-filter.html",
+      "aplicabilidad": "Hilux VII 2.5 2KD-FTV, 3.0 1KD-FTV y 2.7 2TR-FE 08/05-05/15 (MANN C 23 107)",
+      "motorContiene": "Hilux viejo"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "hilux",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2006,
+        2013
+      ],
+      "codigo": "CU 1919",
+      "referencias": [],
+      "fuente": "MANN-FILTER CU 1919",
+      "url": "https://www.mann-filter.com/in-en/catalogue/search-results/product.html/cu1919_mann-filter.html",
+      "aplicabilidad": "Hilux VII 2.5 2KD-FTV, 3.0 1KD-FTV y 2.7 2TR-FE (MANN CU 1919)",
+      "motorContiene": "Hilux viejo"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "4runner",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2010,
+        2026
+      ],
+      "codigo": "P 83 102",
+      "referencias": [],
+      "fuente": "Brembo P 83 102",
+      "url": "https://www.bremboparts.com/america/en/catalogue/toyota-4-runner-v-n28-4-0-4wd-grn285/000055003-1",
+      "aplicabilidad": "4Runner V (N28) 4.0 4WD desde 01/10 (Brembo P 83 102)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "4runner",
+      "categoria": "Filtro Aire",
+      "años": [
+        2010,
+        2026
+      ],
+      "codigo": "C 32 011",
+      "referencias": [
+        "17801-38050",
+        "17801-38051"
+      ],
+      "fuente": "MANN-FILTER C 32 011",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c32011_mann-filter.html",
+      "aplicabilidad": "4Runner (GRN280) 4.0 1GR-FE desde 01/09 (MANN C 32 011)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "corolla",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "P 83 082",
+      "referencias": [
+        "P 83 150"
+      ],
+      "fuente": "Brembo P 83 082 / P 83 150",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-corolla-saloon-e18-zre1-1-8-vvti-zre172/000107401-1",
+      "aplicabilidad": "Corolla (E18) 1.8 06/13-05/19: P 83 082 con asistente de frenado, P 83 150 sin él"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "corolla",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "09.A535.21",
+      "referencias": [],
+      "fuente": "Brembo 09.A535.21",
+      "url": "https://www.bremboparts.com/america/en/catalogue/toyota-corolla-saloon-e18-zre1-1-8-vvti-zre172-zre182/000052456-1",
+      "aplicabilidad": "Corolla (E18) 1.8 06/13-08/19, disco 275 mm (Brembo 09.A535.21)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "corolla",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "C 24 005",
+      "referencias": [
+        "17801-0T030",
+        "17801-0D060",
+        "17801-0M020",
+        "17801-21050"
+      ],
+      "fuente": "MANN-FILTER C 24 005",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c24005_mann-filter.html",
+      "aplicabilidad": "Corolla (E18) 1.8 2ZR-FE 06/13-12/18 (MANN C 24 005)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "corolla",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "P 83 171",
+      "referencias": [],
+      "fuente": "Brembo P 83 171",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-corolla-estate-e21-2-0-hybrid-mzeh12/000135704-1",
+      "aplicabilidad": "Corolla (E21) 2.0 Hybrid desde 02/19 (Brembo P 83 171); confirmar en otras versiones"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "corolla",
+      "categoria": "Disco Del.",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "09.D417.11",
+      "referencias": [
+        "09.D510.11"
+      ],
+      "fuente": "Brembo 09.D417.11 / 09.D510.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-corolla-estate-e21-2-0-hybrid-mzeh12/000135704-1",
+      "aplicabilidad": "Corolla (E21): 299 mm 09.D417.11 (2.0 Hybrid) o 255 mm 09.D510.11 (1.8, año modelo 2022)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "yaris-sport",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2017,
+        2020
+      ],
+      "codigo": "P 83 159",
+      "referencias": [
+        "P 83 085"
+      ],
+      "fuente": "Brembo P 83 159 / P 83 085",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-yaris-p13-1-5-nsp131/000126889-1",
+      "aplicabilidad": "Yaris (P13) 1.5 NSP131 03/17-06/20: P 83 159; P 83 085 con disco de 256 mm"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "yaris-sport",
+      "categoria": "Disco Del.",
+      "años": [
+        2017,
+        2020
+      ],
+      "codigo": "09.A913.11",
+      "referencias": [
+        "09.D573.11"
+      ],
+      "fuente": "Brembo 09.A913.11 / 09.D573.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-yaris-p13-1-5-nsp131/000126889-1",
+      "aplicabilidad": "Yaris (P13) 1.5 NSP131: 258 mm 09.A913.11 o 280 mm 09.D573.11"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "yaris-sport",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2020
+      ],
+      "codigo": "C 24 005",
+      "referencias": [
+        "17801-0T030",
+        "17801-0D060",
+        "17801-0M020",
+        "17801-21050"
+      ],
+      "fuente": "MANN-FILTER C 24 005",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c24005_mann-filter.html",
+      "aplicabilidad": "Solo Yaris III (XP13) 1.5 1NZ-FE desde 05/13 (MANN C 24 005)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "rav4",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "P 83 071",
+      "referencias": [],
+      "fuente": "Brembo P 83 071",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-rav-4-iv-a4-2-5-asa42/000126652-1",
+      "aplicabilidad": "RAV4 IV (A4) 12/12-11/18 (Brembo P 83 071)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "rav4",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "09.A417.11",
+      "referencias": [
+        "09.B520.11"
+      ],
+      "fuente": "Brembo 09.A417.11 / 09.B520.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-rav-4-iv-a4-2-5-asa42/000126652-1",
+      "aplicabilidad": "RAV4 IV (A4): 296 mm 09.A417.11 o 275 mm 09.B520.11, según versión"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "rav4",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "C 24 005",
+      "referencias": [
+        "17801-0T030",
+        "17801-0D060",
+        "17801-0M020",
+        "17801-21050"
+      ],
+      "fuente": "MANN-FILTER C 24 005",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c24005_mann-filter.html",
+      "aplicabilidad": "Solo RAV4 IV 2.0 3ZR-FE/3ZR-FAE 12/12-11/18 (MANN C 24 005)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "rav4",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "P 83 172",
+      "referencias": [
+        "P 83 145"
+      ],
+      "fuente": "Brembo P 83 172 / P 83 145",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-rav-4-v-a5-h5-2-5-hybrid-axah52/000134729-1",
+      "aplicabilidad": "RAV4 V (A5) desde 12/18: P 83 172 (Akebono) o P 83 145 (Advics), según pinza"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "rav4",
+      "categoria": "Disco Del.",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "09.E126.11",
+      "referencias": [
+        "09.D988.11"
+      ],
+      "fuente": "Brembo 09.E126.11 / 09.D988.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/toyota-rav-4-v-a5-h5-2-5-hybrid-axah52/000134729-1",
+      "aplicabilidad": "RAV4 V (A5): 328x28 mm 09.E126.11 o 328x34 mm 09.D988.11 (frenos 17 pulgadas)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "rav4",
+      "categoria": "Filtro Aire",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "C 25 048",
+      "referencias": [
+        "17801-25020"
+      ],
+      "fuente": "MANN-FILTER C 25 048",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c25048_mann-filter.html",
+      "aplicabilidad": "RAV4 V 2.0 M20A-FKS y 2.5 A25A-FKS desde 12/18 (MANN C 25 048); el híbrido usa C 27 063"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "c-hr",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2017,
+        2026
+      ],
+      "codigo": "P 83 171",
+      "referencias": [
+        "P 83 172"
+      ],
+      "fuente": "Brembo P 83 171 / P 83 172",
+      "url": "https://www.bremboparts.com/america/en/catalogue/toyota-c-hr-x1-1-8-zgx11/000135350-1",
+      "aplicabilidad": "C-HR (X1) desde 11/16: P 83 171; P 83 172 en fabricados desde 10/2019"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "c-hr",
+      "categoria": "Disco Del.",
+      "años": [
+        2017,
+        2026
+      ],
+      "codigo": "09.D417.11",
+      "referencias": [],
+      "fuente": "Brembo 09.D417.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/toyota-c-hr-x1-1-8-zgx11/000135350-1",
+      "aplicabilidad": "C-HR (X1) desde 11/16, disco 299 mm (Brembo 09.D417.11)"
+    },
+    {
+      "marca": "toyota",
+      "modelo": "c-hr",
+      "categoria": "Filtro Aire",
+      "años": [
+        2017,
+        2026
+      ],
+      "codigo": "C 17 008",
+      "referencias": [
+        "C 27 063",
+        "17801-0M040",
+        "17801-21060"
+      ],
+      "fuente": "MANN-FILTER C 17 008 / C 27 063",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c17008_mann-filter.html",
+      "aplicabilidad": "C-HR (X1): híbrido 1.8 2ZR-FXE usa C 17 008 (OE 17801-0M040); 1.2T 8NR-FTS y 2.0 3ZR-FAE usan C 27 063"
+    }
+  ],
+  "unresolved": [
+    "Hilux VIII antes de 10/18 (frenos) y 2.8 GUN126: sin ficha Brembo.",
+    "Hilux 2.5 KUN135 y 2.7 2TR-FE 2015+: MANN muestra tres códigos de aire distintos (C 33 017, C 32 011, C 23 107); no se aplica.",
+    "Hiace H200 diésel: frenos solo en ficha 2.7 bencina; aire C 15 163/1 con fila dudosa.",
+    "Corolla E210 2.0 M20A aire, Yaris sedán, Avanza, Rush, Raize, Auris, Prius normal: sin ficha válida.",
+    "Catálogo: 'toyota-yaris' y 'toyota-yaris-sport' no indican carrocería; solo se aplicó Yaris Sport (hatch P13)."
+  ]
+}
