@@ -1,0 +1,471 @@
+{
+ "metadata": {
+  "block": 24,
+  "title": "Mazda: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "P 49 050",
+   "referencias": [],
+   "fuente": "Brembo P 49 050",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mazda-3-bm-bn-2-0/000021146-1",
+   "aplicabilidad": "Mazda 3 (BM, BN) 09/13-05/19, fabricación Japón (ficha 2.0)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "09.C652.11",
+   "referencias": [],
+   "fuente": "Brembo 09.C652.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mazda-3-bm-bn-2-0/000021146-1",
+   "aplicabilidad": "Mazda 3 (BM, BN) 09/13-05/19, disco ventilado 295 mm"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "C 27 019",
+   "referencias": [
+    "PEAR-133A0",
+    "PE07-13-3A0A"
+   ],
+   "fuente": "MANN-FILTER C 27 019",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c27019_mann-filter.html",
+   "aplicabilidad": "Mazda 3 (BM, BN) 2.0 desde 01/14 (la ficha muestra código de motor LFVE). También CX-5 y Mazda 6"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "CU 24 009",
+   "referencias": [
+    "KD45-61-J6X",
+    "KD4561J6X 9A"
+   ],
+   "fuente": "MANN-FILTER CU 24 009",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu24009_mann-filter.html",
+   "aplicabilidad": "Mazda 3 (BM, BN) 1.5/2.0 Skyactiv-G 09/13-05/19. También CX-5 y Mazda 6"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "P 49 065",
+   "referencias": [],
+   "fuente": "Brembo P 49 065",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/mazda-3-saloon-bp-2-0-skyactiv-g-m-hybrid/000134749-1",
+   "aplicabilidad": "Mazda 3 (BP) desde 11/18 (ficha sedán 2.0 M Hybrid)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Disco Del.",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "09.E836.11",
+   "referencias": [],
+   "fuente": "Brembo 09.E836.11",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/mazda-3-saloon-bp-2-0-skyactiv-g-m-hybrid/000134749-1",
+   "aplicabilidad": "Mazda 3 (BP) desde 11/18, disco ventilado 295 mm (ficha sedán 2.0 M Hybrid)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Filtro Aire",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "C 26 067",
+   "referencias": [
+    "PAH9-13-3A0A",
+    "PAJ8-13-3A0A"
+   ],
+   "fuente": "MANN-FILTER C 26 067",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c26067_mann-filter.html",
+   "aplicabilidad": "Mazda 3 (BP) 2.0 y 2.5 desde 01/19. También CX-30"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-3",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "CU 21 021",
+   "referencias": [
+    "BDGF-61-J6X"
+   ],
+   "fuente": "MANN-FILTER CU 21 021",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu21021_mann-filter.html",
+   "aplicabilidad": "Mazda 3 (BP) 1.5/2.0/2.5 desde 01/19. También CX-30"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-30",
+   "categoria": "Filtro Aire",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "C 26 067",
+   "referencias": [
+    "PAH9-13-3A0A",
+    "PAJ8-13-3A0A"
+   ],
+   "fuente": "MANN-FILTER C 26 067",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c26067_mann-filter.html",
+   "aplicabilidad": "CX-30 (DM) 2.0 y 2.5 Skyactiv-G desde 09/19. También Mazda 3 (BP)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-30",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "CU 21 021",
+   "referencias": [
+    "BDGF-61-J6X"
+   ],
+   "fuente": "MANN-FILTER CU 21 021",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu21021_mann-filter.html",
+   "aplicabilidad": "CX-30 (DM) desde 07/19. También Mazda 3 (BP)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-5",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "P 49 045",
+   "referencias": [],
+   "fuente": "Brembo P 49 045",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mazda-cx-5-ke-gh-2-5-awd/000111891-1",
+   "aplicabilidad": "CX-5 (KE) (ficha 2.5 AWD 02/15-02/17)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-5",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "09.C654.11",
+   "referencias": [
+    "09.D628.11"
+   ],
+   "fuente": "Brembo 09.C654.11",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mazda-cx-5-ke-gh-2-5-awd/000111891-1",
+   "aplicabilidad": "CX-5 (KE): 09.C654.11 hasta 08/2015; 09.D628.11 desde 09/2015"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-5",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "09.D628.11",
+   "referencias": [],
+   "fuente": "Brembo 09.D628.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mazda-cx-5-kf-2-0/000134042-1",
+   "aplicabilidad": "CX-5 (KE) desde 09/2015 y CX-5 (KF) desde 03/18, disco ventilado 297 mm"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-5",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "P 49 045",
+   "referencias": [
+    "P 54 059"
+   ],
+   "fuente": "Brembo P 49 045",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mazda-cx-5-kf-2-0/000134042-1",
+   "aplicabilidad": "CX-5 (KF) desde 03/18: P 49 045 pinza Akebono; P 54 059 pinza Advics"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-5",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "C 27 019",
+   "referencias": [
+    "PEAR-133A0",
+    "PE07-13-3A0A"
+   ],
+   "fuente": "MANN-FILTER C 27 019",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c27019_mann-filter.html",
+   "aplicabilidad": "CX-5 (KE) y (KF/KL) 2.0 y 2.5 Skyactiv-G"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-5",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2025
+   ],
+   "codigo": "CU 24 009",
+   "referencias": [
+    "KD45-61-J6X",
+    "KD4561J6X 9A"
+   ],
+   "fuente": "MANN-FILTER CU 24 009",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu24009_mann-filter.html",
+   "aplicabilidad": "CX-5 (KE) y (KF) 2.0 y 2.5 Skyactiv-G, KF hasta 08/25"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-2",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2011,
+    2014
+   ],
+   "codigo": "P 49 057",
+   "referencias": [
+    "P 16 013"
+   ],
+   "fuente": "Brembo P 49 057",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mazda-2-de-dh-1-3-dejfs/000124195-1",
+   "aplicabilidad": "Mazda 2 (DE) 06/11-11/14 (ficha 1.3): P 49 057 sin paquete deportivo; P 16 013 con paquete deportivo"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-2",
+   "categoria": "Disco Del.",
+   "años": [
+    2011,
+    2014
+   ],
+   "codigo": "09.A968.11",
+   "referencias": [],
+   "fuente": "Brembo 09.A968.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mazda-2-de-dh-1-3-dejfs/000124195-1",
+   "aplicabilidad": "Mazda 2 (DE) 06/11-11/14, disco ventilado 258 mm (ficha 1.3)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-2",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "C 23 018",
+   "referencias": [
+    "P501-133A0-Z03",
+    "P501-133A0",
+    "P53N-13-3A0",
+    "P501-133A0-Y05",
+    "P5011-33A0 9A"
+   ],
+   "fuente": "MANN-FILTER C 23 018",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c23018_mann-filter.html",
+   "aplicabilidad": "Mazda 2 (DJ) 1.5 Skyactiv-G 115 (85 kW) desde 08/14; las versiones de 75 y 90 hp no aparecen en la ficha"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-2",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "CU 20 018",
+   "referencias": [
+    "DB9L-61-J6X",
+    "D09W6-1J6X9A",
+    "D09W-61-J6X"
+   ],
+   "fuente": "MANN-FILTER CU 20 018",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu20018_mann-filter.html",
+   "aplicabilidad": "Mazda 2 (DL, DJ) 1.5 Skyactiv-G desde 08/14. También CX-3"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-3",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "C 23 041",
+   "referencias": [
+    "PEHH-13-3A0",
+    "PEHH-13-3A0 9A"
+   ],
+   "fuente": "MANN-FILTER C 23 041",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c23041_mann-filter.html",
+   "aplicabilidad": "CX-3 (DK) 2.0 Skyactiv-G desde 02/15"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-3",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "CU 20 018",
+   "referencias": [
+    "DB9L-61-J6X",
+    "D09W6-1J6X9A",
+    "D09W-61-J6X"
+   ],
+   "fuente": "MANN-FILTER CU 20 018",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu20018_mann-filter.html",
+   "aplicabilidad": "CX-3 (DK) 2.0 Skyactiv-G desde 02/15. También Mazda 2 (DJ)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-6",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2013,
+    2018
+   ],
+   "codigo": "P 49 048",
+   "referencias": [],
+   "fuente": "Brembo P 49 048",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mazda-6-saloon-gj-gl-2-0/000123277-1",
+   "aplicabilidad": "Mazda 6 (GJ, GL) 12/12-02/18 (ficha sedán 2.0)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-6",
+   "categoria": "Disco Del.",
+   "años": [
+    2013,
+    2018
+   ],
+   "codigo": "09.C654.11",
+   "referencias": [],
+   "fuente": "Brembo 09.C654.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mazda-6-saloon-gj-gl-2-0/000123277-1",
+   "aplicabilidad": "Mazda 6 (GJ, GL) hasta 02/2019 (ficha sedán 2.0); desde 03/2019 es 09.D628.11"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-6",
+   "categoria": "Filtro Aire",
+   "años": [
+    2013,
+    2024
+   ],
+   "codigo": "C 27 019",
+   "referencias": [
+    "PEAR-133A0",
+    "PE07-13-3A0A"
+   ],
+   "fuente": "MANN-FILTER C 27 019",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c27019_mann-filter.html",
+   "aplicabilidad": "Mazda 6 (GJ, GL) 2.0 y 2.5 desde 12/12"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-6",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2013,
+    2024
+   ],
+   "codigo": "CU 24 009",
+   "referencias": [
+    "KD45-61-J6X",
+    "KD4561J6X 9A"
+   ],
+   "fuente": "MANN-FILTER CU 24 009",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu24009_mann-filter.html",
+   "aplicabilidad": "Mazda 6 (GJ, GL) 2.0/2.5 Skyactiv-G 02/13-05/16 y 2.5 desde 03/18"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "bt-50",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "C 22 024",
+   "referencias": [
+    "U2Y0-13-Z40",
+    "U201-13-Z40",
+    "U2Y0-13-Z40A",
+    "1D011-3Z40"
+   ],
+   "fuente": "MANN-FILTER C 22 024",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c22024_mann-filter.html",
+   "aplicabilidad": "BT-50 II (UR) 3.2 P5AT y 2.2 desde 11/11. Gemelo: Ford Ranger (TKE)"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "bt-50",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "CU 24 006",
+   "referencias": [
+    "UCY0-61-P11"
+   ],
+   "fuente": "MANN-FILTER CU 24 006",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu24006_mann-filter.html",
+   "aplicabilidad": "BT-50 II (UR) 2.2 desde 11/11; el 3.2 aparece en la ficha solo como Ford Ranger. Gemelo: Ford Ranger (TKE)"
+  }
+ ],
+ "unresolved": [
+  "CX-30, CX-3, Mazda 2 (DJ), BT-50 y CX-9: sin ficha Brembo.",
+  "CX-9 filtro de aire C 25 014 y CX-5 2.2 diésel: la ficha no tiene números OE.",
+  "BT-50 TF (2021+): sin ficha MANN ni Brembo.",
+  "Mazda 2 (DE) filtros: solo pistas en una guía MANN (C 3220, CU 23 001-2), sin ficha de producto."
+ ]
+}

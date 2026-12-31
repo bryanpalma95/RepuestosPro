@@ -1,0 +1,288 @@
+{
+ "metadata": {
+  "block": 21,
+  "title": "Ford: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "P 24 153",
+   "referencias": [
+    "P 24 225"
+   ],
+   "fuente": "Brembo P 24 153",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-ranger-tke-2-2-tdci/000012573-1",
+   "aplicabilidad": "Ranger (TKE) desde 04/11: P 24 153 suspensión estándar; P 24 225 desde 03/2019 con suspensión deportiva. Ficha Brembo de la versión 2.2 TDCi"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "09.C424.11",
+   "referencias": [],
+   "fuente": "Brembo 09.C424.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-ranger-tke-2-2-tdci/000012573-1",
+   "aplicabilidad": "Ranger (TKE) desde 04/11, disco ventilado 302 mm. Ficha Brembo de la versión 2.2 TDCi"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "C 22 024",
+   "referencias": [
+    "AB39-9601-AB",
+    "1720 719",
+    "1921 356"
+   ],
+   "fuente": "MANN-FILTER C 22 024",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c22024_mann-filter.html",
+   "aplicabilidad": "Ranger 2012 (TKE) 2.2 TDCi y 3.2 TDCi desde 04/11; no lista el 2.0 EcoBlue. Gemelo: Mazda BT-50 II"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "CU 24 006",
+   "referencias": [
+    "AB3919N619A",
+    "1718 237",
+    "2286591"
+   ],
+   "fuente": "MANN-FILTER CU 24 006",
+   "url": "https://www.mann-filter.com/ph-en/catalog/search-results/product.html/cu24006_mann-filter.html",
+   "aplicabilidad": "Ranger 2012 (TKE) 2.2/3.2 TDCi y 2.0 EcoBlue. Gemelo: Mazda BT-50 II"
+  },
+  {
+   "marca": "ford",
+   "modelo": "transit",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "P 24 152",
+   "referencias": [
+    "P 24 187"
+   ],
+   "fuente": "Brembo P 24 152",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-transit-v363-van-fcd-fdd-2-2-tdci-rwd/000101102-1",
+   "aplicabilidad": "Transit V363 desde 08/13: P 24 152 con rueda simple; P 24 187 con rueda doble trasera"
+  },
+  {
+   "marca": "ford",
+   "modelo": "transit",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "09.C243.10",
+   "referencias": [
+    "09.C644.11",
+    "09.C240.10",
+    "09.E834.10"
+   ],
+   "fuente": "Brembo 09.C243.10",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-transit-v363-van-fcd-fdd-2-0-ecoblue/000119467-1",
+   "aplicabilidad": "Transit V363: 09.C243.10 (308 mm) tipo 330/350/430/470 rueda simple; 09.C644.11 rueda doble o llanta de aleación desde 06/2019; 09.C240.10 (288 mm) tipo 290/310; 09.E834.10 desde 06/2019"
+  },
+  {
+   "marca": "ford",
+   "modelo": "transit",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "C 28 100",
+   "referencias": [
+    "C 35 009"
+   ],
+   "fuente": "MANN-FILTER C 28 100",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/c28100_mann-filter.html",
+   "aplicabilidad": "Transit 2014 2.2 TDCi 08/13-12/18: C 28 100 tracción trasera y 4x4; C 35 009 tracción delantera. El 2.0 EcoBlue no se verificó"
+  },
+  {
+   "marca": "ford",
+   "modelo": "transit",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "CU 29 007",
+   "referencias": [
+    "BK21-18D543-AA",
+    "1812 679"
+   ],
+   "fuente": "MANN-FILTER CU 29 007",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu29007_mann-filter.html",
+   "aplicabilidad": "Transit 2014 2.2 TDCi y 2.0 EcoBlue desde 08/13"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ecosport",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2013,
+    2022
+   ],
+   "codigo": "P 24 061",
+   "referencias": [],
+   "fuente": "Brembo P 24 061",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-ecosport-1-5-tdci/000039881-1",
+   "aplicabilidad": "EcoSport 1.6 Ti-VCT, 1.5 TDCi y 1.0 EcoBoost 2012-2022"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ecosport",
+   "categoria": "Disco Del.",
+   "años": [
+    2013,
+    2017
+   ],
+   "codigo": "09.D216.11",
+   "referencias": [],
+   "fuente": "Brembo 09.D216.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-ecosport-1-5-tdci/000039881-1",
+   "aplicabilidad": "EcoSport hasta 10/2017, disco ventilado 278 mm"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ecosport",
+   "categoria": "Disco Del.",
+   "años": [
+    2018,
+    2022
+   ],
+   "codigo": "09.D050.11",
+   "referencias": [],
+   "fuente": "Brembo 09.D050.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-ecosport-1-5-tdci/000039881-1",
+   "aplicabilidad": "EcoSport desde 11/2017, disco 300 mm (visto en la ficha 1.5 TDCi)"
+  },
+  {
+   "marca": "ford",
+   "modelo": "focus",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "P 16 013",
+   "referencias": [
+    "P 24 061"
+   ],
+   "fuente": "Brembo P 16 013",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-focus-iii-1-6-ti/000008015-1",
+   "aplicabilidad": "Focus III 1.6 Ti 07/10-12/17: P 16 013; P 24 061 para pinza Motorcraft"
+  },
+  {
+   "marca": "ford",
+   "modelo": "focus",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "09.A905.11",
+   "referencias": [
+    "09.9468.11"
+   ],
+   "fuente": "Brembo 09.A905.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-focus-iii-1-6-ti/000008015-1",
+   "aplicabilidad": "Focus III: 09.A905.11 (278 mm) sin paquete deportivo; 09.9468.11 (300 mm) con paquete deportivo"
+  },
+  {
+   "marca": "ford",
+   "modelo": "fiesta",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "P 24 072",
+   "referencias": [
+    "P 24 151"
+   ],
+   "fuente": "Brembo P 24 072",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-fiesta-vi-cb1-ccn-1-6-ti/000058969-1",
+   "aplicabilidad": "Fiesta VI (CB1, CCN) 1.6 Ti 09/12-04/17 con freno trasero de tambor: P 24 072 o P 24 151 según pinza"
+  },
+  {
+   "marca": "ford",
+   "modelo": "fiesta",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "09.A968.21",
+   "referencias": [
+    "09.C422.11"
+   ],
+   "fuente": "Brembo 09.A968.21",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-fiesta-vi-cb1-ccn-1-6-ti/000058969-1",
+   "aplicabilidad": "Fiesta VI: 09.A968.21 (258 mm) con tambor trasero; 09.C422.11 (278 mm) con disco trasero"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "P 24 188",
+   "referencias": [],
+   "fuente": "Brembo P 24 188",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-usa-edge-2-0-tdci-awd/000117197-1",
+   "aplicabilidad": "Edge 08/15-07/18; ficha Brembo de la versión 2.0 TDCi AWD"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "09.N284.21",
+   "referencias": [],
+   "fuente": "Brembo 09.N284.21",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ford-usa-edge-2-0-tdci-awd/000117197-1",
+   "aplicabilidad": "Edge 08/15-07/18 con freno de 17\", disco 316 mm; ficha 2.0 TDCi AWD"
+  }
+ ],
+ "unresolved": [
+  "Escape/Kuga II: la ficha Brembo Kuga II muestra dos pastillas delanteras distintas (P 24 157 y P 24 158) sin una condición clara para Chile; no se aplica.",
+  "Ranger P703 (2023+), Kuga III, Explorer, F-150, Mustang S550, Territory y Bronco Sport: sin ficha Brembo o MANN útil.",
+  "Transit 2.0 EcoBlue filtro de aire: sin ficha MANN.",
+  "Transit: en la ficha 2.2 la P 24 171 figura para rueda simple y en la ficha EcoBlue para rueda doble; por la contradicción no se aplica."
+ ]
+}

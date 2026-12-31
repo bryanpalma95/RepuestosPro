@@ -1,0 +1,582 @@
+{
+ "metadata": {
+  "block": 25,
+  "title": "Mitsubishi: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "P 54 055",
+   "referencias": [],
+   "fuente": "Brembo P 54 055",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mitsubishi-l200-triton-ka-t-kb-t-2-5-di-d-4wd-kb4t/000024544-1",
+   "aplicabilidad": "L200 / Triton (KB4T) 2.5 DI-D 10/07-12/15"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "09.A868.11",
+   "referencias": [
+    "09.D576.11"
+   ],
+   "fuente": "Brembo 09.A868.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mitsubishi-l200-triton-ka-t-kb-t-2-5-di-d-4wd-kb4t/000024544-1",
+   "aplicabilidad": "L200 / Triton (KB4T) 2.5 DI-D 10/07-12/15, disco ventilado 294 mm; 09.D576.11 también aparece para vehículos con ABS"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "C 24 011",
+   "referencias": [
+    "1500A358",
+    "X1500A098",
+    "1500A098"
+   ],
+   "fuente": "MANN-FILTER C 24 011",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c24011_mann-filter.html",
+   "aplicabilidad": "L 200 2.5 DI-D 4D56 02/06-12/15"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "W 9066",
+   "referencias": [
+    "MZ 690903",
+    "TS 200006",
+    "MZ 690411",
+    "1230A045",
+    "1230A186",
+    "1230A114",
+    "F 1230A114",
+    "15200W010P"
+   ],
+   "fuente": "MANN-FILTER W 9066",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/w9066_mann-filter.html",
+   "aplicabilidad": "L 200 2.5 DI-D 4D56 02/06-12/15. También Pajero Sport II (KH)"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "CU 2141",
+   "referencias": [
+    "TS200001",
+    "7803A004",
+    "7803A109",
+    "F7 803A004",
+    "7803A112",
+    "MZ690961"
+   ],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "Triton (L200) 2.5 DI-D 4D56 hasta 12/15 y 2.4 DI-D 4N15 (KK, KL) desde 07/15. También Fiat Fullback"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2018
+   ],
+   "codigo": "09.A868.11",
+   "referencias": [
+    "09.D576.11"
+   ],
+   "fuente": "Brembo 09.A868.11",
+   "url": "https://www.bremboparts.com/europe/es/catalogue/mitsubishi-l200-triton-kj-kk-kl-2-4-di-d-4wd-kj0t/000116161-1",
+   "aplicabilidad": "L200 / Triton (KJ, KK, KL) hasta 10/2018; 09.D576.11 solo para la serie C05"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Disco Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "09.E069.11",
+   "referencias": [],
+   "fuente": "Brembo 09.E069.11",
+   "url": "https://www.bremboparts.com/europe/es/catalogue/mitsubishi-l200-triton-kj-kk-kl-2-4-di-d-4wd-kj0t/000116161-1",
+   "aplicabilidad": "L200 / Triton (KJ, KK, KL) desde 11/2018, disco ventilado 321 mm. También Pajero Sport III"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "C 22 039",
+   "referencias": [
+    "1500A608"
+   ],
+   "fuente": "MANN-FILTER C 22 039",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c22039_mann-filter.html",
+   "aplicabilidad": "L 200 2400 DI-D (KK, KL) 4N15 desde 07/15. También Pajero Sport (QE) y Fiat Fullback"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2015
+   ],
+   "codigo": "P 54 055",
+   "referencias": [],
+   "fuente": "Brembo P 54 055",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mitsubishi-pajero-sport-ii-kh-kg-2-5-di-d-4wd-kh4w/000033508-1",
+   "aplicabilidad": "Pajero Sport II (KH) 2.5 DI-D desde 07/08. También L200 KB4T"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2015
+   ],
+   "codigo": "09.A868.11",
+   "referencias": [],
+   "fuente": "Brembo 09.A868.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mitsubishi-pajero-sport-ii-kh-kg-2-5-di-d-4wd-kh4w/000033508-1",
+   "aplicabilidad": "Pajero Sport II (KH) 2.5 DI-D desde 07/08, disco 294 mm"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2012,
+    2015
+   ],
+   "codigo": "W 9066",
+   "referencias": [
+    "MZ 690903",
+    "TS 200006",
+    "MZ 690411",
+    "1230A045",
+    "1230A186",
+    "1230A114",
+    "F 1230A114",
+    "15200W010P"
+   ],
+   "fuente": "MANN-FILTER W 9066",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/w9066_mann-filter.html",
+   "aplicabilidad": "Pajero / Montero Sport II (KH) 2.5 DI-D 4D56 desde 09/08"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "P 54 059",
+   "referencias": [],
+   "fuente": "Brembo P 54 059",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/mitsubishi-pajero-sport-iii-ks-2-4-di-d-4x4-ks1w/000116340-1",
+   "aplicabilidad": "Pajero Sport III (KS) 2.4 DI-D desde 08/15"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "09.E069.11",
+   "referencias": [],
+   "fuente": "Brembo 09.E069.11",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/mitsubishi-pajero-sport-iii-ks-2-4-di-d-4x4-ks1w/000116340-1",
+   "aplicabilidad": "Pajero Sport III (KS) 2.4 DI-D desde 08/15, disco 321 mm. También L200 desde 11/2018"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "C 22 039",
+   "referencias": [
+    "1500A608"
+   ],
+   "fuente": "MANN-FILTER C 22 039",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c22039_mann-filter.html",
+   "aplicabilidad": "Pajero Sport (QE) 2.4 DI-D 4N15 desde 08/15. También L200 (KK, KL)"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "CU 2141",
+   "referencias": [
+    "TS200001",
+    "7803A004",
+    "7803A109",
+    "F7 803A004",
+    "7803A112",
+    "MZ690961"
+   ],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "Pajero Sport (QE) 2.4 DI-D 4N15 desde 08/15"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "P 54 030",
+   "referencias": [
+    "P54030N"
+   ],
+   "fuente": "Brembo P 54 030",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mitsubishi-asx-ga-w-1-6-lpg/000133090-1",
+   "aplicabilidad": "ASX (GA) desde 06/10; P54030N es la versión cerámica"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "09.N264.11",
+   "referencias": [],
+   "fuente": "Brembo 09.N264.11",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mitsubishi-asx-ga-w-1-6-lpg/000133090-1",
+   "aplicabilidad": "ASX (GA) desde 01/2013, disco ventilado 294 mm"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "C 25 654",
+   "referencias": [
+    "FR 968274",
+    "1500A513",
+    "MR 968274",
+    "MZ 690975",
+    "C 27 003/1"
+   ],
+   "fuente": "MANN-FILTER C 25 654",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c25654_mann-filter.html",
+   "aplicabilidad": "ASX 1.6 4A92 desde 02/12: C 25 654; ASX 2.0 4B11: C 27 003/1. Gemelos: Citroën C4 Aircross y Peugeot 4008"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "CU 2141",
+   "referencias": [
+    "TS200001",
+    "7803A004",
+    "7803A109",
+    "F7 803A004",
+    "7803A112",
+    "MZ690961"
+   ],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "ASX 1.6 4A92, 2.0 4B11 y 2.4 4B12 desde 04/10. Gemelos: Citroën C4 Aircross y Peugeot 4008"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2010,
+    2012
+   ],
+   "codigo": "P54017N",
+   "referencias": [],
+   "fuente": "Brembo P54017N",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mitsubishi-outlander-ii-cw-w-2-4-4wd-cw5w/000022492-1",
+   "aplicabilidad": "Outlander II (CW) 09/07-11/12"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Disco Del.",
+   "años": [
+    2010,
+    2012
+   ],
+   "codigo": "09.A738.11",
+   "referencias": [],
+   "fuente": "Brembo 09.A738.11",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mitsubishi-outlander-ii-cw-w-2-4-4wd-cw5w/000022492-1",
+   "aplicabilidad": "Outlander II (CW) desde 07/2008, disco 294 mm"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2012
+   ],
+   "codigo": "C 27 003/1",
+   "referencias": [
+    "1500A023",
+    "MZ690445",
+    "1500A086",
+    "TS 200021",
+    "MZ690970"
+   ],
+   "fuente": "MANN-FILTER C 27 003/1",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c27003/1_mann-filter.html",
+   "aplicabilidad": "Outlander II 2.0 4B11 y 2.4 4B12 hasta 11/12"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2021
+   ],
+   "codigo": "CU 2141",
+   "referencias": [
+    "TS200001",
+    "7803A004",
+    "7803A109",
+    "F7 803A004",
+    "7803A112",
+    "MZ690961"
+   ],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "Outlander II (CW) y III (GF) 4B11/4B12"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Disco Del.",
+   "años": [
+    2013,
+    2021
+   ],
+   "codigo": "09.A738.11",
+   "referencias": [
+    "09.N264.11"
+   ],
+   "fuente": "Brembo 09.A738.11",
+   "url": "https://www.bremboparts.com/america/en/catalogue/mitsubishi-outlander-iii-gg-w-gf-w-zj-zl-zk-2-0-gf7w/000056336-1",
+   "aplicabilidad": "Outlander III (GF) 08/12-12/22 (ficha 2.0): la ficha lista 09.A738.11 y 09.N264.11 sin decir cuál va en cada versión"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Filtro Aire",
+   "años": [
+    2013,
+    2021
+   ],
+   "codigo": "C 25 654",
+   "referencias": [
+    "FR 968274",
+    "1500A513",
+    "MR 968274",
+    "MZ 690975"
+   ],
+   "fuente": "MANN-FILTER C 25 654",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c25654_mann-filter.html",
+   "aplicabilidad": "Outlander III 2.0 4B11 y 2.4 4B12 desde 07/12"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "lancer",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2010,
+    2018
+   ],
+   "codigo": "P 54 030",
+   "referencias": [
+    "P54030N"
+   ],
+   "fuente": "Brembo P 54 030",
+   "url": "https://www.bremboparts.com/asiapacific/ko/catalogue/mitsubishi-lancer-viii-cy-a-cz-a-2-0/000012179-1",
+   "aplicabilidad": "Lancer VIII (CY) 2.0 desde 01/09"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "lancer",
+   "categoria": "Disco Del.",
+   "años": [
+    2010,
+    2018
+   ],
+   "codigo": "09.B647.11",
+   "referencias": [
+    "09.N264.11"
+   ],
+   "fuente": "Brembo 09.B647.11",
+   "url": "https://www.bremboparts.com/asiapacific/ko/catalogue/mitsubishi-lancer-viii-cy-a-cz-a-2-0/000012179-1",
+   "aplicabilidad": "Lancer VIII (CY) 2.0: la ficha lista 09.B647.11 (276 mm) y 09.N264.11 (294 mm) sin condición"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "lancer",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2018
+   ],
+   "codigo": "C 27 003/1",
+   "referencias": [
+    "1500A023",
+    "MZ690445",
+    "1500A086",
+    "TS 200021",
+    "MZ690970",
+    "C 25 654"
+   ],
+   "fuente": "MANN-FILTER C 27 003/1",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c27003/1_mann-filter.html",
+   "aplicabilidad": "Lancer VIII 2.0 4B11 y 1.6 4A92 hasta 01/12: C 27 003/1; 1.6 4A92 desde 02/12: C 25 654"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "lancer",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2018
+   ],
+   "codigo": "CU 2141",
+   "referencias": [
+    "TS200001",
+    "7803A004",
+    "7803A109",
+    "F7 803A004",
+    "7803A112",
+    "MZ690961"
+   ],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "Lancer VIII 1.6 4A92, 2.0 4B11 y 2.4 4B12"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "eclipse-cross",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 2141",
+   "referencias": [
+    "TS200001",
+    "7803A004",
+    "7803A109",
+    "F7 803A004",
+    "7803A112",
+    "MZ690961"
+   ],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "Eclipse Cross 1.5 T-MIVEC 4B40 desde 10/17 y 2.4 4B12 desde 01/21"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "mirage",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "C 26 027",
+   "referencias": [
+    "1500A399",
+    "1500A617"
+   ],
+   "fuente": "MANN-FILTER C 26 027",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c26027_mann-filter.html",
+   "aplicabilidad": "Mirage 1.2 3A92 desde 10/13. También Space Star II"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "mirage",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "CU 23 000-2",
+   "referencias": [
+    "MR 460201",
+    "MZ 311917",
+    "MR 227823",
+    "XZ 311917",
+    "XZ 311917D"
+   ],
+   "fuente": "MANN-FILTER CU 23 000-2",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu23000-2_mann-filter.html",
+   "aplicabilidad": "Mirage 1.2 3A92 desde 10/13, con aire acondicionado"
+  }
+ ],
+ "unresolved": [
+  "L200 (KL) pastillas: la ficha Brembo muestra P 54 055 solo para la versión C05 y no explica qué es C05; no se aplica.",
+  "W 610/3 (sucesor del W 610/82 de tu ejemplo): su tabla lista L200 KL, Pajero Sport III, ASX, Outlander, Lancer, Mirage y Eclipse Cross, pero la ficha no tiene números OE; no se aplica.",
+  "L300, Eclipse Cross (frenos y aire), Mirage (frenos) y Outlander IV: sin ficha útil.",
+  "Pajero Sport II (KH) filtro de aire C 24 011: la fila de la ficha termina en 05/10."
+ ]
+}
