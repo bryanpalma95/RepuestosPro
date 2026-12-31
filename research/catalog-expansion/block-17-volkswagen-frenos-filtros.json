@@ -1,0 +1,404 @@
+{
+  "metadata": {
+    "block": 17,
+    "title": "Volkswagen: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+    "generatedAt": "2026-12-31",
+    "market": "Chile",
+    "status": "research-candidates",
+    "method": "Mismo criterio de los bloques 14-16. Cuando la ficha divide por código PR de frenos se guardan todas las alternativas y se explica en details. Las fichas Brembo de año modelo (estilo EE.UU.) se aplican solo a ese año.",
+    "constraints": [
+      "Nada desde memoria.",
+      "Amarok aire C 32 010 es la versión para ambientes con polvo; la estándar C 32 013 no se verificó y no se aplica."
+    ]
+  },
+  "candidates": [
+    {
+      "marca": "volkswagen",
+      "modelo": "amarok",
+      "categoria": "Filtro Combustible",
+      "años": [
+        2011,
+        2019
+      ],
+      "codigo": "WK 10 034 z",
+      "referencias": [
+        "2H0127401D",
+        "2H0127401G",
+        "2H6127401D",
+        "2H6127401E"
+      ],
+      "fuente": "MANN-FILTER WK 10 034 z",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/wk10034z_mann-filter.html",
+      "aplicabilidad": "Amarok (2H) 2.0 TDI CDCA/CDBA/CNFA/CNFB/CNEA, con sensor de agua, 01/10-07/19 (MANN WK 10 034 z)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "amarok",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2011,
+        2019
+      ],
+      "codigo": "CU 2842",
+      "referencias": [],
+      "fuente": "MANN-FILTER CU 2842",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2842_mann-filter.html",
+      "aplicabilidad": "Amarok (2H) 2.0 TDI 02/11-07/19 (MANN CU 2842; número OE no legible en la ficha)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "amarok",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2013,
+        2013
+      ],
+      "codigo": "P 24 064",
+      "referencias": [],
+      "fuente": "Brembo P 24 064",
+      "url": "https://www.bremboparts.com/america/pt/catalogue/volkswagen-amarok-startline/AMT0180512-1",
+      "aplicabilidad": "Amarok (2H) año modelo 2013 (Brembo P 24 064, sistema Bosch)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "amarok",
+      "categoria": "Disco Del.",
+      "años": [
+        2013,
+        2013
+      ],
+      "codigo": "09.B973.11",
+      "referencias": [],
+      "fuente": "Brembo 09.B973.11",
+      "url": "https://www.bremboparts.com/america/pt/catalogue/volkswagen-amarok-startline/AMT0180512-1",
+      "aplicabilidad": "Amarok (2H) año modelo 2013, disco ventilado 303 mm (Brembo 09.B973.11)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "polo",
+      "categoria": "Filtro Aire",
+      "años": [
+        2018,
+        2026
+      ],
+      "codigo": "C 22 035",
+      "referencias": [
+        "04C129620A"
+      ],
+      "fuente": "MANN-FILTER C 22 035",
+      "url": "https://www.mann-filter.com/ph-en/catalog/search-results/product.html/c22035_mann-filter.html",
+      "aplicabilidad": "Polo VI (AW) 1.0 TSI desde 07/17 (MANN C 22 035). El 1.6 MPI sigue pendiente."
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "polo",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2018,
+        2026
+      ],
+      "codigo": "FP 26 021",
+      "referencias": [
+        "2Q0819644",
+        "2Q0819669"
+      ],
+      "fuente": "MANN-FILTER FP 26 021",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/fp26021_mann-filter.html",
+      "aplicabilidad": "Polo VI (AW) desde 07/17 (MANN FP 26 021; también CU 26 021 / CUK 26 021)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "t-cross",
+      "categoria": "Filtro Aire",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "C 22 035",
+      "referencias": [
+        "04C129620A"
+      ],
+      "fuente": "MANN-FILTER C 22 035",
+      "url": "https://www.mann-filter.com/ph-en/catalog/search-results/product.html/c22035_mann-filter.html",
+      "aplicabilidad": "T-Cross (C11) 1.0 TSI desde 12/18 (MANN C 22 035)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "t-cross",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "FP 26 021",
+      "referencias": [
+        "2Q0819644",
+        "2Q0819669"
+      ],
+      "fuente": "MANN-FILTER FP 26 021",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/fp26021_mann-filter.html",
+      "aplicabilidad": "T-Cross (C11) 1.0 TSI desde 12/18 y 1.5 TSI desde 01/20 (MANN FP 26 021)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "nivus",
+      "categoria": "Filtro Aire",
+      "años": [
+        2021,
+        2026
+      ],
+      "codigo": "C 22 035",
+      "referencias": [
+        "04C129620A"
+      ],
+      "fuente": "MANN-FILTER C 22 035",
+      "url": "https://www.mann-filter.com/ph-en/catalog/search-results/product.html/c22035_mann-filter.html",
+      "aplicabilidad": "Nivus 1.0 TSI desde 06/20 (MANN C 22 035)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "virtus",
+      "categoria": "Filtro Aire",
+      "años": [
+        2018,
+        2026
+      ],
+      "codigo": "C 22 035",
+      "referencias": [
+        "04C129620A"
+      ],
+      "fuente": "MANN-FILTER C 22 035",
+      "url": "https://www.mann-filter.com/ph-en/catalog/search-results/product.html/c22035_mann-filter.html",
+      "aplicabilidad": "Virtus 1.0 TSI y 1.6 MSI desde 01/18 (MANN C 22 035)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "golf",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2013,
+        2020
+      ],
+      "codigo": "CU 26 009",
+      "referencias": [],
+      "fuente": "MANN-FILTER CU 26 009",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/cu26009_mann-filter.html",
+      "aplicabilidad": "Golf VII (5G) 1.2/1.4/1.5 TSI desde 11/12 (MANN CU 26 009; número OE no legible en la ficha)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "jetta",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "CU 26 009",
+      "referencias": [],
+      "fuente": "MANN-FILTER CU 26 009",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/cu26009_mann-filter.html",
+      "aplicabilidad": "Jetta VII (BU3) 1.4 TSI desde 12/17 (MANN CU 26 009)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "tiguan",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2017,
+        2026
+      ],
+      "codigo": "CU 26 009",
+      "referencias": [],
+      "fuente": "MANN-FILTER CU 26 009",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/cu26009_mann-filter.html",
+      "aplicabilidad": "Tiguan II (AD) 1.4/1.5 TSI desde 02/16 (MANN CU 26 009)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "taos",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2021,
+        2026
+      ],
+      "codigo": "CU 26 009",
+      "referencias": [],
+      "fuente": "MANN-FILTER CU 26 009",
+      "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/cu26009_mann-filter.html",
+      "aplicabilidad": "Taos 1.4 TSI y 1.6 MPI desde 06/21 (MANN CU 26 009)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "jetta",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2012,
+        2018
+      ],
+      "codigo": "CU 2939",
+      "referencias": [
+        "1K1819653",
+        "1K1819653A",
+        "1K0819644",
+        "1K0819644A",
+        "1K0819644B"
+      ],
+      "fuente": "MANN-FILTER CU 2939",
+      "url": "https://www.mann-filter.com/in-en/catalogue/search-results/product.html/cu2939_mann-filter.html",
+      "aplicabilidad": "Jetta VI (162) 1.4 TSI y 2.0 TDI desde 01/11 (MANN CU 2939)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "jetta",
+      "categoria": "Filtro Aire",
+      "años": [
+        2016,
+        2018
+      ],
+      "codigo": "C 27 009",
+      "referencias": [
+        "04E129620"
+      ],
+      "fuente": "MANN-FILTER C 27 009",
+      "url": "https://www.mann-filter.com/ca-en/catalog/search-results/product.html/c27009_mann-filter.html",
+      "aplicabilidad": "Solo Jetta VI 1.4 TSI CZTA, años modelo 2016-2018 (MANN C 27 009)"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "golf",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2020
+      ],
+      "codigo": "P 85 126",
+      "referencias": [
+        "P 85 137",
+        "P 85 146"
+      ],
+      "fuente": "Brembo P 85 126 / P 85 137 / P 85 146",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/vw-golf-vii-5g1-bq1-be1-be2-1-4-tsi/000105911-1",
+      "aplicabilidad": "Golf VII (5G) 1.4 TSI 05/14-08/20: P 85 126 (TRW), P 85 137 o P 85 146 (Teves); según el código PR de frenos de la etiqueta del vehículo"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "golf",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2020
+      ],
+      "codigo": "09.9145.11",
+      "referencias": [
+        "09.C547.11",
+        "09.9772.11",
+        "09.C306.11"
+      ],
+      "fuente": "Brembo 09.9145.11 / 09.C547.11 / 09.9772.11 / 09.C306.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/vw-golf-vii-5g1-bq1-be1-be2-1-4-tsi/000105911-1",
+      "aplicabilidad": "Golf VII (5G) 1.4 TSI: 276 mm 09.C547.11, 288 mm 09.9145.11, 312 mm 09.9772.11 o 340 mm 09.C306.11; según el código PR de frenos de la etiqueta del vehículo"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "jetta",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2011,
+        2017
+      ],
+      "codigo": "P 85 075",
+      "referencias": [
+        "P 85 146",
+        "P 61 076"
+      ],
+      "fuente": "Brembo P 85 075 / P 85 146 / P 61 076",
+      "url": "https://www.bremboparts.com/america/en/catalogue/vw-jetta-iv-162-163-av3-av2-2-0/000009753-1",
+      "aplicabilidad": "Jetta VI (162/163) 06/10-12/17: P 85 075, P 85 146 o P 61 076; según el código PR de frenos de la etiqueta del vehículo"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "jetta",
+      "categoria": "Disco Del.",
+      "años": [
+        2011,
+        2017
+      ],
+      "codigo": "09.9167.11",
+      "referencias": [
+        "09.9145.11",
+        "09.9772.11"
+      ],
+      "fuente": "Brembo 09.9167.11 / 09.9145.11 / 09.9772.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/vw-jetta-iv-162-163-av3-av2-2-0/000009753-1",
+      "aplicabilidad": "Jetta VI (162/163): 280 mm 09.9167.11, 288 mm 09.9145.11 o 312 mm 09.9772.11; según el código PR de frenos de la etiqueta del vehículo"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "tiguan",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2017,
+        2023
+      ],
+      "codigo": "P 85 126",
+      "referencias": [
+        "P 85 147",
+        "P 85 144"
+      ],
+      "fuente": "Brembo P 85 126 / P 85 147 / P 85 144",
+      "url": "https://www.bremboparts.com/america/en/catalogue/vw-tiguan-ad1-ax1-1-4-tsi/000119768-1",
+      "aplicabilidad": "Tiguan II (AD1) 1.4 TSI 05/16-03/22 y 2.0 TSI 4motion 01/16-04/24: P 85 126, P 85 147 o P 85 144; según el código PR de frenos de la etiqueta del vehículo"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "tiguan",
+      "categoria": "Disco Del.",
+      "años": [
+        2017,
+        2023
+      ],
+      "codigo": "09.9772.11",
+      "referencias": [
+        "09.C306.11"
+      ],
+      "fuente": "Brembo 09.9772.11 / 09.C306.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/vw-tiguan-ad1-ax1-1-4-tsi/000119768-1",
+      "aplicabilidad": "Tiguan II (AD1): 312 mm 09.9772.11 o 340 mm 09.C306.11; según el código PR de frenos de la etiqueta del vehículo"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "taos",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2022,
+        2022
+      ],
+      "codigo": "P 85 147",
+      "referencias": [
+        "P 85 126"
+      ],
+      "fuente": "Brembo P 85 147 / P 85 126",
+      "url": "https://www.bremboparts.com/america/en/catalogue/volkswagen-taos-all/AMT0197595-1",
+      "aplicabilidad": "Taos año modelo 2022: P 85 147 (PR-1ZL) o P 85 126"
+    },
+    {
+      "marca": "volkswagen",
+      "modelo": "taos",
+      "categoria": "Disco Del.",
+      "años": [
+        2022,
+        2022
+      ],
+      "codigo": "09.9772.11",
+      "referencias": [],
+      "fuente": "Brembo 09.9772.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/volkswagen-taos-all/AMT0197595-1",
+      "aplicabilidad": "Taos año modelo 2022, disco 312 mm (Brembo 09.9772.11, PR-1ZL)"
+    }
+  ],
+  "unresolved": [
+    "Gol/Saveiro/Voyage G5-G6 1.6: sin ficha MANN; Brembo solo años modelo 2010 y 2013 sin generación clara.",
+    "Polo/Virtus/T-Cross/Nivus frenos, Golf VIII, Jetta VII, Amarok II: sin ficha Brembo.",
+    "Golf VII / Tiguan pastilla P 85 124: revisar eje en la ficha."
+  ]
+}
