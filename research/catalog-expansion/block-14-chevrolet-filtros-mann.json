@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "block": 14,
+    "title": "Chevrolet: números OEM de filtros desde el catálogo oficial MANN-FILTER",
+    "generatedAt": "2026-12-31",
+    "market": "Chile",
+    "status": "research-candidates",
+    "method": "Para cada modelo y motor se buscó la ficha de producto del catálogo oficial MANN-FILTER (mann-filter.com). Solo se acepta un número cuando la misma ficha lo lista como número OE de GM, Daewoo/Chevrolet, Opel o Isuzu y su tabla de aplicaciones nombra el modelo con el mismo código de motor y fechas que se superponen con el año del catálogo. Se publican como 'candidate': confirmar con VIN antes de vender o instalar.",
+    "constraints": [
+      "No se infieren números desde memoria ni desde otros modelos.",
+      "Solo se aplican años dentro del rango de fabricación de la ficha.",
+      "Las coincidencias dudosas quedan en 'unresolved' y no se aplican."
+    ]
+  },
+  "sources": [
+    {
+      "id": "MANN-W712-75",
+      "publisher": "MANN-FILTER",
+      "title": "W 712/75",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/w712/75_mann-filter.html"
+    },
+    {
+      "id": "MANN-C3028",
+      "publisher": "MANN-FILTER",
+      "title": "C 3028",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c3028_mann-filter.html"
+    },
+    {
+      "id": "MANN-C27107",
+      "publisher": "MANN-FILTER",
+      "title": "C 27107",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c27107_mann-filter.html"
+    },
+    {
+      "id": "MANN-HU612-2X",
+      "publisher": "MANN-FILTER",
+      "title": "HU 612/2 x",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/hu612/2x_mann-filter.html"
+    },
+    {
+      "id": "MANN-C24012-1",
+      "publisher": "MANN-FILTER",
+      "title": "C 24012/1",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c24012/1_mann-filter.html"
+    },
+    {
+      "id": "MANN-C2214",
+      "publisher": "MANN-FILTER",
+      "title": "C 2214",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c2214_mann-filter.html"
+    },
+    {
+      "id": "MANN-C2256",
+      "publisher": "MANN-FILTER",
+      "title": "C 2256",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c2256_mann-filter.html"
+    },
+    {
+      "id": "MANN-W8050",
+      "publisher": "MANN-FILTER",
+      "title": "W 8050",
+      "url": "https://www.mann-filter.com/ph-en/catalog/search-results/product.html/w8050_mann-filter.html"
+    },
+    {
+      "id": "MANN-C24049",
+      "publisher": "MANN-FILTER",
+      "title": "C 24 049",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c24049_mann-filter.html"
+    },
+    {
+      "id": "MANN-PU835X",
+      "publisher": "MANN-FILTER",
+      "title": "PU 835 x",
+      "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/pu835x_mann-filter.html"
+    }
+  ],
+  "candidates": [
+    {
+      "modelo": "optra",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2004,
+        2011
+      ],
+      "referencias": [
+        "96879797",
+        "96458873",
+        "96352845",
+        "94797406",
+        "93745067"
+      ],
+      "sourceId": "MANN-W712-75",
+      "mannCode": "W 712/75",
+      "aplicabilidad": "Optra 1.6 F16D3 07/03-12/11 y 1.8 T18SED 07/03-12/09 (MANN W 712/75)",
+      "marca": "chevrolet",
+      "codigo": "W 712/75"
+    },
+    {
+      "modelo": "optra",
+      "categoria": "Filtro Aire",
+      "años": [
+        2004,
+        2011
+      ],
+      "referencias": [
+        "96553450",
+        "42390442"
+      ],
+      "sourceId": "MANN-C3028",
+      "mannCode": "C 3028",
+      "aplicabilidad": "Optra 1.6 F16D3 07/03-12/11 y 1.8 T18SED 07/03-12/09 (MANN C 3028)",
+      "marca": "chevrolet",
+      "codigo": "C 3028"
+    },
+    {
+      "modelo": "cruze",
+      "categoria": "Filtro Aire",
+      "años": [
+        2013,
+        2020
+      ],
+      "referencias": [
+        "13272719"
+      ],
+      "sourceId": "MANN-C27107",
+      "mannCode": "C 27107",
+      "aplicabilidad": "Solo Cruze 1.4T LUJ desde 08/12 (MANN C 27107). El 1.8 F18D4 sigue pendiente.",
+      "marca": "chevrolet",
+      "codigo": "C 27107"
+    },
+    {
+      "modelo": "tracker",
+      "motorContiene": "F18D4",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2014,
+        2019
+      ],
+      "referencias": [
+        "55594651",
+        "95526685",
+        "93185674"
+      ],
+      "sourceId": "MANN-HU612-2X",
+      "mannCode": "HU 612/2 x",
+      "aplicabilidad": "Trax/Tracker 1.4T LUJ y 1.8 (2H0/F18D4) desde 05/13 (MANN HU 612/2 x)",
+      "marca": "chevrolet",
+      "codigo": "HU 612/2 x"
+    },
+    {
+      "modelo": "tracker",
+      "motorContiene": "F18D4",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2019
+      ],
+      "referencias": [
+        "95021102",
+        "95528550"
+      ],
+      "sourceId": "MANN-C24012-1",
+      "mannCode": "C 24012/1",
+      "aplicabilidad": "Trax/Tracker 1.4T LUJ y 1.8 (2H0) desde 05/13 (MANN C 24012/1)",
+      "marca": "chevrolet",
+      "codigo": "C 24012/1"
+    },
+    {
+      "modelo": "spark",
+      "categoria": "Filtro Aire",
+      "años": [
+        2008,
+        2013
+      ],
+      "referencias": [
+        "96591485",
+        "42390022"
+      ],
+      "sourceId": "MANN-C2214",
+      "mannCode": "C 2214",
+      "aplicabilidad": "Spark (Matiz) 0.8 F8CV 06/05-12/13 y 1.0 B10S 06/05-03/11 (MANN C 2214)",
+      "marca": "chevrolet",
+      "codigo": "C 2214"
+    },
+    {
+      "modelo": "corsa",
+      "categoria": "Filtro Aire",
+      "años": [
+        1994,
+        2000
+      ],
+      "referencias": [
+        "90486296",
+        "90486297",
+        "90411732",
+        "90412779",
+        "93183041"
+      ],
+      "sourceId": "MANN-C2256",
+      "mannCode": "C 2256",
+      "aplicabilidad": "Solo Corsa B 1.4 C14NZ 03/93-10/00 (MANN C 2256). El 1.6 C16SE sigue pendiente.",
+      "marca": "chevrolet",
+      "codigo": "C 2256"
+    },
+    {
+      "modelo": "d-max",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2014,
+        2026
+      ],
+      "referencias": [
+        "8-98165071-0",
+        "98165071"
+      ],
+      "sourceId": "MANN-W8050",
+      "mannCode": "W 8050",
+      "aplicabilidad": "Gemelo Isuzu D-Max 3.0 4JJ1-TC desde 06/12 y 2.5 4JK1-TCY desde 07/12 (MANN W 8050). El 2.8 Duramax sigue pendiente.",
+      "marca": "chevrolet",
+      "codigo": "W 8050"
+    },
+    {
+      "modelo": "d-max",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2026
+      ],
+      "referencias": [
+        "8-98140265-0",
+        "98140265"
+      ],
+      "sourceId": "MANN-C24049",
+      "mannCode": "C 24 049",
+      "aplicabilidad": "Gemelo Isuzu D-Max 3.0 4JJ1-TC desde 06/12 y 2.5 4JK1-TCY desde 07/12 (MANN C 24 049). El 2.8 Duramax sigue pendiente.",
+      "marca": "chevrolet",
+      "codigo": "C 24 049"
+    },
+    {
+      "modelo": "d-max",
+      "categoria": "Filtro Combustible",
+      "años": [
+        2014,
+        2026
+      ],
+      "referencias": [
+        "8-98159693-0"
+      ],
+      "sourceId": "MANN-PU835X",
+      "mannCode": "PU 835 x",
+      "aplicabilidad": "Gemelo Isuzu D-Max 3.0 4JJ1-TC desde 06/12 y 2.5 4JK1-TCY desde 07/12 (MANN PU 835 x). El 2.8 Duramax sigue pendiente.",
+      "marca": "chevrolet",
+      "codigo": "PU 835 x"
+    }
+  ],
+  "unresolved": [
+    "Cruze 1.8 F18D4 aire: MANN C 26108 (GM 13272720) está marcado como versión para ambientes con polvo; confirmar si es el filtro estándar.",
+    "Cabina de Cruze, Tracker y D-Max: la aplicación está en MANN CU 2442 / CU 2141, pero la ficha no muestra números OE de GM o Isuzu.",
+    "Spark aceite (W 67/2): aplicación confirmada, sin número OE de GM legible.",
+    "LUV 2.8D aire: C 1699 lista el gemelo Holden Rodeo con 4JB1T (turbo), no 4JB1.",
+    "Trooper 2.8D aceite: dos códigos MANN distintos para 1990-1992; elegir a mano.",
+    "Sin ficha MANN: Sail, Spark GT, Onix, Tracker 2020+, Montana, Groove, N400, Captiva, Colorado (fichas sin OE), Silverado/Suburban/Tahoe, LUV 2.3, Trooper 3.2."
+  ]
+}
