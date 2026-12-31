@@ -1,0 +1,25 @@
+{
+ "metadata": {
+  "title": "Datos del catálogo a revisar (motores)",
+  "generatedAt": "2026-12-31",
+  "status": "para revisión: este archivo no cambia db.json",
+  "method": "Cada punto compara el campo info del catálogo con lo que muestra una ficha oficial (MANN-FILTER o Brembo) leída durante los lotes 14-26. Nada viene de memoria. La corrección final la decide el dueño del catálogo."
+ },
+ "hallazgos": [
+  {"claves": "nissan-qashqai-*", "infoActual": "2.5L QR25DE / 3.5L VQ35DE", "observacion": "La ficha Brembo usada para el Qashqai J11 corresponde a la versión 2.0; el texto actual parece copiado de otro modelo.", "fuente": "research/catalog-expansion/block-16-nissan-frenos-filtros.json"},
+  {"claves": "nissan-pathfinder-*", "infoActual": "2.5L QR25DE / 3.5L VQ35DE", "observacion": "Mismo texto de motor que el Qashqai; revisar por generación.", "fuente": "research/catalog-expansion/block-16-nissan-frenos-filtros.json"},
+  {"claves": "renault-alaskan-*", "infoActual": "1.6L K4M / 2.0L F4R / 1.3T H5Ht (Megane, Oroch, Alaskan)", "observacion": "MANN C 21 001 y Brembo (ficha 000128831-1) listan el Alaskan 2.3 dCi (U3MD / M9T).", "fuente": "https://www.bremboparts.com/europe/en/catalogue/renault-alaskan-2-3-dci-190-4x4-u3md/000128831-1"},
+  {"claves": "renault-* (todos)", "infoActual": "1.6L K4M / 2.0L F4R", "observacion": "Todos los Renault comparten el mismo texto. Las fichas muestran otros motores por modelo: Clio V 1.3 TCe H5H, Koleos II 2.5 / 1.6 dCi, Arkana 1.3 TCe H5H, Duster II 1.6 SCe H4M y 1.3 TCe H5H.", "fuente": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/hu10002z_mann-filter.html"},
+  {"claves": "mitsubishi-outlander-*", "infoActual": "1.6L 4A92 / 2.0L 4B11", "observacion": "MANN lista Outlander II y III con 2.0 4B11 y 2.4 4B12; no hay Outlander 1.6.", "fuente": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c25654_mann-filter.html"},
+  {"claves": "mitsubishi-eclipse-cross-*", "infoActual": "1.6L 4A92 / 2.0L 4B11", "observacion": "MANN lista Eclipse Cross 1.5 T-MIVEC 4B40 y 2.4 4B12.", "fuente": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html"},
+  {"claves": "mazda-cx-9-*", "infoActual": "2.0L PE-VPS / 2.5L PY-VPS Skyactiv-G", "observacion": "MANN lista CX-9 (TC) 2.5 T PY-VPS / PYZ4 desde 07/16 (turbo).", "fuente": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c25014_mann-filter.html"},
+  {"claves": "mazda-mazda-2-2011..2014", "infoActual": "1.5L P5-VPS Skyactiv-G", "observacion": "Esos años son la generación DE; Brembo la muestra con motor 1.3 (DEJFS). Skyactiv llega con la DJ (08/14).", "fuente": "https://www.bremboparts.com/europe/en/catalogue/mazda-2-de-dh-1-3-dejfs/000124195-1"},
+  {"claves": "ford-mustang-*, ford-explorer-*, ford-territory-*", "infoActual": "2.0T/2.3T EcoBoost / 2.5L Duratec", "observacion": "Texto genérico compartido con Escape y Edge; sin ficha que lo confirme para estos modelos. Revisar.", "fuente": ""},
+  {"claves": "toyota-land-cruiser-1990..1999", "infoActual": "texto de motor de Tercel/Hilux", "observacion": "El texto no corresponde a un Land Cruiser.", "fuente": "research/catalog-expansion/block-18-toyota-frenos-filtros.json"},
+  {"claves": "kia-telluride-*", "infoActual": "2.0L Nu / 1.6T Smartstream (Optima/K5)", "observacion": "hyundai-telluride dice 3.8 Lambda; el texto de Kia parece copiado del K5.", "fuente": "research/catalog-expansion/block-19-hyundai-kia-frenos-filtros.json"},
+  {"claves": "peugeot-partner-*, peugeot-rifter-*, citroen-berlingo-*", "infoActual": "PureTech", "observacion": "Las mismas entradas tienen datos de motores HDi/BlueHDi.", "fuente": "research/catalog-expansion/block-20-peugeot-frenos-filtros.json"},
+  {"claves": "toyota-yaris-*, toyota-yaris-sport-*", "infoActual": "", "observacion": "Dos entradas para el mismo auto o versiones sin separar claramente; revisar.", "fuente": ""},
+  {"claves": "subaru-justy-1990..2000, subaru-legacy-1990..2000", "infoActual": "1.0L/1.2L (Justy), 2.0L Boxer (Legacy 90-00)", "observacion": "Un solo texto para dos modelos distintos.", "fuente": ""},
+  {"claves": "general", "infoActual": "", "observacion": "2.379 de 3.269 entradas listan varios motores en una sola entrada. Los filtros y frenos que cambian por motor quedan explicados en details, pero lo ideal es separar las entradas por motor.", "fuente": ""}
+ ]
+}
