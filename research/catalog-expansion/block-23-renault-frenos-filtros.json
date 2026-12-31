@@ -1,0 +1,278 @@
+{
+ "metadata": {
+  "block": 23,
+  "title": "Renault: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "P 68 050",
+   "referencias": [
+    "P 68 033"
+   ],
+   "fuente": "Brembo P 68 050",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-duster-hs-2-0/000055286-1",
+   "aplicabilidad": "Duster (HS) 2.0 y 1.5 dCi hasta 01/18: P 68 050 con ESP; P 68 033 sin ESP"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "09.A727.11",
+   "referencias": [
+    "09.B463.11"
+   ],
+   "fuente": "Brembo 09.A727.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-duster-hs-2-0/000055286-1",
+   "aplicabilidad": "Duster (HS) hasta 01/18: 09.A727.11 (280 mm) con ABS; 09.B463.11 (269 mm) sin ABS"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "P 68 033",
+   "referencias": [
+    "P 68 050"
+   ],
+   "fuente": "Brembo P 68 033",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/dacia-duster-hm-1-0-lpg-hmmt/000140388-1",
+   "aplicabilidad": "Duster II (HM) desde 01/19, ficha del gemelo Dacia 1.0: P 68 033 para conducción a la izquierda (Chile); P 68 050 para conducción a la derecha"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Disco Del.",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "09.A727.11",
+   "referencias": [
+    "09.B463.11"
+   ],
+   "fuente": "Brembo 09.A727.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/dacia-duster-hm-1-0-lpg-hmmt/000140388-1",
+   "aplicabilidad": "Duster II (HM), ficha del gemelo Dacia 1.0: 09.A727.11; 09.B463.11 desde 12/2020"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "C 2512",
+   "referencias": [
+    "82 00 371 661",
+    "82 00 378 889",
+    "82 00 166 615"
+   ],
+   "fuente": "MANN-FILTER C 2512",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c2512_mann-filter.html",
+   "aplicabilidad": "Duster I (HS) 2.0 16V F4R 105 kW 10/11-01/18; el 1.6 K4M no aparece en esta ficha"
+  },
+  {
+   "marca": "renault",
+   "modelo": "symbol",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "P 68 065",
+   "referencias": [
+    "P 68 033",
+    "P 68 039"
+   ],
+   "fuente": "Brembo P 68 065",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-logan-ii-estate-k8-1-6/000110735-1",
+   "aplicabilidad": "Plataforma Logan II (ficha Logan II Estate 1.6 desde 12/13): P 68 065 desde 04/2015; antes P 68 033 (disco 260 mm) o P 68 039 (disco 259 mm)"
+  },
+  {
+   "marca": "renault",
+   "modelo": "symbol",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "09.9078.21",
+   "referencias": [
+    "09.C285.11"
+   ],
+   "fuente": "Brembo 09.9078.21",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-logan-ii-estate-k8-1-6/000110735-1",
+   "aplicabilidad": "Plataforma Logan II (ficha Logan II Estate 1.6): 09.9078.21 con ABS; 09.C285.11"
+  },
+  {
+   "marca": "renault",
+   "modelo": "clio",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "P 68 065",
+   "referencias": [
+    "P 68 033"
+   ],
+   "fuente": "Brembo P 68 065",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-clio-iv-grandtour-kh-1-5-dci-110/000121645-1",
+   "aplicabilidad": "Clio IV (ficha Grandtour 1.5 dCi): P 68 065 freno de 15/16\"; P 68 033 freno de 17\""
+  },
+  {
+   "marca": "renault",
+   "modelo": "clio",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "09.9078.21",
+   "referencias": [
+    "09.C285.11"
+   ],
+   "fuente": "Brembo 09.9078.21",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-clio-iv-grandtour-kh-1-5-dci-110/000121645-1",
+   "aplicabilidad": "Clio IV, disco ventilado 258 mm (ficha Grandtour 1.5 dCi)"
+  },
+  {
+   "marca": "renault",
+   "modelo": "clio",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2020,
+    2024
+   ],
+   "codigo": "P 68 050",
+   "referencias": [
+    "P 68 073"
+   ],
+   "fuente": "Brembo P 68 050",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-clio-v-b7-1-3-tce-130-b7mf/000138122-1",
+   "aplicabilidad": "Clio V desde 06/19 (ficha 1.3 TCe): P 68 050 llanta 15/16\"; P 68 073 llanta 16/17\""
+  },
+  {
+   "marca": "renault",
+   "modelo": "clio",
+   "categoria": "Disco Del.",
+   "años": [
+    2020,
+    2024
+   ],
+   "codigo": "09.8137.21",
+   "referencias": [
+    "09.A727.31"
+   ],
+   "fuente": "Brembo 09.8137.21",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-clio-v-b7-1-3-tce-130-b7mf/000138122-1",
+   "aplicabilidad": "Clio V desde 06/19, disco ventilado 280 mm (ficha 1.3 TCe)"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "P 68 050",
+   "referencias": [],
+   "fuente": "Brembo P 68 050",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-megane-iii-grandtour-kz0-1-1-6-16v-kz0h/000031531-1",
+   "aplicabilidad": "Megane III 05/09-08/15 (ficha Grandtour 1.6 16V)"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Disco Del.",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "09.A727.11",
+   "referencias": [],
+   "fuente": "Brembo 09.A727.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-megane-iii-grandtour-kz0-1-1-6-16v-kz0h/000031531-1",
+   "aplicabilidad": "Megane III 05/09-08/15 (ficha Grandtour 1.6 16V)"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "C 25 115",
+   "referencias": [
+    "16 54 650 86R",
+    "16 54 677 51R",
+    "82 00 820 859",
+    "16 54 654 34R",
+    "16 54 679 20R",
+    "82 01 092 697"
+   ],
+   "fuente": "MANN-FILTER C 25 115",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c25115_mann-filter.html",
+   "aplicabilidad": "Mégane III 1.6 16V K4M 858 11/08-08/15. También Fluence y Scénic III"
+  },
+  {
+   "marca": "renault",
+   "modelo": "alaskan",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "P 56 118",
+   "referencias": [],
+   "fuente": "Brembo P 56 118",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-alaskan-2-3-dci-190-4x4-u3md/000128831-1",
+   "aplicabilidad": "Alaskan 2.3 dCi 4x4 desde 09/17"
+  },
+  {
+   "marca": "renault",
+   "modelo": "alaskan",
+   "categoria": "Disco Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "09.D619.11",
+   "referencias": [],
+   "fuente": "Brembo 09.D619.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/renault-alaskan-2-3-dci-190-4x4-u3md/000128831-1",
+   "aplicabilidad": "Alaskan 2.3 dCi 4x4 desde 09/17"
+  }
+ ],
+ "unresolved": [
+  "Koleos II: la ficha Brembo es del 1.6 dCi y muestra dos pastillas (P 56 099 y P 56 100) sin condición; el Koleos chileno es 2.5 bencina. No se aplica.",
+  "Kangoo: la única ficha Brembo es del Kangoo Be Bop 2009-2012.",
+  "Captur J87, Oroch y Arkana: sin ficha Brembo. Captur I europeo (J5) es otra plataforma.",
+  "Duster, Logan, Captur y Arkana: C 27 030, HU 10002 z, CU 1829 y CUK 22 011 tienen tabla de aplicación pero no números OE legibles; no se aplican.",
+  "Megane IV: hay fichas Brembo sin revisar."
+ ]
+}

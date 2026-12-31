@@ -1,0 +1,405 @@
+{
+ "metadata": {
+  "block": 26,
+  "title": "Subaru: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "subaru",
+   "modelo": "forester",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "P 78 013",
+   "referencias": [
+    "P 78 021",
+    "P 78 017"
+   ],
+   "fuente": "Brembo P 78 013",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-forester-sj-2-5-awd-sj9/000120784-1",
+   "aplicabilidad": "Forester (SJ) 2.5 desde 11/12: P 78 013 o P 78 021 (pinza Tokico), P 78 017 (Akebono, freno de 17\"); el 2.0 XT solo P 78 017"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "forester",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "09.A921.11",
+   "referencias": [
+    "09.A870.11"
+   ],
+   "fuente": "Brembo 09.A921.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-forester-sj-2-5-awd-sj9/000120784-1",
+   "aplicabilidad": "Forester (SJ): 09.A921.11 (293 mm) o 09.A870.11 (316 mm); el 2.0 XT solo 09.A870.11"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "forester",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "C 2201",
+   "referencias": [
+    "16546-AA090",
+    "16546-AA120",
+    "16546-AA12A"
+   ],
+   "fuente": "MANN-FILTER C 2201",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c2201_mann-filter.html",
+   "aplicabilidad": "Forester (SJ) 2.0 y 2.5 FB25 desde 11/12. También XV I, Impreza IV, Outback y Legacy"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "forester",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "P 78 028",
+   "referencias": [],
+   "fuente": "Brembo P 78 028",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-forester-sk-2-5-awd-sk9/000131841-1",
+   "aplicabilidad": "Forester (SK) 2.0 y 2.5 AWD desde 04/18"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "forester",
+   "categoria": "Disco Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "09.D768.21",
+   "referencias": [
+    "09.E520.11"
+   ],
+   "fuente": "Brembo 09.D768.21",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-forester-sk-2-5-awd-sk9/000131841-1",
+   "aplicabilidad": "Forester (SK): 09.D768.21 (293 mm) versiones I/IL/ILC; 09.E520.11 (315,5 mm) versión IS"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "forester",
+   "categoria": "Filtro Aire",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "C 22 038",
+   "referencias": [
+    "16546-AA150"
+   ],
+   "fuente": "MANN-FILTER C 22 038",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c22038_mann-filter.html",
+   "aplicabilidad": "Forester (SK) FB20 y FB25 desde 04/18. También XV II, Impreza V y Outback V"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "forester",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "CU 23 035",
+   "referencias": [
+    "72880-FL000"
+   ],
+   "fuente": "MANN-FILTER CU 23 035",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu23035_mann-filter.html",
+   "aplicabilidad": "Forester (SK) FB20 y FB25 desde 04/18. También XV II e Impreza V"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "xv",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "P 78 021",
+   "referencias": [],
+   "fuente": "Brembo P 78 021",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-xv-gp-2-0-d-awd/000005710-1",
+   "aplicabilidad": "XV (GP) 03/12-12/17 (ficha 2.0 D). También Forester SJ y Outback"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "xv",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "09.A921.11",
+   "referencias": [],
+   "fuente": "Brembo 09.A921.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-xv-gp-2-0-d-awd/000005710-1",
+   "aplicabilidad": "XV (GP) 03/12-12/17, disco 293 mm (ficha 2.0 D)"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "xv",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "C 2201",
+   "referencias": [
+    "16546-AA090",
+    "16546-AA120",
+    "16546-AA12A"
+   ],
+   "fuente": "MANN-FILTER C 2201",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c2201_mann-filter.html",
+   "aplicabilidad": "XV I 2.0 desde 03/12"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "xv",
+   "categoria": "Filtro Aire",
+   "años": [
+    2018,
+    2024
+   ],
+   "codigo": "C 22 038",
+   "referencias": [
+    "16546-AA150"
+   ],
+   "fuente": "MANN-FILTER C 22 038",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c22038_mann-filter.html",
+   "aplicabilidad": "XV II (GT) 2.0 FB20 desde 06/17"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "xv",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2024
+   ],
+   "codigo": "CU 23 035",
+   "referencias": [
+    "72880-FL000"
+   ],
+   "fuente": "MANN-FILTER CU 23 035",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu23035_mann-filter.html",
+   "aplicabilidad": "XV II (GT) 2.0 FB20 desde 03/17"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "impreza",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2016
+   ],
+   "codigo": "C 2201",
+   "referencias": [
+    "16546-AA090",
+    "16546-AA120",
+    "16546-AA12A"
+   ],
+   "fuente": "MANN-FILTER C 2201",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c2201_mann-filter.html",
+   "aplicabilidad": "Impreza IV (GJ, GP) 2.0 FB20 desde 02/15"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "impreza",
+   "categoria": "Filtro Aire",
+   "años": [
+    2017,
+    2024
+   ],
+   "codigo": "C 22 038",
+   "referencias": [
+    "16546-AA150"
+   ],
+   "fuente": "MANN-FILTER C 22 038",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c22038_mann-filter.html",
+   "aplicabilidad": "Impreza V (GK, GT) 2.0 FB20 desde 12/16"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "impreza",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2017,
+    2024
+   ],
+   "codigo": "CU 23 035",
+   "referencias": [
+    "72880-FL000"
+   ],
+   "fuente": "MANN-FILTER CU 23 035",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu23035_mann-filter.html",
+   "aplicabilidad": "Impreza V (GK, GT) 2.0 FB20 desde 12/16"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "outback",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2010,
+    2014
+   ],
+   "codigo": "P 78 021",
+   "referencias": [
+    "P 78 013",
+    "P 78 017"
+   ],
+   "fuente": "Brembo P 78 021",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-outback-br-2-5-i-awd-br9/000032122-1",
+   "aplicabilidad": "Outback (BR) 2.5i: P 78 021 desde 04/2010; P 78 013 hasta 04/2010; P 78 017 pinza Akebono"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "outback",
+   "categoria": "Disco Del.",
+   "años": [
+    2010,
+    2014
+   ],
+   "codigo": "09.A921.11",
+   "referencias": [
+    "09.A870.11"
+   ],
+   "fuente": "Brembo 09.A921.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-outback-br-2-5-i-awd-br9/000032122-1",
+   "aplicabilidad": "Outback (BR) 2.5i: 09.A921.11 (293 mm); 09.A870.11 (316 mm) con freno de 17\""
+  },
+  {
+   "marca": "subaru",
+   "modelo": "outback",
+   "categoria": "Filtro Aire",
+   "años": [
+    2013,
+    2019
+   ],
+   "codigo": "C 2201",
+   "referencias": [
+    "16546-AA090",
+    "16546-AA120",
+    "16546-AA12A"
+   ],
+   "fuente": "MANN-FILTER C 2201",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c2201_mann-filter.html",
+   "aplicabilidad": "Outback 2.5i FB25B 01/13-12/14 y 2.5 desde 03/15"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "outback",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "P 78 021",
+   "referencias": [
+    "P 78 017"
+   ],
+   "fuente": "Brembo P 78 021",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-outback-bs-2-5-awd/000108469-1",
+   "aplicabilidad": "Outback (BS) 2.5 desde 10/14: P 78 021 pinza Tokico; P 78 017 pinza Akebono"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "outback",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "09.D245.11",
+   "referencias": [],
+   "fuente": "Brembo 09.D245.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-outback-bs-2-5-awd/000108469-1",
+   "aplicabilidad": "Outback (BS) 2.5 desde 10/14, disco 315 mm. También WRX"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "outback",
+   "categoria": "Filtro Aire",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "C 22 038",
+   "referencias": [
+    "16546-AA150"
+   ],
+   "fuente": "MANN-FILTER C 22 038",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c22038_mann-filter.html",
+   "aplicabilidad": "Outback V (BT) 2.5 desde 07/20"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "legacy",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "C 2201",
+   "referencias": [
+    "16546-AA090",
+    "16546-AA120",
+    "16546-AA12A"
+   ],
+   "fuente": "MANN-FILTER C 2201",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c2201_mann-filter.html",
+   "aplicabilidad": "Legacy VI (BN) 2.5 FB25 desde 12/14"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "wrx",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2021
+   ],
+   "codigo": "P 78 017",
+   "referencias": [],
+   "fuente": "Brembo P 78 017",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-wrx-saloon-gj-2-0-awd-gk6-gk8/000107654-1",
+   "aplicabilidad": "WRX (Brembo: WRX Saloon GJ) 2.0 AWD desde 09/13. También Outback"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "wrx",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2021
+   ],
+   "codigo": "09.D245.11",
+   "referencias": [],
+   "fuente": "Brembo 09.D245.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/subaru-wrx-saloon-gj-2-0-awd-gk6-gk8/000107654-1",
+   "aplicabilidad": "WRX 2.0 AWD desde 09/13, disco 315 mm. También Outback BS"
+  }
+ ],
+ "unresolved": [
+  "XV (GT) frenos: la ficha Brembo solo muestra medidas, sin código.",
+  "Impreza IV/V, Outback (BT), Legacy (BN/BW) y WRX (VB): sin ficha Brembo.",
+  "Cabina de Forester SJ, XV I, Impreza IV, Outback y Legacy: sin ficha MANN oficial.",
+  "WRX filtro de aire: la ficha con FA20F no tiene números OE."
+ ]
+}
