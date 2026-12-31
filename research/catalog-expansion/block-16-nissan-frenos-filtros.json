@@ -1,0 +1,342 @@
+{
+  "metadata": {
+    "block": 16,
+    "title": "Nissan: frenos delanteros (Brembo) y filtros de camionetas (MANN-FILTER), con Renault Alaskan por pieza compartida",
+    "generatedAt": "2026-12-31",
+    "market": "Chile",
+    "status": "research-candidates",
+    "method": "Frenos: ficha de vehículo oficial de Brembo que asigna el código a la generación. Filtros: ficha MANN-FILTER con número OE Nissan/Renault y fila de aplicación del modelo y motor. Cuando una ficha lista dos códigos según versión, se guardan ambos y se explica en details. Todo 'candidate'.",
+    "constraints": [
+      "Nada desde memoria.",
+      "Años limitados a la generación de la ficha.",
+      "Versa N17/N18, March K13, Kicks, Sentra B18 y Navara D23 frenos: sin ficha Brembo válida, no se aplican."
+    ]
+  },
+  "candidates": [
+    {
+      "marca": "nissan",
+      "modelo": "sentra",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "P 56 065",
+      "referencias": [],
+      "fuente": "Brembo P 56 065",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-sentra-vii-b17-1-6/000114374-1",
+      "aplicabilidad": "Sentra VII (B17) 1.6 desde 08/14 (Brembo P 56 065)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "sentra",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "09.B565.11",
+      "referencias": [],
+      "fuente": "Brembo 09.B565.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-sentra-vii-b17-1-6/000114374-1",
+      "aplicabilidad": "Sentra VII (B17) 1.6 desde 08/14, disco ventilado 280 mm (Brembo 09.B565.11)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "tiida",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2007,
+        2011
+      ],
+      "codigo": "P 56 065",
+      "referencias": [
+        "P 56 088"
+      ],
+      "fuente": "Brembo P 56 065 / P 56 088",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-tiida-hatchback-c11-1-6/000023467-1",
+      "aplicabilidad": "Tiida (C11) 1.6 09/07-12/11: P 56 065 (pinza Sumitomo europea) o P 56 088 (japonesa), según versión"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "tiida",
+      "categoria": "Disco Del.",
+      "años": [
+        2007,
+        2011
+      ],
+      "codigo": "09.9078.11",
+      "referencias": [
+        "09.B632.10"
+      ],
+      "fuente": "Brembo 09.9078.11 / 09.B632.10",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-tiida-hatchback-c11-1-6/000023467-1",
+      "aplicabilidad": "Tiida (C11) 1.6 09/07-12/11: 260 mm 09.9078.11 o 280 mm 09.B632.10, según versión"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "qashqai",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2020
+      ],
+      "codigo": "P 56 099",
+      "referencias": [],
+      "fuente": "Brembo P 56 099",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-qashqai-ii-j11-j11-2-0-all-mode-4x4-i-j11r/000120309-1",
+      "aplicabilidad": "Qashqai II (J11) 12/13-04/21 (Brembo P 56 099; P 56 100 con accesorios)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "qashqai",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2020
+      ],
+      "codigo": "09.C545.11",
+      "referencias": [],
+      "fuente": "Brembo 09.C545.11",
+      "url": "https://www.bremboparts.com/africa/en/catalogue/nissan-qashqai-ii-van-j11-1-5-dci/000143146-1",
+      "aplicabilidad": "Qashqai II (J11) 12/13-04/21, disco ventilado 296 mm (Brembo 09.C545.11)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "x-trail",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2015,
+        2021
+      ],
+      "codigo": "P 56 099",
+      "referencias": [
+        "P 56 106"
+      ],
+      "fuente": "Brembo P 56 099 / P 56 106",
+      "url": "https://www.bremboparts.com/america/en/catalogue/nissan-x-trail-iii-t32-t32r-t32rr-1-6-dci-all-mode-4x4-i-nt32/000106465-1",
+      "aplicabilidad": "X-Trail III (T32): P 56 099 sin tercera fila de asientos, P 56 106 con tercera fila"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "x-trail",
+      "categoria": "Disco Del.",
+      "años": [
+        2015,
+        2021
+      ],
+      "codigo": "09.C545.11",
+      "referencias": [
+        "09.C928.11"
+      ],
+      "fuente": "Brembo 09.C545.11 / 09.C928.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/nissan-x-trail-iii-t32-t32r-t32rr-1-6-dci-all-mode-4x4-i-nt32/000106465-1",
+      "aplicabilidad": "X-Trail III (T32): 296 mm 09.C545.11 sin tercera fila, 320 mm 09.C928.11 con tercera fila"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "juke",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "P 56 065",
+      "referencias": [],
+      "fuente": "Brembo P 56 065",
+      "url": "https://www.bremboparts.com/america/en/catalogue/nissan-juke-f15-1-6/000034721-1",
+      "aplicabilidad": "Juke (F15) 1.6 06/10-12/19 (Brembo P 56 065)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "juke",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "09.B565.11",
+      "referencias": [],
+      "fuente": "Brembo 09.B565.11",
+      "url": "https://www.bremboparts.com/america/en/catalogue/nissan-juke-f15-1-6/000034721-1",
+      "aplicabilidad": "Juke (F15) 1.6 06/10-12/19, disco 280 mm (Brembo 09.B565.11)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "juke",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2020,
+        2026
+      ],
+      "codigo": "P 68 050",
+      "referencias": [],
+      "fuente": "Brembo P 68 050",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-juke-f16-dig-t-117/000137680-1",
+      "aplicabilidad": "Juke (F16) DIG-T desde 08/19 (Brembo P 68 050)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "juke",
+      "categoria": "Disco Del.",
+      "años": [
+        2020,
+        2026
+      ],
+      "codigo": "09.A727.11",
+      "referencias": [],
+      "fuente": "Brembo 09.A727.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-juke-f16-dig-t-117/000137680-1",
+      "aplicabilidad": "Juke (F16) DIG-T desde 08/19, disco ventilado 280 mm (Brembo 09.A727.11)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "pathfinder",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2015,
+        2021
+      ],
+      "codigo": "P 56 107",
+      "referencias": [],
+      "fuente": "Brembo P 56 107",
+      "url": "https://www.bremboparts.com/europe/ru/catalogue/nissan-pathfinder-iv-r52-3-5/000108312-1",
+      "aplicabilidad": "Pathfinder IV (R52) 3.5 desde 10/13 (Brembo P 56 107)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "pathfinder",
+      "categoria": "Disco Del.",
+      "años": [
+        2015,
+        2021
+      ],
+      "codigo": "09.E235.11",
+      "referencias": [],
+      "fuente": "Brembo 09.E235.11",
+      "url": "https://www.bremboparts.com/europe/ru/catalogue/nissan-pathfinder-iv-r52-3-5/000108312-1",
+      "aplicabilidad": "Pathfinder IV (R52) 3.5, fabricados desde 01/2015, disco 320 mm (Brembo 09.E235.11)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "murano",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2016,
+        2024
+      ],
+      "codigo": "P 56 107",
+      "referencias": [],
+      "fuente": "Brembo P 56 107",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-murano-iii-z52-3-5-v6/000122042-1",
+      "aplicabilidad": "Murano III (Z52) 3.5 V6 desde 01/16 (Brembo P 56 107)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "murano",
+      "categoria": "Disco Del.",
+      "años": [
+        2016,
+        2024
+      ],
+      "codigo": "09.E235.11",
+      "referencias": [],
+      "fuente": "Brembo 09.E235.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/nissan-murano-iii-z52-3-5-v6/000122042-1",
+      "aplicabilidad": "Murano III (Z52) 3.5 V6 desde 01/16, disco 320 mm (Brembo 09.E235.11)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "np300-navara",
+      "categoria": "Filtro Aire",
+      "años": [
+        2016,
+        2026
+      ],
+      "codigo": "C 21 001",
+      "referencias": [
+        "16546-4JA1A",
+        "16546-4JA1B"
+      ],
+      "fuente": "MANN-FILTER C 21 001",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c21001_mann-filter.html",
+      "aplicabilidad": "Navara NP300 (D23) 2.3 dCi YS23DDT/YS23DDTT desde 11/15 (MANN C 21 001)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "np300-navara",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2016,
+        2026
+      ],
+      "codigo": "CU 22 028",
+      "referencias": [
+        "27277-4KJ0A",
+        "27277-5XA0A",
+        "27277-5XA1A"
+      ],
+      "fuente": "MANN-FILTER CU 22 028",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu22028_mann-filter.html",
+      "aplicabilidad": "Navara NP300 (D23) 2.3 dCi desde 11/15 y 2.5 QR25DE desde 05/15 (MANN CU 22 028)"
+    },
+    {
+      "marca": "renault",
+      "modelo": "alaskan",
+      "categoria": "Filtro Aire",
+      "años": [
+        2018,
+        2026
+      ],
+      "codigo": "C 21 001",
+      "referencias": [
+        "16546-4JA1B"
+      ],
+      "fuente": "MANN-FILTER C 21 001",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c21001_mann-filter.html",
+      "aplicabilidad": "Alaskan (U3) 2.3 dCi desde 09/17, mismo filtro que Navara NP300 D23 (MANN C 21 001)"
+    },
+    {
+      "marca": "renault",
+      "modelo": "alaskan",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2018,
+        2026
+      ],
+      "codigo": "CU 22 028",
+      "referencias": [
+        "27277-4KJ0A"
+      ],
+      "fuente": "MANN-FILTER CU 22 028",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu22028_mann-filter.html",
+      "aplicabilidad": "Alaskan (U3) 2.3 dCi desde 09/17, mismo filtro que Navara NP300 D23 (MANN CU 22 028)"
+    },
+    {
+      "marca": "nissan",
+      "modelo": "d21",
+      "categoria": "Filtro Aire",
+      "años": [
+        2002,
+        2008
+      ],
+      "codigo": "C 14 011",
+      "referencias": [
+        "16546-VK500",
+        "16546-VK501",
+        "16546-9S000",
+        "16546-9S001",
+        "16546-VM00A"
+      ],
+      "fuente": "MANN-FILTER C 14 011",
+      "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c14011_mann-filter.html",
+      "aplicabilidad": "Solo Pick Up/Navara (D22) 2.5 YD25DDTi desde 02/02 (MANN C 14 011). El 2.4 KA24DE sigue pendiente."
+    }
+  ],
+  "unresolved": [
+    "Navara D23 2.5 YD25DDTi: MANN C 28 145 / CU 2623 tienen fila D23 fechada 08/08, probable error de MANN; no se aplica.",
+    "D21 TD25/TD27: MANN C 2868 sin números OE.",
+    "Urvan E26 y V16/Sunny B13-B14: sin ficha MANN coincidente.",
+    "Datos del catálogo a revisar: Qashqai y Pathfinder tienen motor QR25DE/VQ35DE copiado; Renault Alaskan figura con motores K4M/F4R/H5Ht."
+  ]
+}
