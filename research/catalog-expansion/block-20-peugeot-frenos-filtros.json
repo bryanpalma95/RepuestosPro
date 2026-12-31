@@ -1,0 +1,826 @@
+{
+  "metadata": {
+    "block": 20,
+    "title": "Peugeot: frenos delanteros (Brembo) y filtros (MANN-FILTER)",
+    "generatedAt": "2026-12-31",
+    "market": "Chile",
+    "status": "research-candidates",
+    "method": "Mismo criterio de los bloques 14-19. En fichas MANN muy largas, las filas del modelo y los números OE salen de dos versiones regionales de la misma ficha (indicado en la url). Alternativas por diámetro de disco y pinza explicadas en details.",
+    "constraints": [
+      "Nada desde memoria.",
+      "308 se separa por el texto de motor del catálogo (EB2 = 2014+, TU3 = 2010-2013)."
+    ]
+  },
+  "candidates": [
+    {
+      "marca": "peugeot",
+      "modelo": "peugeot-208",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "P 61 066",
+      "referencias": [
+        "P 61 076"
+      ],
+      "fuente": "Brembo P 61 066 / P 61 076",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-208-i-ca-cc-1-6-hdi/000008686-1",
+      "aplicabilidad": "208 I (CA/CC) 2012-2019: P 61 066 con disco de 266 mm (Bosch), P 61 076 con disco de 302 mm (Teves)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "peugeot-208",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "09.8695.11",
+      "referencias": [
+        "09.A185.11"
+      ],
+      "fuente": "Brembo 09.8695.11 / 09.A185.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-208-i-ca-cc-1-6-hdi/000008686-1",
+      "aplicabilidad": "208 I: 266 mm 09.8695.11 o 302 mm 09.A185.11, según versión"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "2008",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "P 61 066",
+      "referencias": [
+        "P 61 103"
+      ],
+      "fuente": "Brembo P 61 066 / P 61 103",
+      "url": "https://www.bremboparts.com/africa/en/catalogue/peugeot-2008-i-cu-1-4-hdi/000059316-1",
+      "aplicabilidad": "2008 I (CU) desde 06/13: P 61 066 con disco de 266 mm, P 61 103 con disco de 283 mm"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "2008",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "09.8695.11",
+      "referencias": [
+        "09.8760.11",
+        "09.9619.11"
+      ],
+      "fuente": "Brembo 09.8695.11 / 09.8760.11 / 09.9619.11",
+      "url": "https://www.bremboparts.com/africa/en/catalogue/peugeot-2008-i-cu-1-4-hdi/000059316-1",
+      "aplicabilidad": "2008 I: 266 mm 09.8695.11; 283 mm 09.8760.11 o 09.9619.11 (pinza Bosch)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "308",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2021
+      ],
+      "codigo": "P 61 120",
+      "referencias": [
+        "P 61 113",
+        "P 61 127"
+      ],
+      "fuente": "Brembo P 61 120 / P 61 113 / P 61 127",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-308-ii-lb-lp-lw-lh-l3-1-6-hdi/000059728-1",
+      "aplicabilidad": "308 II (T9) 09/13-06/21: P 61 113 con disco de 266 mm, P 61 120 con 283 mm, P 61 127 con 304 mm",
+      "motorContiene": "EB2"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "308",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2021
+      ],
+      "codigo": "09.C658.11",
+      "referencias": [
+        "09.C657.11",
+        "09.C133.11",
+        "09.A185.11"
+      ],
+      "fuente": "Brembo 09.C658.11 / 09.C657.11 / 09.C133.11 / 09.A185.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-308-ii-lb-lp-lw-lh-l3-1-6-hdi/000059728-1",
+      "aplicabilidad": "308 II (T9): 266 mm 09.C657.11, 283 mm 09.C658.11, 304 mm 09.C133.11 (Teves); 302 mm 09.A185.11 en 1.6 THP",
+      "motorContiene": "EB2"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "308",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2010,
+        2013
+      ],
+      "codigo": "P 61 101",
+      "referencias": [],
+      "fuente": "Brembo P 61 101",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-308-i-4a-4c-1-6-16v/000023381-1",
+      "aplicabilidad": "308 I (4A/4C) 09/07-10/14 (Brembo P 61 101)",
+      "motorContiene": "TU3"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "308",
+      "categoria": "Disco Del.",
+      "años": [
+        2010,
+        2013
+      ],
+      "codigo": "09.8760.11",
+      "referencias": [
+        "09.9619.11",
+        "09.A185.11"
+      ],
+      "fuente": "Brembo 09.8760.11 / 09.9619.11 / 09.A185.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-308-i-4a-4c-1-6-16v/000023381-1",
+      "aplicabilidad": "308 I: 283 mm 09.8760.11 o 09.9619.11 (Bosch); 302 mm 09.A185.11 según motor",
+      "motorContiene": "TU3"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "partner",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "P 61 083",
+      "referencias": [],
+      "fuente": "Brembo P 61 083",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-partner-tepee-ranch-tepee-1-6-bluehdi-100/000112330-1",
+      "aplicabilidad": "Partner II (B9) Tepee/Box (Brembo P 61 083, pinza Teves)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "partner",
+      "categoria": "Disco Del.",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "09.8760.11",
+      "referencias": [
+        "09.9619.11"
+      ],
+      "fuente": "Brembo 09.8760.11 / 09.9619.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-partner-tepee-ranch-tepee-1-6-bluehdi-100/000112330-1",
+      "aplicabilidad": "Partner II (B9), disco 283 mm: 09.8760.11 o 09.9619.11 (Bosch)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "rifter",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "P 61 120",
+      "referencias": [
+        "P 61 135",
+        "P 61 142"
+      ],
+      "fuente": "Brembo P 61 120 / P 61 135 / P 61 142",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-rifter-1-5-bluehdi-130/000130756-1",
+      "aplicabilidad": "Rifter (K9) desde 09/18: P 61 120 con disco de 283 mm; P 61 135 con 304 mm; P 61 142 con 304 mm desde 05/2021"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "rifter",
+      "categoria": "Disco Del.",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "09.8303.11",
+      "referencias": [
+        "09.C825.11",
+        "09.C133.11"
+      ],
+      "fuente": "Brembo 09.8303.11 / 09.C825.11 / 09.C133.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-rifter-1-5-bluehdi-130/000130756-1",
+      "aplicabilidad": "Rifter (K9): 283 mm 09.8303.11 o 09.C825.11 (ATE); 304 mm 09.C133.11 (Teves)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "206",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2000,
+        2010
+      ],
+      "codigo": "P 61 063",
+      "referencias": [
+        "P 61 066"
+      ],
+      "fuente": "Brembo P 61 063 / P 61 066",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-206-hatchback-2a-c-1-4-i/000009466-1",
+      "aplicabilidad": "206: 1.4 P 61 063 (Bosch); 1.6 16V P 61 066 entre 09/2001 y 10/2006"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "206",
+      "categoria": "Disco Del.",
+      "años": [
+        2000,
+        2010
+      ],
+      "codigo": "09.9610.11",
+      "referencias": [
+        "08.9606.11",
+        "09.8695.11"
+      ],
+      "fuente": "Brembo 09.9610.11 / 08.9606.11 / 09.8695.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-206-hatchback-2a-c-1-4-i/000009466-1",
+      "aplicabilidad": "206: 1.4 con 247 mm ventilado 09.9610.11 o macizo 08.9606.11; 1.6 16V con 266 mm 09.8695.11"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "207",
+      "categoria": "Pastillas Del.",
+      "años": [
+        2009,
+        2013
+      ],
+      "codigo": "P 61 066",
+      "referencias": [],
+      "fuente": "Brembo P 61 066",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-207-wa-wc-1-4-16v/000019349-1",
+      "aplicabilidad": "207 (WA/WC) 1.4 16V 02/06-10/13 (Brembo P 61 066)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "207",
+      "categoria": "Disco Del.",
+      "años": [
+        2009,
+        2013
+      ],
+      "codigo": "09.8695.11",
+      "referencias": [],
+      "fuente": "Brembo 09.8695.11",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-207-wa-wc-1-4-16v/000019349-1",
+      "aplicabilidad": "207 (WA/WC) 1.4 16V, disco 266 mm (Brembo 09.8695.11)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "306",
+      "categoria": "Pastillas Del.",
+      "años": [
+        1993,
+        2000
+      ],
+      "codigo": "P 61 054",
+      "referencias": [],
+      "fuente": "Brembo P 61 054",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-306-hatchback-7a-7c-n3-n5-1-6/000002482-1",
+      "aplicabilidad": "306 (7A/7C/N3/N5) 1.6 05/93-10/00 (Brembo P 61 054)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "306",
+      "categoria": "Disco Del.",
+      "años": [
+        1993,
+        2000
+      ],
+      "codigo": "09.9610.11",
+      "referencias": [
+        "09.4987.21",
+        "08.2985.10"
+      ],
+      "fuente": "Brembo 09.9610.11 / 09.4987.21 / 08.2985.10",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-306-hatchback-7a-7c-n3-n5-1-6/000002482-1",
+      "aplicabilidad": "306 1.6: 247 mm ventilado 09.9610.11, 266 mm 09.4987.21 o 247 mm macizo 08.2985.10, según versión"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "405",
+      "categoria": "Pastillas Del.",
+      "años": [
+        1990,
+        1992
+      ],
+      "codigo": "P 61 035",
+      "referencias": [],
+      "fuente": "Brembo P 61 035",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-405-i-15b-1-9/000002381-1",
+      "aplicabilidad": "405 I (15B) con discos ventilados, hasta 12/92 (Brembo P 61 035)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "405",
+      "categoria": "Disco Del.",
+      "años": [
+        1990,
+        1992
+      ],
+      "codigo": "09.4987.21",
+      "referencias": [],
+      "fuente": "Brembo 09.4987.21",
+      "url": "https://www.bremboparts.com/europe/en/catalogue/peugeot-405-i-15b-1-9/000002381-1",
+      "aplicabilidad": "405 I (15B) desde 01/1990, disco ventilado 266 mm (Brembo 09.4987.21)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "peugeot-208",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "208 I y II 1.2 PureTech/VTi EB2 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "2008",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "2008 I y II 1.2 PureTech/VTi EB2 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "301",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2013,
+        2024
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "301 1.2 VTi EB2 desde 01/13 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "308",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "308 II 1.2 e-THP/VTi y 308 III 1.2 PureTech EB2 (MANN W 7058)",
+      "motorContiene": "EB2"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "3008",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2017,
+        2026
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "3008 II 1.2 PureTech EB2DTS desde 09/16 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "5008",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2017,
+        2026
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "5008 II 1.2 PureTech EB2DTS desde 02/17 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "rifter",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "Rifter (K9) 1.2 PureTech EB2ADT/EB2ADTS desde 08/18 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "partner",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2016,
+        2026
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "Partner II (B9) 1.2 PureTech EB2DT desde 03/16 y Partner III (K9) desde 08/18 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "citroen-berlingo",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2016,
+        2026
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "Berlingo II (B9) 1.2 PureTech EB2DT desde 03/16 y Berlingo III (K9) desde 08/18 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "206",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2000,
+        2007
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "Solo 206 1.4 TU3JP/TU3A 08/98-09/07 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "306",
+      "categoria": "Filtro Aceite",
+      "años": [
+        1993,
+        2001
+      ],
+      "codigo": "W 7058",
+      "referencias": [
+        "1109 R1",
+        "1109 AL",
+        "1109 R0",
+        "1109 T0"
+      ],
+      "fuente": "MANN-FILTER W 7058",
+      "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+      "aplicabilidad": "306 1.4 TU3JP 05/93-04/02 y 1.6 TU5JP hasta 12/00 (MANN W 7058)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "2008",
+      "categoria": "Filtro Aire",
+      "años": [
+        2015,
+        2026
+      ],
+      "codigo": "C 36 007 KIT",
+      "referencias": [
+        "9678335980",
+        "9805552080"
+      ],
+      "fuente": "MANN-FILTER C 36 007 KIT",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/c36007kit_mann-filter.html",
+      "aplicabilidad": "Solo 2008 con 1.2 PureTech turbo (e-THP desde 12/14, PureTech 2008 II) (MANN C 36 007 KIT)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "308",
+      "categoria": "Filtro Aire",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "C 36 007 KIT",
+      "referencias": [
+        "9678335980",
+        "9805552080"
+      ],
+      "fuente": "MANN-FILTER C 36 007 KIT",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/c36007kit_mann-filter.html",
+      "aplicabilidad": "Solo 308 II/III con 1.2 e-THP/PureTech turbo (MANN C 36 007 KIT)",
+      "motorContiene": "EB2"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "3008",
+      "categoria": "Filtro Aire",
+      "años": [
+        2017,
+        2026
+      ],
+      "codigo": "C 36 007 KIT",
+      "referencias": [
+        "9678335980",
+        "9805552080"
+      ],
+      "fuente": "MANN-FILTER C 36 007 KIT",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/c36007kit_mann-filter.html",
+      "aplicabilidad": "3008 II 1.2 PureTech EB2DTS desde 09/16 (MANN C 36 007 KIT)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "5008",
+      "categoria": "Filtro Aire",
+      "años": [
+        2017,
+        2026
+      ],
+      "codigo": "C 36 007 KIT",
+      "referencias": [
+        "9678335980",
+        "9805552080"
+      ],
+      "fuente": "MANN-FILTER C 36 007 KIT",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/c36007kit_mann-filter.html",
+      "aplicabilidad": "5008 II 1.2 PureTech EB2DTS desde 02/17 (MANN C 36 007 KIT)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "peugeot-208",
+      "categoria": "Filtro Aire",
+      "años": [
+        2020,
+        2026
+      ],
+      "codigo": "C 36 007 KIT",
+      "referencias": [
+        "9678335980",
+        "9805552080"
+      ],
+      "fuente": "MANN-FILTER C 36 007 KIT",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/c36007kit_mann-filter.html",
+      "aplicabilidad": "Solo 208 II (P21) 1.2 PureTech turbo EB2ADT/EB2ADTS (MANN C 36 007 KIT)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "peugeot-208",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2014,
+        2019
+      ],
+      "codigo": "CU 21 000-2",
+      "referencias": [
+        "1609428080",
+        "6447 VY",
+        "1609428180",
+        "6447 VX"
+      ],
+      "fuente": "MANN-FILTER CU 21 000-2",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/cu21000-2_mann-filter.html",
+      "aplicabilidad": "208 I 1.2 VTi/PureTech/THP (MANN CU 21 000-2)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "2008",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "CU 21 000-2",
+      "referencias": [
+        "1609428080",
+        "6447 VY",
+        "1609428180",
+        "6447 VX"
+      ],
+      "fuente": "MANN-FILTER CU 21 000-2",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/cu21000-2_mann-filter.html",
+      "aplicabilidad": "2008 I 1.2 VTi y e-THP (MANN CU 21 000-2)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "207",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2009,
+        2013
+      ],
+      "codigo": "CU 21 000-2",
+      "referencias": [
+        "1609428080",
+        "6447 VY",
+        "1609428180",
+        "6447 VX"
+      ],
+      "fuente": "MANN-FILTER CU 21 000-2",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/cu21000-2_mann-filter.html",
+      "aplicabilidad": "207 1.4 TU3 y 1.6 TU5JP4 (MANN CU 21 000-2)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "rifter",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "CU 29 003-2",
+      "referencias": [
+        "6447 XF",
+        "1609998980",
+        "9821501880",
+        "6447 XG"
+      ],
+      "fuente": "MANN-FILTER CU 29 003-2",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/cu29003-2_mann-filter.html",
+      "aplicabilidad": "Rifter/Partner III/Berlingo III (K9) desde 08/18 (MANN CU 29 003-2)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "partner",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "CU 29 003-2",
+      "referencias": [
+        "6447 XF",
+        "1609998980",
+        "9821501880",
+        "6447 XG"
+      ],
+      "fuente": "MANN-FILTER CU 29 003-2",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/cu29003-2_mann-filter.html",
+      "aplicabilidad": "Partner II (B9) 2008-2017 y Partner III (K9) desde 08/18 (MANN CU 29 003-2)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "citroen-berlingo",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "CU 29 003-2",
+      "referencias": [
+        "6447 XF",
+        "1609998980",
+        "9821501880",
+        "6447 XG"
+      ],
+      "fuente": "MANN-FILTER CU 29 003-2",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/cu29003-2_mann-filter.html",
+      "aplicabilidad": "Berlingo II (B9) y Berlingo III (K9) (MANN CU 29 003-2)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "berlingo",
+      "categoria": "Filtro Cabina",
+      "años": [
+        2014,
+        2026
+      ],
+      "codigo": "CU 29 003-2",
+      "referencias": [
+        "6447 XF",
+        "1609998980",
+        "9821501880",
+        "6447 XG"
+      ],
+      "fuente": "MANN-FILTER CU 29 003-2",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/cu29003-2_mann-filter.html",
+      "aplicabilidad": "Berlingo/Partner B9 1.6 HDi y K9 1.5 BlueHDi (MANN CU 29 003-2)"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "berlingo",
+      "categoria": "Filtro Combustible",
+      "años": [
+        2019,
+        2026
+      ],
+      "codigo": "PU 10 028 z",
+      "referencias": [
+        "9816183080",
+        "9816847180",
+        "9816847280",
+        "9820226380"
+      ],
+      "fuente": "MANN-FILTER PU 10 028 z",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/pu10028z_mann-filter.html",
+      "aplicabilidad": "Partner III/Rifter/Berlingo III (K9) 1.5 BlueHDi DV5 desde 08/18 (MANN PU 10 028 z)",
+      "motorContiene": "DV5"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "berlingo",
+      "categoria": "Filtro Aceite",
+      "años": [
+        2014,
+        2018
+      ],
+      "codigo": "HU 716/2 x",
+      "referencias": [
+        "1109 AY",
+        "1109 Z5",
+        "1109 S5",
+        "1109 Y1"
+      ],
+      "fuente": "MANN-FILTER HU 716/2 x",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/hu716/2x_mann-filter.html",
+      "aplicabilidad": "Partner II/Berlingo II (B9) 1.6 HDi DV6 desde 04/08 (MANN HU 716/2 x)",
+      "motorContiene": "DV6"
+    },
+    {
+      "marca": "peugeot",
+      "modelo": "berlingo",
+      "categoria": "Filtro Aire",
+      "años": [
+        2015,
+        2018
+      ],
+      "codigo": "C 24 017",
+      "referencias": [
+        "9802348680"
+      ],
+      "fuente": "MANN-FILTER C 24 017",
+      "url": "https://www.mann-filter.com/ar-es/catalogo/resultados-de-busqueda/producto.html/c24017_mann-filter.html",
+      "aplicabilidad": "Solo Berlingo/Partner B9 1.6 BlueHDi DV6FD desde 02/15 (MANN C 24 017)",
+      "motorContiene": "DV6"
+    }
+  ],
+  "unresolved": [
+    "Sin ficha Brembo: 208 II, 2008 II, 308 III, 3008 II, 5008 II, 301 (solo medidas sin código), 205 de 1990-1998.",
+    "Aire del 1.2 VTi atmosférico (208 I, 301), cabina de 208 II/2008 II/308/3008/5008, aceite y aire del 1.5 BlueHDi, filtros TU de aire: sin ficha MANN.",
+    "Catálogo: 'peugeot-berlingo', 'peugeot-citroen-berlingo' y 'peugeot-partner' traen motores mezclados (PureTech y HDi en el mismo vehículo)."
+  ]
+}
