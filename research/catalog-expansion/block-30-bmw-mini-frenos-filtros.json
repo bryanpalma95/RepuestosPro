@@ -1,0 +1,243 @@
+{
+ "metadata": {
+  "block": 30,
+  "title": "BMW y MINI: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "bmw",
+   "modelo": "serie-3",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "09.C114.11",
+   "referencias": [
+    "09.C397.13",
+    "09.C398.13",
+    "09.C394.13"
+   ],
+   "fuente": "Brembo 09.C114.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/bmw-3-f30-f80-320-i/000116010-1",
+   "aplicabilidad": "Serie 3 (F30) 320i 07/15-10/18: 09.C114.11 (300 mm) freno estándar; 09.C397.13/09.C398.13 (340 mm) M Sport; 09.C394.13 (370 mm) M Performance"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "serie-3",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "C 27 045",
+   "referencias": [
+    "13 71 8 605 164"
+   ],
+   "fuente": "MANN-FILTER C 27 045",
+   "url": "https://www.mann-filter.com/sg-en/catalog/search-results/product.html/c27045_mann-filter.html",
+   "aplicabilidad": "Serie 3 (F30) 320i/330i B48 08/15-10/18"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "serie-3",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "P 06 093",
+   "referencias": [
+    "P 06 099",
+    "P 06 106"
+   ],
+   "fuente": "Brembo P 06 093",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/bmw-3-g20-g80-g28-320-i/000135053-1",
+   "aplicabilidad": "Serie 3 (G20) desde 03/19 (ficha 320i): P 06 093 sin suspensión M; P 06 099 con suspensión M; P 06 106 frenos M Performance"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "serie-3",
+   "categoria": "Disco Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "09.D338.21",
+   "referencias": [],
+   "fuente": "Brembo 09.D338.21",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/bmw-3-g20-g80-g28-320-i/000135053-1",
+   "aplicabilidad": "Serie 3 (G20) desde 03/19, freno estándar 307 mm; M Sport y M Performance usan discos izquierdo y derecho distintos"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "x1",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "P 06 093",
+   "referencias": [
+    "P 06 097"
+   ],
+   "fuente": "Brembo P 06 093",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/bmw-x1-f48-sdrive-18-i/000116109-1",
+   "aplicabilidad": "X1 (F48) 11/15-06/22: P 06 093; P 06 097 desde 07/2019 con suspensión M"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "x1",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "09.C350.11",
+   "referencias": [],
+   "fuente": "Brembo 09.C350.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/bmw-x1-f48-sdrive-18-i/000116109-1",
+   "aplicabilidad": "X1 (F48) 11/15-06/22, disco 307 mm. También Serie 1 (F40)"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "serie-1",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "09.B337.21",
+   "referencias": [
+    "09.C397.13",
+    "09.C398.13",
+    "09.C394.13"
+   ],
+   "fuente": "Brembo 09.B337.21",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/bmw-1-f20-125-i/000120242-1",
+   "aplicabilidad": "Serie 1 (F20) 07/16-06/19 (ficha 125i): 09.B337.21 (312 mm) freno estándar; 09.C397.13/09.C398.13 M Sport; 09.C394.13 M Performance"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "serie-1",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "C 27 045",
+   "referencias": [
+    "13 71 8 605 164"
+   ],
+   "fuente": "MANN-FILTER C 27 045",
+   "url": "https://www.mann-filter.com/sg-en/catalog/search-results/product.html/c27045_mann-filter.html",
+   "aplicabilidad": "Serie 1 (F20) 120i/125i B48 desde 06/16; la ficha no lista el B38"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "serie-1",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "P 06 093",
+   "referencias": [
+    "P 06 098",
+    "P 06 097"
+   ],
+   "fuente": "Brembo P 06 093",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/bmw-1-f40-118-i/000136290-1",
+   "aplicabilidad": "Serie 1 (F40) desde 07/19 (ficha 118i): P 06 093 sin suspensión M; P 06 098 con suspensión M; P 06 097 con frenos Performance"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "serie-1",
+   "categoria": "Disco Del.",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "09.C350.11",
+   "referencias": [],
+   "fuente": "Brembo 09.C350.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/bmw-1-f40-118-i/000136290-1",
+   "aplicabilidad": "Serie 1 (F40) desde 07/19, freno estándar 307 mm"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "mini-cooper",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "P 06 034",
+   "referencias": [
+    "P 06 097"
+   ],
+   "fuente": "Brembo P 06 034",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mini-mini-f56-cooper/000100572-1",
+   "aplicabilidad": "MINI (F56) Cooper desde 12/13: P 06 034; P 06 097 con frenos Performance. El Cooper S usa otra pastilla"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "mini-cooper",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "09.C744.11",
+   "referencias": [
+    "09.D179.21"
+   ],
+   "fuente": "Brembo 09.C744.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/mini-mini-f56-cooper/000100572-1",
+   "aplicabilidad": "MINI (F56) Cooper: 09.C744.11 (280 mm); 09.D179.21 (335 mm) con frenos Performance. El Cooper S usa 09.C349.11"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "x5",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "P 06 107",
+   "referencias": [
+    "P 06 106"
+   ],
+   "fuente": "Brembo P 06 107",
+   "url": "https://www.bremboparts.com/asiapacific/ja/catalogue/bmw-x5-g05-f95-xdrive-25-d/000137597-1",
+   "aplicabilidad": "X5 (G05) desde 08/19 (ficha xDrive 25d): P 06 107 sin paquete M; P 06 106 con frenos M Performance"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "x5",
+   "categoria": "Disco Del.",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "09.D905.13",
+   "referencias": [],
+   "fuente": "Brembo 09.D905.13",
+   "url": "https://www.bremboparts.com/asiapacific/ja/catalogue/bmw-x5-g05-f95-xdrive-25-d/000137597-1",
+   "aplicabilidad": "X5 (G05) freno estándar 348 mm (ficha xDrive 25d)"
+  }
+ ],
+ "unresolved": [
+  "Serie 3 (F30) y Serie 1 (F20) pastillas: la lectura de la ficha no dejó clara qué pastilla va con cada condición.",
+  "X1 (F48) y Serie 1 (F40) discos M Sport: condición poco clara.",
+  "X3 (G01) y X1 (U11): sin ficha Brembo.",
+  "HU 6014 z, HU 6015 z KIT, CU 25 001 y C 22 018: tabla de aplicación sí, números OE no legibles."
+ ]
+}

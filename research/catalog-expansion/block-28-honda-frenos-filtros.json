@@ -1,0 +1,373 @@
+{
+ "metadata": {
+  "block": 28,
+  "title": "Honda: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "honda",
+   "modelo": "civic",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "P 28 035",
+   "referencias": [],
+   "fuente": "Brembo P 28 035",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/honda-civic-x-saloon-fc-1-8-fc6/000121350-1",
+   "aplicabilidad": "Civic X sedán (FC) desde 06/16 (ficha 1.8)"
+  },
+  {
+   "marca": "honda",
+   "modelo": "civic",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "09.A455.11",
+   "referencias": [],
+   "fuente": "Brembo 09.A455.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/honda-civic-x-saloon-fc-1-8-fc6/000121350-1",
+   "aplicabilidad": "Civic X sedán (FC) desde 06/16, disco ventilado 282 mm (ficha 1.8)"
+  },
+  {
+   "marca": "honda",
+   "modelo": "civic",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "CU 21 003",
+   "referencias": [
+    "80291-TF0-J01",
+    "80291-TF3-E01",
+    "80292-TG0-Q02",
+    "80291-T7M-H01",
+    "80292-TBA-A11"
+   ],
+   "fuente": "MANN-FILTER CU 21 003",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cu21003_mann-filter.html",
+   "aplicabilidad": "Civic X 1.5T L15B7 y 1.6 desde 09/16. También CR-V V, HR-V, City y Fit"
+  },
+  {
+   "marca": "honda",
+   "modelo": "civic",
+   "categoria": "Filtro Aire",
+   "años": [
+    2017,
+    2021
+   ],
+   "codigo": "C 24 059",
+   "referencias": [
+    "17220-5AA-A00"
+   ],
+   "fuente": "MANN-FILTER C 24 059",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c24059_mann-filter.html",
+   "aplicabilidad": "Civic X 1.5 VTEC Turbo L15B7 desde 02/17; la ficha no lista otros motores"
+  },
+  {
+   "marca": "honda",
+   "modelo": "civic",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2015
+   ],
+   "codigo": "CU 2358/2",
+   "referencias": [
+    "80292-SWA-003",
+    "80292-T1G-G01",
+    "80292-TR8-M01",
+    "80292-TV1-E01",
+    "80292-SDG-W01"
+   ],
+   "fuente": "MANN-FILTER CU 2358/2",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/cu2358/2_mann-filter.html",
+   "aplicabilidad": "Civic IX 1.8 R18Z desde 09/11. También CR-V IV"
+  },
+  {
+   "marca": "honda",
+   "modelo": "cr-v",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "P 28 045",
+   "referencias": [
+    "P 28 068"
+   ],
+   "fuente": "Brembo P 28 045",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/honda-cr-v-iv-rm-2-4-4wd/000122300-1",
+   "aplicabilidad": "CR-V IV (RM) 01/12-12/17: P 28 045 pinza Bosch; P 28 068 pinza Akebono"
+  },
+  {
+   "marca": "honda",
+   "modelo": "cr-v",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "09.B648.11",
+   "referencias": [],
+   "fuente": "Brembo 09.B648.11",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/honda-cr-v-iv-rm-2-4-4wd/000122300-1",
+   "aplicabilidad": "CR-V IV (RM) 01/12-12/17 (ficha 2.4 4WD)"
+  },
+  {
+   "marca": "honda",
+   "modelo": "cr-v",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "CU 2358/2",
+   "referencias": [
+    "80292-SWA-003",
+    "80292-T1G-G01",
+    "80292-TR8-M01",
+    "80292-TV1-E01",
+    "80292-SDG-W01"
+   ],
+   "fuente": "MANN-FILTER CU 2358/2",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/cu2358/2_mann-filter.html",
+   "aplicabilidad": "CR-V IV 2.0 R20A9 y 2.4 desde 01/12"
+  },
+  {
+   "marca": "honda",
+   "modelo": "cr-v",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "P 28 098",
+   "referencias": [
+    "P 28 068"
+   ],
+   "fuente": "Brembo P 28 098",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/honda-cr-v-v-rw-rt-1-5-awd-rw2/000125265-1",
+   "aplicabilidad": "CR-V V (RW) desde 12/16: P 28 098 pinza Advics; P 28 068 pinza Akebono"
+  },
+  {
+   "marca": "honda",
+   "modelo": "cr-v",
+   "categoria": "Disco Del.",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "09.F556.11",
+   "referencias": [
+    "09.D989.11"
+   ],
+   "fuente": "Brembo 09.F556.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/honda-cr-v-v-rw-rt-1-5-awd-rw2/000125265-1",
+   "aplicabilidad": "CR-V V (RW): 09.F556.11 disco 315 mm; 09.D989.11 disco 320 mm (medir el disco)"
+  },
+  {
+   "marca": "honda",
+   "modelo": "cr-v",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "CU 21 003",
+   "referencias": [
+    "80291-TF0-J01",
+    "80291-TF3-E01",
+    "80292-TG0-Q02",
+    "80291-T7M-H01",
+    "80292-TBA-A11"
+   ],
+   "fuente": "MANN-FILTER CU 21 003",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cu21003_mann-filter.html",
+   "aplicabilidad": "CR-V V (RW) 1.5T, 2.0 y 2.4 K24W9 desde 05/17"
+  },
+  {
+   "marca": "honda",
+   "modelo": "cr-v",
+   "categoria": "Filtro Aire",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "C 24 059",
+   "referencias": [
+    "17220-5AA-A00"
+   ],
+   "fuente": "MANN-FILTER C 24 059",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c24059_mann-filter.html",
+   "aplicabilidad": "CR-V V (RW) 1.5 VTEC Turbo L15B7 desde 05/17; la ficha no lista el 2.4"
+  },
+  {
+   "marca": "honda",
+   "modelo": "hr-v",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2021
+   ],
+   "codigo": "P 28 077",
+   "referencias": [],
+   "fuente": "Brembo P 28 077",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/honda-hr-v-ru-1-5-ru1/000116068-1",
+   "aplicabilidad": "HR-V (RU) 1.5 desde 08/15"
+  },
+  {
+   "marca": "honda",
+   "modelo": "hr-v",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2021
+   ],
+   "codigo": "09.7932.11",
+   "referencias": [],
+   "fuente": "Brembo 09.7932.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/honda-hr-v-ru-1-5-ru1/000116068-1",
+   "aplicabilidad": "HR-V (RU) 1.5 desde 08/15"
+  },
+  {
+   "marca": "honda",
+   "modelo": "hr-v",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2021
+   ],
+   "codigo": "CU 21 003",
+   "referencias": [
+    "80291-TF0-J01",
+    "80291-TF3-E01",
+    "80292-TG0-Q02",
+    "80291-T7M-H01",
+    "80292-TBA-A11"
+   ],
+   "fuente": "MANN-FILTER CU 21 003",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cu21003_mann-filter.html",
+   "aplicabilidad": "HR-V II (RU) 1.5 L15B y 1.8 desde 11/14"
+  },
+  {
+   "marca": "honda",
+   "modelo": "fit",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "P 28 050",
+   "referencias": [],
+   "fuente": "Brembo P 28 050",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/honda-jazz-iv-gk-1-3/000116390-1",
+   "aplicabilidad": "Jazz / Fit IV (GK) desde 09/15 (ficha 1.3)"
+  },
+  {
+   "marca": "honda",
+   "modelo": "fit",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "09.5509.11",
+   "referencias": [
+    "09.9936.11"
+   ],
+   "fuente": "Brembo 09.5509.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/honda-jazz-iv-gk-1-3/000116390-1",
+   "aplicabilidad": "Jazz / Fit IV (GK) (ficha 1.3): la ficha lista 09.5509.11 y 09.9936.11 sin condición"
+  },
+  {
+   "marca": "honda",
+   "modelo": "fit",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2020
+   ],
+   "codigo": "CU 21 003",
+   "referencias": [
+    "80291-TF0-J01",
+    "80291-TF3-E01",
+    "80292-TG0-Q02",
+    "80291-T7M-H01",
+    "80292-TBA-A11"
+   ],
+   "fuente": "MANN-FILTER CU 21 003",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cu21003_mann-filter.html",
+   "aplicabilidad": "Jazz / Fit III (GE) 1.5 L15A 07/08-06/14 y Fit IV (GK) 1.5 L15B3 desde 09/17"
+  },
+  {
+   "marca": "honda",
+   "modelo": "fit",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2014
+   ],
+   "codigo": "C 18 004",
+   "referencias": [
+    "17220-RB0-000",
+    "17220-RB6-Z00"
+   ],
+   "fuente": "MANN-FILTER C 18 004",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c18004_mann-filter.html",
+   "aplicabilidad": "Jazz / Fit III (GE) 1.5 L15A 08/08-06/14. También City"
+  },
+  {
+   "marca": "honda",
+   "modelo": "city",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "CU 21 003",
+   "referencias": [
+    "80291-TF0-J01",
+    "80291-TF3-E01",
+    "80292-TG0-Q02",
+    "80291-T7M-H01",
+    "80292-TBA-A11"
+   ],
+   "fuente": "MANN-FILTER CU 21 003",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/cu21003_mann-filter.html",
+   "aplicabilidad": "City 1.5 i-VTEC L15A7 desde 01/14"
+  },
+  {
+   "marca": "honda",
+   "modelo": "city",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "C 18 004",
+   "referencias": [
+    "17220-RB0-000",
+    "17220-RB6-Z00"
+   ],
+   "fuente": "MANN-FILTER C 18 004",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/c18004_mann-filter.html",
+   "aplicabilidad": "City 1.5 i-VTEC (GM6) L15A7 desde 01/14. También Fit III"
+  }
+ ],
+ "unresolved": [
+  "Civic IX sedán (FB), Civic XI, CR-V VI, HR-V (RV), City (frenos), Accord, Pilot y Ridgeline: sin ficha Brembo.",
+  "Filtro de aceite W 610/6: la tabla lista CR-V IV/V y Accord, pero la ficha no deja leer los números OE."
+ ]
+}

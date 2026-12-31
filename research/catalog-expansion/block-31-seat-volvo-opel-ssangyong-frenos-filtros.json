@@ -1,0 +1,246 @@
+{
+ "metadata": {
+  "block": 31,
+  "title": "Seat, Škoda, Volvo, Opel y SsangYong: filtros (MANN-FILTER) y frenos delanteros (Brembo)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Mismo criterio de los bloques 14-20: solo datos que muestra la ficha oficial (Brembo para frenos delanteros, MANN-FILTER para filtros), todo como candidato con su fuente. Cuando la ficha divide por equipamiento, las alternativas van en referencias y la condición en details.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "seat",
+   "modelo": "leon",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "09.9145.11",
+   "referencias": [
+    "09.C547.11",
+    "09.9772.11"
+   ],
+   "fuente": "Brembo 09.9145.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/seat-leon-5f1-1-4-tsi/000057590-1",
+   "aplicabilidad": "León (5F) 09/12-08/20 según código PR de freno: 09.C547.11 (276 mm) 1ZF/1ZH; 09.9145.11 (288 mm) 1ZE/1ZJ; 09.9772.11 (312 mm) 1ZA"
+  },
+  {
+   "marca": "seat",
+   "modelo": "leon",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "P 85 126",
+   "referencias": [
+    "P 85 137"
+   ],
+   "fuente": "Brembo P 85 126",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/seat-leon-5f1-1-0-tsi/000115140-1",
+   "aplicabilidad": "León (5F) según código PR: P 85 126 para 1ZA/1ZE; P 85 137 para 1ZF"
+  },
+  {
+   "marca": "seat",
+   "modelo": "octavia",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "P 85 126",
+   "referencias": [
+    "P 85 137",
+    "P 85 144"
+   ],
+   "fuente": "Brembo P 85 126",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/skoda-octavia-iii-5e3-nl3-nr3-1-4-tsi/000115156-1",
+   "aplicabilidad": "Škoda Octavia III (5E) según código PR: P 85 126 para 1ZA/1ZB/1ZE; P 85 137 para 1ZF; P 85 144 para 1LG (RS)"
+  },
+  {
+   "marca": "seat",
+   "modelo": "octavia",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "09.9145.11",
+   "referencias": [
+    "09.C547.11",
+    "09.9772.11",
+    "09.C306.11"
+   ],
+   "fuente": "Brembo 09.9145.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/skoda-octavia-iii-5e3-nl3-nr3-2-0-tsi-rs/000126002-1",
+   "aplicabilidad": "Škoda Octavia III (5E) según código PR: 09.C547.11 (276 mm) 1ZF; 09.9145.11 (288 mm) 1ZE; 09.9772.11 (312 mm) 1ZA/1ZB; 09.C306.11 (340 mm) 1LG"
+  },
+  {
+   "marca": "volvo",
+   "modelo": "xc40",
+   "categoria": "Disco Del.",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "09.D251.11",
+   "referencias": [
+    "09.D892.11",
+    "09.C936.11"
+   ],
+   "fuente": "Brembo 09.D251.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/volvo-xc40-536-t5-awd/000128759-1",
+   "aplicabilidad": "XC40 (536) desde 10/17: 09.D892.11 freno de 16\"; 09.D251.11 freno de 17\"; 09.C936.11 freno de 18\""
+  },
+  {
+   "marca": "volvo",
+   "modelo": "xc60",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2021
+   ],
+   "codigo": "P 86 028",
+   "referencias": [
+    "P 86 027"
+   ],
+   "fuente": "Brembo P 86 028",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/volvo-xc60-ii-246-d4-awd/000126478-1",
+   "aplicabilidad": "XC60 II (246) 03/17-12/21 (ficha D4): P 86 028 freno de 17\"; P 86 027 freno de 18\" y 19\""
+  },
+  {
+   "marca": "volvo",
+   "modelo": "xc60",
+   "categoria": "Disco Del.",
+   "años": [
+    2018,
+    2021
+   ],
+   "codigo": "09.D251.11",
+   "referencias": [
+    "09.C936.11",
+    "09.C937.11"
+   ],
+   "fuente": "Brembo 09.D251.11",
+   "url": "https://www.bremboparts.com/africa/en/catalogue/volvo-xc60-ii-246-d4-awd/000126478-1",
+   "aplicabilidad": "XC60 II (246) (ficha D4): 09.D251.11 freno de 17\"; 09.C936.11 de 18\"; 09.C937.11 de 19\""
+  },
+  {
+   "marca": "opel",
+   "modelo": "corsa",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "W 7058",
+   "referencias": [
+    "3647177"
+   ],
+   "fuente": "MANN-FILTER W 7058",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/w7058_mann-filter.html",
+   "aplicabilidad": "Corsa-F 1.2 PureTech EB2 desde 07/19. También Peugeot 208 II"
+  },
+  {
+   "marca": "ssangyong",
+   "modelo": "korando",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2019
+   ],
+   "codigo": "P 30 036",
+   "referencias": [],
+   "fuente": "Brembo P 30 036",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ssangyong-korando-ck-2-0-e-xdi/000006346-1",
+   "aplicabilidad": "Korando (CK) desde 11/10. También Actyon Sports"
+  },
+  {
+   "marca": "ssangyong",
+   "modelo": "korando",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2019
+   ],
+   "codigo": "09.D724.11",
+   "referencias": [],
+   "fuente": "Brembo 09.D724.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ssangyong-korando-ck-2-0-e-xdi/000006346-1",
+   "aplicabilidad": "Korando (CK), disco ventilado 298 mm"
+  },
+  {
+   "marca": "ssangyong",
+   "modelo": "actyon-sports",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "P 30 036",
+   "referencias": [],
+   "fuente": "Brembo P 30 036",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ssangyong-actyon-sports-i-qj-2-0-xdi/000055139-1",
+   "aplicabilidad": "Actyon Sports (QJ) 2.0 Xdi desde 09/11. También Korando"
+  },
+  {
+   "marca": "ssangyong",
+   "modelo": "actyon-sports",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "09.B974.11",
+   "referencias": [],
+   "fuente": "Brembo 09.B974.11",
+   "url": "https://www.bremboparts.com/europe/en/catalogue/ssangyong-actyon-sports-i-qj-2-0-xdi/000055139-1",
+   "aplicabilidad": "Actyon Sports (QJ) 2.0 Xdi desde 09/11, disco 294 mm"
+  },
+  {
+   "marca": "ssangyong",
+   "modelo": "actyon-sports",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "C 30 024",
+   "referencias": [
+    "23190-09100",
+    "23190-09101"
+   ],
+   "fuente": "MANN-FILTER C 30 024",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c30024_mann-filter.html",
+   "aplicabilidad": "Actyon / Actyon Sports 2.0 Xdi desde 09/11. También Rexton Y400"
+  },
+  {
+   "marca": "ssangyong",
+   "modelo": "rexton",
+   "categoria": "Filtro Aire",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "C 30 024",
+   "referencias": [
+    "23190-09100",
+    "23190-09101"
+   ],
+   "fuente": "MANN-FILTER C 30 024",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c30024_mann-filter.html",
+   "aplicabilidad": "Rexton 2.2 Xdi (Y400) D22DTR desde 07/17"
+  }
+ ],
+ "unresolved": [
+  "XC40 pastillas: solo P 86 033 tiene condición clara (16\"), las otras no.",
+  "León y Octavia: C 27 009, CU 26 009 y W 712/95 tienen tabla pero no números OE.",
+  "Volvo HU 8014 z: tabla sí, números OE no.",
+  "MG (C 42 004, CU 20 078, C 38 309, C 27 074): tabla sí, números OE no. Chery: sin fichas.",
+  "León IV, Octavia IV, Ibiza (KJ1), Corsa F (frenos), Rexton Y290, Musso Grand, Porsche, Evoque y Lexus NX: sin ficha útil."
+ ]
+}
