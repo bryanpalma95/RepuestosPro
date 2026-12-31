@@ -1,0 +1,228 @@
+{
+ "metadata": {
+  "block": 33,
+  "title": "Termostatos (catálogo oficial Mahle)",
+  "generatedAt": "2026-12-31",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Ficha del catálogo oficial Mahle (TecDoc) por vehículo y motor, leída en navegador. Solo modelos y años que calzan con el catálogo.",
+  "constraints": [
+   "Nada desde memoria."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "nissan",
+   "modelo": "sentra",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "TX 162 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 162 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=114374&typeNumber=114374",
+   "aplicabilidad": "Catálogo Mahle: Sentra VII (B17) 1.6 HR16DE desde 08/2014, 82 °C con junta. También Qashqai II (J11) 2.0 MR20DD",
+   "motorContiene": "HR16DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "qashqai",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "TX 162 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 162 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=120309&typeNumber=120309",
+   "aplicabilidad": "Catálogo Mahle: Qashqai II (J11) 2.0 MR20DD 12/2013-04/2021, 82 °C con junta. También Sentra B17 1.6"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "cruze",
+   "categoria": "Termostato",
+   "años": [
+    2010,
+    2016
+   ],
+   "codigo": "TM 36 103",
+   "referencias": [
+    "TM 41 105"
+   ],
+   "fuente": "Mahle TM 36 103",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=31470&typeNumber=31470",
+   "aplicabilidad": "Catálogo Mahle: Cruze (J300) 1.8 desde 05/2009 lista TM 36 103 (103 °C) y TM 41 105 (105 °C) sin condición. El Cruze 1.4T (A14NET/LUJ) usa TM 36 103"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "optra",
+   "categoria": "Termostato",
+   "años": [
+    2004,
+    2012
+   ],
+   "codigo": "TI 239 87D",
+   "referencias": [
+    "TI 240 87D",
+    "TX 1 92D"
+   ],
+   "fuente": "Mahle TI 239 87D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=17962&typeNumber=17962",
+   "aplicabilidad": "Catálogo Mahle: Lacetti (Optra) 1.6 F16D3 desde 02/2004 lista TI 239 87D, TI 240 87D (87 °C, con carcasa) y TX 1 92D (92 °C) sin condición"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "spark-gt",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "TM 43 105",
+   "referencias": [],
+   "fuente": "Mahle TM 43 105",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33017&typeNumber=33017",
+   "aplicabilidad": "Catálogo Mahle: Spark (M300) 1.2 B12D1 desde 03/2010, 105 °C con junta",
+   "motorContiene": "B12D1"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "spark",
+   "categoria": "Termostato",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "TX 90 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 90 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=14606&typeNumber=14606",
+   "aplicabilidad": "Catálogo Mahle: Matiz (M200/M250) 1.0 B10S1 desde 01/2007, 82 °C con junta (mismo motor del Spark 1.0)",
+   "motorContiene": "B10S1"
+  },
+  {
+   "marca": "toyota",
+   "modelo": "hilux",
+   "categoria": "Termostato",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "TX 177 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 177 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=115114&typeNumber=115114",
+   "aplicabilidad": "Catálogo Mahle: Hilux VIII 2.4 D (2GD-FTV) desde 05/2015 y 2.8 D-4D (1GD-FTV), 82 °C con junta. También Fortuner 2.8",
+   "motorContiene": "2GD"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "elantra",
+   "categoria": "Termostato",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "TX 118 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 118 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=55681&typeNumber=55681",
+   "aplicabilidad": "Catálogo Mahle: Elantra V (MD) 1.6 G4FG 04/2011-04/2016, 82 °C con junta. También Accent IV 1.4 G4LC y Kia Picanto II 1.0 G3LA"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "accent",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "TX 118 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 118 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=106316&typeNumber=106316",
+   "aplicabilidad": "Catálogo Mahle: Accent IV (RB) 1.4 G4LC desde 11/2010, 82 °C con junta. También Elantra MD 1.6 y Kia Picanto II"
+  },
+  {
+   "marca": "kia",
+   "modelo": "morning",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "TX 118 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 118 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=7067&typeNumber=7067",
+   "aplicabilidad": "Catálogo Mahle: Picanto (Morning) II (TA) 1.0 G3LA 05/2011-03/2017, 82 °C con junta. También Hyundai Accent IV y Elantra MD"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "tucson",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "TX 206 88D",
+   "referencias": [],
+   "fuente": "Mahle TX 206 88D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=132021&typeNumber=132021",
+   "aplicabilidad": "Catálogo Mahle: ix35 (Tucson LM) 2.0 G4NA 08/2013-12/2015, 88 °C con junta"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-vitara",
+   "categoria": "Termostato",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "TX 85 82",
+   "referencias": [],
+   "fuente": "Mahle TX 85 82",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=19193&typeNumber=19193",
+   "aplicabilidad": "Catálogo Mahle: Grand Vitara II 1.6 M16A 04/2005-02/2015, 82 °C sin junta; no confirmado para el 2.4 J24B",
+   "motorContiene": "M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-nomade",
+   "categoria": "Termostato",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "TX 85 82",
+   "referencias": [],
+   "fuente": "Mahle TX 85 82",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=19193&typeNumber=19193",
+   "aplicabilidad": "Catálogo Mahle: Grand Vitara II 1.6 M16A 04/2005-02/2015, 82 °C sin junta; no confirmado para el 2.4 J24B",
+   "motorContiene": "M16A"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "cx-5",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "TX 71 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 71 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=54988&typeNumber=54988",
+   "aplicabilidad": "Catálogo Mahle: CX-5 (KE) 2.0 01/2012-02/2017, 82 °C con junta"
+  }
+ ],
+ "unresolved": [
+  "Catálogo Mahle (TecDoc, Europa): sin filas para Yaris 2NR-FE, Corolla E17/E21, X-Trail T32, Captiva Z22D1 ni Sail.",
+  "Cruze, Optra y X-Trail T31: la lista muestra 2 o 3 termostatos sin decir cuál va en cada caso; el detalle de cada artículo no se revisó.",
+  "Navara D40 (YD25DDTi, TX 114 82D) no es el NP300 del catálogo; Kia Sorento I D4CB (TX 203 88D) no está en el catálogo.",
+  "Faltan por revisar: Suzuki serie K, Mitsubishi, Tucson TL, Trax y bombas de agua."
+ ]
+}
