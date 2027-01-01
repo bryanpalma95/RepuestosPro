@@ -13,7 +13,7 @@ h1,h2,h3,h4,.logo,.detail-header h2,.v-card h4,.part-card h4,.featured h3,.guide
 html:not([data-resolved-theme="dark"]) :is(.header,.app-header){background:var(--surface)!important;border:1px solid var(--line);box-shadow:var(--shadow)!important}
 html:not([data-resolved-theme="dark"]) .logo{color:var(--ink)!important}
 html:not([data-resolved-theme="dark"]) :is(.header-nav a,.main-nav a){color:var(--muted)!important}
-html:not([data-resolved-theme="dark"]) :is(.header-nav a,.main-nav a):hover{color:var(--ink)!important;background:var(--paper)}
+html:not([data-resolved-theme="dark"]) :is(.header-nav a,.main-nav a):not(.active,.header-action):hover{color:var(--ink)!important;background:var(--paper)}
 :is(.header-nav a.active,.main-nav a.active){background:var(--red)!important;border-color:var(--red)!important;color:#fff!important;border-radius:999px!important}
 :is(.header-nav a,.main-nav a){border-radius:999px!important}
 html:not([data-resolved-theme="dark"]) :is(.version,.app-version){color:var(--muted)!important}
@@ -23,7 +23,7 @@ html:not([data-resolved-theme="dark"]) :is(.catalog-sidebar,.workspace-tabs){bac
 html:not([data-resolved-theme="dark"]) :is(.catalog-sidebar-title,.catalog-sidebar .selectors label,.sidebar-label){color:var(--muted)!important}
 html:not([data-resolved-theme="dark"]) .catalog-sidebar .selectors select{background:var(--paper)!important;border-color:var(--line)!important;color:var(--ink)!important}
 html:not([data-resolved-theme="dark"]) .workspace-tabs button{color:var(--muted)!important;background:transparent}
-html:not([data-resolved-theme="dark"]) .workspace-tabs button:hover{background:var(--paper)!important;color:var(--ink)!important}
+html:not([data-resolved-theme="dark"]) .workspace-tabs button:not([aria-selected="true"]):hover{background:var(--paper)!important;color:var(--ink)!important}
 .workspace-tabs button[aria-selected="true"]{background:var(--red)!important;color:#fff!important}
 html:not([data-resolved-theme="dark"]) .sidebar-tools{border-top-color:var(--line)!important}
 html:not([data-resolved-theme="dark"]) .sidebar-tools button{color:var(--muted)!important}
@@ -68,3 +68,10 @@ html:not([data-resolved-theme="dark"]) .compare-controls select{color:var(--ink)
 .features{background:transparent!important;border-top:0!important}
 .feat-card{background:var(--surface)!important;border:1px solid var(--line)!important;box-shadow:var(--shadow)}
 .foot{border-top-color:var(--line)!important}
+
+/* Ajustes tras revisar el sitio publicado */
+html :is(.header-nav,.main-nav) a:is(.active,.header-action),html .workspace-tabs button[aria-selected="true"],html .workspace-tabs button[aria-selected="true"] *{color:#fff!important}
+html :is(.header-nav,.main-nav) a.header-action{background:var(--red)!important;border-radius:999px!important}
+:is(input,select,textarea,button){font-family:inherit}
+.onboarding-progress strong,.onboarding-progress b,strong{font-family:var(--app-font)!important}
+html:not([data-resolved-theme="dark"]) .progress-track{background:var(--line)!important}
