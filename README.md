@@ -12,6 +12,7 @@ Catálogo de repuestos automotrices con referencias OEM, compatibilidad cruzada 
 - Base de datos principal: `db.json`
 - Índice de navegación: `db-nav.json`
 - Referencias de compatibilidad: `db-compat.json`
+- Versiones de motor por ficha: `db-engines.json` (las piezas guardan un código por motor en `byEngine`)
 - Cobertura más fuerte en Hyundai, Suzuki, Nissan, Volkswagen, Chevrolet, Toyota y Peugeot
 
 ## Módulos disponibles
