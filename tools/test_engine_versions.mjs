@@ -19,7 +19,9 @@ function catalogPage() {
     documentElement: { dataset: {} },
   };
   const never = () => new Promise(() => {});
-  const context = { document, fetch: never, localStorage: { getItem: () => null, setItem() {} }, navigator: {}, window: {}, console, setTimeout, clearTimeout };
+  const location = { hash: '', pathname: '/catalogo.html', search: '' };
+  const history = { pushState: (state, title, url) => { location.hash = String(url).startsWith('#') ? url : ''; } };
+  const context = { document, fetch: never, localStorage: { getItem: () => null, setItem() {} }, navigator: {}, window: { addEventListener() {} }, location, history, console, setTimeout, clearTimeout };
   vm.createContext(context);
   vm.runInContext(script, context);
   return { context, elements };
@@ -69,11 +71,36 @@ test('la ficha muestra el código del motor elegido', () => {
   assert.match(grid, /2\.0L G4NA: <span class="part-ref">TX 206 88D/);
   vm.runInContext(`selectEngine('2-0l-g4na')`, context);
   grid = elements.get('partsGrid').innerHTML;
-  assert.match(grid, /<span class="part-ref">TX 206 88D<\/span>/);
+  assert.match(grid, /data-ref="TX 206 88D"/);
   vm.runInContext(`selectEngine('1-6l-g4fg')`, context);
   grid = elements.get('partsGrid').innerHTML;
-  assert.match(grid, /<span class="part-ref">Verificar por motor<\/span>/);
+  assert.match(grid, /title="Verificar por motor">Sin código verificado/);
   assert.equal(vm.runInContext(`findVehiclesByRef('TX 206 88D').size`, context), 1);
+  assert.match(grid, /Sin código verificado/);
+  assert.match(elements.get('detailHeader').innerHTML, /0 de 1<\/strong> piezas con código para este motor/);
+});
+
+test('la ficha permite cambiar de año, filtrar piezas y copiar el código', async () => {
+  const { context, elements } = catalogPage();
+  vm.runInContext(`DATA = {
+    'kia-demo-2019': { name: 'Kia Demo — 2019', info: '1.4L', categories: { Motor: [
+      { cat: 'Filtro Aceite', name: 'Filtro', refs: [{ r: 'W 811/80', s: 'candidate' }] },
+      { cat: 'Bujias', name: 'Bujías', refs: [{ r: 'Verificar por motor', s: 'verify' }] } ] } },
+    'kia-demo-2020': { name: 'Kia Demo — 2020', info: '1.4L', categories: {} } };
+    dataLoaded = true; buildReferenceIndex();`, context);
+  await vm.runInContext(`loadVehicle('kia-demo-2019')`, context);
+  assert.equal(context.location.hash, '#kia-demo-2019');
+  const header = elements.get('detailHeader').innerHTML;
+  assert.match(header, /year-chip on" onclick="loadVehicle\('kia-demo-2019'\)">2019/);
+  assert.match(header, /loadVehicle\('kia-demo-2020'\)">2020/);
+  assert.match(header, /1 de 2<\/strong> piezas con código/);
+  let grid = elements.get('partsGrid').innerHTML;
+  assert.match(grid, /data-ref="W 811\/80"/);
+  vm.runInContext(`setPartFilter('pending')`, context);
+  grid = elements.get('partsGrid').innerHTML;
+  assert.doesNotMatch(grid, /W 811\/80/);
+  assert.match(grid, /Bujías/);
+  vm.runInContext(`setPartFilter('all')`, context);
 });
 
 test('el adaptador del taller entrega el código del motor del vehículo', async () => {
