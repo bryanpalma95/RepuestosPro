@@ -12,6 +12,9 @@ if (!files.length) throw new Error('Indica uno o más archivos de investigación
 const dbPath = path.join(root, 'db.json');
 const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
 const isPlaceholder = (r) => /verificar|por motor|por modelo|segun /i.test(r);
+// Un código copiado por motor (sin verificar) cede su lugar a un dato leído en una ficha oficial.
+const isReplaceable = (ref) => isPlaceholder(ref.r) || ref.s === 'engine-inferred';
+const INFERRED_NOTE = /\s*(·\s*)?Deducido por motor, sin verificar en ficha[^·]*/;
 const norm = (r) => String(r).toUpperCase().replace(/\s+/g, '');
 let changed = 0;
 
@@ -31,14 +34,15 @@ for (const file of files) {
         for (const part of list) {
           if (part.cat !== c.categoria) continue;
           const refs = part.refs || [];
-          const hadPlaceholder = refs.some((r) => isPlaceholder(r.r));
+          const hadPlaceholder = refs.some(isReplaceable);
           const alreadyOurs = (c.referencias || []).length && refs.some((r) => norm(r.r) === norm(c.referencias[0]));
           if (!hadPlaceholder && !alreadyOurs) continue;
-          const have = new Set(refs.map((r) => norm(r.r)));
+          const have = new Set(refs.filter((r) => !isReplaceable(r)).map((r) => norm(r.r)));
           const toAdd = newRefs.filter((r) => !have.has(norm(r)));
           if (!toAdd.length && !hadPlaceholder) continue;
-          part.refs = [...refs.filter((r) => !isPlaceholder(r.r)), ...toAdd.map((r) => ({ r, s: 'candidate' }))];
+          part.refs = [...refs.filter((r) => !isReplaceable(r)), ...toAdd.map((r) => ({ r, s: 'candidate' }))];
           if (hadPlaceholder) {
+            if (part.details) part.details = part.details.replace(INFERRED_NOTE, '').trim() || undefined;
             part.details = part.details ? `${part.details} · ${c.aplicabilidad}` : c.aplicabilidad;
           }
           if (!(part.links || []).some((l) => l.u === source.url)) {

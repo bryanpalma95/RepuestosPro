@@ -1,0 +1,335 @@
+{
+ "metadata": {
+  "block": 36,
+  "title": "Termostatos por código de motor (catálogo oficial Mahle)",
+  "generatedAt": "2027-01-01",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Búsqueda por código de motor en el catálogo Mahle (TecDoc) y lectura de la ficha de termostato de cada tipo de vehículo. Solo se aplica a la generación y años que la ficha cubre.",
+  "constraints": [
+   "Nada desde memoria.",
+   "Donde el texto de motor del catálogo lista varios motores, la aplicabilidad dice cuál revisó Mahle."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Termostato",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "TX 100 89D",
+   "referencias": [],
+   "fuente": "Mahle TX 100 89D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039",
+   "aplicabilidad": "Catálogo Mahle: Duster (HS) 1.6 16V K4M 04/2010-01/2018, 89 °C con junta. Mismo código en Logan 1.6 16V K4M y en Megane II y Laguna II 2.0 F4R",
+   "motorContiene": "K4M"
+  },
+  {
+   "marca": "subaru",
+   "modelo": "forester",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "TX 199 88D",
+   "referencias": [],
+   "fuente": "Mahle TX 199 88D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700",
+   "aplicabilidad": "Catálogo Mahle: Forester (SJ) 2.0 FB20 y 2.5 FB25, 88 °C con junta",
+   "motorContiene": "FB20"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "swift",
+   "categoria": "Termostato",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "TX 113 88D",
+   "referencias": [],
+   "fuente": "Mahle TX 113 88D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126921&typeNumber=126921",
+   "aplicabilidad": "Catálogo Mahle: Swift V (AZ) 1.2 K12C desde 04/2017, 88 °C con junta; otros motores no revisados",
+   "motorContiene": "K12C"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "baleno",
+   "categoria": "Termostato",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "TX 90 87D",
+   "referencias": [],
+   "fuente": "Mahle TX 90 87D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=118578&typeNumber=118578",
+   "aplicabilidad": "Catálogo Mahle: Baleno (FW, EW) 1.2 K12C desde 02/2016, 87 °C con junta; otros motores no revisados",
+   "motorContiene": "K12C"
+  },
+  {
+   "marca": "honda",
+   "modelo": "hr-v",
+   "categoria": "Termostato",
+   "años": [
+    2016,
+    2024
+   ],
+   "codigo": "TX 184 78D",
+   "referencias": [],
+   "fuente": "Mahle TX 184 78D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116068&typeNumber=116068",
+   "aplicabilidad": "Catálogo Mahle: HR-V (RU) 1.5 L15B desde 08/2015, 78 °C con junta. Mismo código en Civic X 1.5",
+   "motorContiene": "L15B"
+  },
+  {
+   "marca": "honda",
+   "modelo": "civic",
+   "categoria": "Termostato",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "TX 184 78D",
+   "referencias": [],
+   "fuente": "Mahle TX 184 78D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886",
+   "aplicabilidad": "Catálogo Mahle: Civic X sedán 1.5 VTEC (FC1) 08/2016-12/2022, 78 °C con junta; el 2.4 K24W no está revisado",
+   "motorContiene": "L15B"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "TX 73 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 73 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514",
+   "aplicabilidad": "Catálogo Mahle: ASX (GA) 2.0 MIVEC 4B11 desde 06/2010, 82 °C con junta; el 1.6 4A92 no figura con termostato Mahle",
+   "motorContiene": "4B11"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "peugeot-208",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "TI 285 83",
+   "referencias": [],
+   "fuente": "Mahle TI 285 83",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33807&typeNumber=33807",
+   "aplicabilidad": "Catálogo Mahle: 208 I 1.2 VTi 82 (EB2F) 03/2012-12/2019, 83 °C con junta; el 1.2 turbo no está revisado",
+   "motorContiene": "PureTech"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "2008",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "TI 285 83",
+   "referencias": [],
+   "fuente": "Mahle TI 285 83",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58874&typeNumber=58874",
+   "aplicabilidad": "Catálogo Mahle: 2008 I 1.2 VTi (EB2F) 03/2013-12/2018, 83 °C con junta; el 1.2 turbo no está revisado",
+   "motorContiene": "PureTech"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "3008",
+   "categoria": "Termostato",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "TM 69 103",
+   "referencias": [],
+   "fuente": "Mahle TM 69 103",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=121650&typeNumber=121650",
+   "aplicabilidad": "Catálogo Mahle: 3008 II 1.2 PureTech 130 (HNY) desde 05/2016, 103 °C con junta",
+   "motorContiene": "PureTech"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "308",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "TM 69 103",
+   "referencias": [],
+   "fuente": "Mahle TM 69 103",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=100835&typeNumber=100835",
+   "aplicabilidad": "Catálogo Mahle: 308 II 1.2 THP 130 (HNY) 11/2013-06/2021, 103 °C con junta; el 1.2 atmosférico no está revisado",
+   "motorContiene": "PureTech"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Termostato",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "TX 70 82",
+   "referencias": [],
+   "fuente": "Mahle TX 70 82",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161",
+   "aplicabilidad": "Catálogo Mahle: L200 (KJ, KK, KL) 2.4 DI-D 4N15 desde 09/2015, 82 °C sin junta. El L200 2.5 DI-D 4D56 (KB, hasta 2015) usa TX 114 82D",
+   "motorContiene": "4N15"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Termostato",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "TX 114 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 114 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=803&typeNumber=803",
+   "aplicabilidad": "Catálogo Mahle: NP300 Pickup (D22) 2.5 dCi YD25 desde 04/2008, 82 °C con junta. Mismo código en Navara D40 2.5 dCi",
+   "motorContiene": "YD25"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "grand-i10",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "TX 118 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 118 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=100584&typeNumber=100584",
+   "aplicabilidad": "Catálogo Mahle: i10 II (BA) 1.0 G3LA y 1.2 G4LA 2013-2019, 82 °C con junta",
+   "motorContiene": "G4LA"
+  },
+  {
+   "marca": "kia",
+   "modelo": "rio",
+   "categoria": "Termostato",
+   "años": [
+    2020,
+    2024
+   ],
+   "codigo": "TX 118 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 118 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840",
+   "aplicabilidad": "Catálogo Mahle: Rio IV (YB, SC) 1.4 G4LC desde 01/2017, 82 °C con junta. Mismo código en Rio III 1.25 G4LA y Picanto II 1.0 G3LA",
+   "motorContiene": "G4LC"
+  },
+  {
+   "marca": "hyundai",
+   "modelo": "accent",
+   "categoria": "Termostato",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "TX 118 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 118 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=131831&typeNumber=131831",
+   "aplicabilidad": "Catálogo Mahle: Accent V sedán (HC) 1.4 G4LC desde 07/2018, 82 °C con junta",
+   "motorContiene": "G4LC"
+  },
+  {
+   "marca": "mazda",
+   "modelo": "mazda-6",
+   "categoria": "Termostato",
+   "años": [
+    2013,
+    2024
+   ],
+   "codigo": "TX 71 82D",
+   "referencias": [],
+   "fuente": "Mahle TX 71 82D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504",
+   "aplicabilidad": "Catálogo Mahle: Mazda 6 (GJ, GL) 2.0 PE-VPS desde 01/2013, 82 °C con junta. Mismo código en CX-5 (KE) 2.0; el 2.5 PY-VPS no está revisado",
+   "motorContiene": "PE-VPS"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "serie-1",
+   "categoria": "Termostato",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "TM 135",
+   "referencias": [],
+   "fuente": "Mahle TM 135",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=136290&typeNumber=136290",
+   "aplicabilidad": "Catálogo Mahle: Serie 1 (F40) 118i B38 desde 07/2019 y 120i B48 desde 11/2020; la ficha no indica temperatura",
+   "motorContiene": "B38"
+  },
+  {
+   "marca": "bmw",
+   "modelo": "mini-cooper",
+   "categoria": "Termostato",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "TM 135",
+   "referencias": [
+    "TM 112 103"
+   ],
+   "fuente": "Mahle TM 135",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121",
+   "aplicabilidad": "Catálogo Mahle: Mini (F56) One B38 desde 11/2017: la ficha lista TM 135 y TM 112 103 (103 °C) sin condición; Countryman (F60) Cooper S B48 igual",
+   "motorContiene": "B38"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "corsa",
+   "categoria": "Termostato",
+   "años": [
+    1994,
+    2000
+   ],
+   "codigo": "TX 1 92D",
+   "referencias": [
+    "TX 1 79D",
+    "TX 1 71D"
+   ],
+   "fuente": "Mahle TX 1 92D",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=54924&typeNumber=54924",
+   "aplicabilidad": "Catálogo Mahle: Opel Corsa B 1.4i C14NZ 03/1993-09/2000 (catálogo europeo): TX 1 92D, y versiones de 79 y 71 °C; el 1.6 C16SE no está revisado",
+   "motorContiene": "C14NZ"
+  }
+ ],
+ "unresolved": [
+  {
+   "tema": "Motores sin termostato en Mahle",
+   "detalle": "Pentastar 3.6 (ERB), Mercedes M264 y M282, Subaru XV y Outback, Toyota M20A, Honda K24W, Mitsubishi 4A92, Hyundai G4FP, Suzuki Ignis 1.2 y Jimny K15B: la ficha Mahle no muestra termostato."
+  },
+  {
+   "tema": "Fichas con varias piezas sin condición",
+   "detalle": "VW EA211 (Golf VII, Polo V), Peugeot TU3/TU5/EP6, Mitsubishi Outlander II y Citroën C3 III 1.2 turbo (TM 69 103 o TM 113 103) muestran dos o más termostatos sin decir cuál va; no se aplicaron."
+  },
+  {
+   "tema": "Modelos de años no cubiertos",
+   "detalle": "Corolla E17/E21, Yaris 2014+, CX-5 KF, Elantra y Tucson recientes, Picanto III y Montero Sport: el catálogo revisado cubre otra generación; no se aplicaron."
+  }
+ ]
+}
