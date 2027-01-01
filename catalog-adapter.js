@@ -42,7 +42,7 @@
 
     function referencePriority(reference) {
         return (isPlaceholderReference(reference.code) ? 20 : 0)
-            + (reference.status === 'confirmed' ? 0 : 1);
+            + (reference.status === 'confirmed' ? 0 : (reference.status === 'engine-inferred' ? 2 : 1));
     }
 
     function safeLinks(links) {
@@ -69,6 +69,8 @@
             const settings = options || {};
             this.dbUrl = settings.dbUrl || 'db.json';
             this.compatUrl = settings.compatUrl || 'db-compat.json';
+            this.enginesUrl = settings.enginesUrl || 'db-engines.json';
+            this.engines = {};
             this.fetcher = settings.fetcher || global.fetch.bind(global);
             this.loaded = false;
             this.loading = null;
@@ -87,10 +89,12 @@
         async load() {
             if (this.loaded) return this;
             if (this.loading) return this.loading;
-            this.loading = Promise.all([this._fetchJson(this.dbUrl), this._fetchJson(this.compatUrl)])
+            const engines = this._fetchJson(this.enginesUrl).catch(function () { return { versiones: {} }; });
+            this.loading = Promise.all([this._fetchJson(this.dbUrl), this._fetchJson(this.compatUrl), engines])
                 .then(function (payload) {
                     this.database = payload[0] && typeof payload[0] === 'object' ? payload[0] : {};
                     this.compatibility = payload[1] && typeof payload[1] === 'object' ? payload[1] : {};
+                    this.engines = payload[2] && payload[2].versiones && typeof payload[2].versiones === 'object' ? payload[2].versiones : {};
                     this._buildIndex();
                     this.loaded = true;
                     return this;
@@ -117,6 +121,18 @@
                         }).filter(function (reference) { return reference.code; }).sort(function (a, b) {
                             return referencePriority(a) - referencePriority(b);
                         });
+                        const vehicleEngines = this.engines[vehicle.info] || [];
+                        const byEngine = {};
+                        vehicleEngines.forEach(function (engine) {
+                            const slot = rawPart.byEngine && rawPart.byEngine[engine.id];
+                            if (!slot || !Array.isArray(slot.refs)) return;
+                            const engineReferences = slot.refs.map(function (reference) {
+                                return { code: cleanText(reference.r, 160), status: cleanText(reference.s, 40), engine: cleanText(engine.label, 120) };
+                            }).filter(function (reference) { return reference.code; }).sort(function (a, b) {
+                                return referencePriority(a) - referencePriority(b);
+                            });
+                            if (engineReferences.length) byEngine[engine.id] = engineReferences;
+                        });
                         const compatibilities = [];
                         references.forEach(function (reference) {
                             const entry = this.compatibility[compatibilityKey(reference.code)];
@@ -142,6 +158,7 @@
                             details: details,
                             brands: brands,
                             references: references,
+                            byEngine: byEngine,
                             links: safeLinks(rawPart.links),
                             interval: cleanText(rawPart.interval, 120),
                             compatibility: uniqueCompatibility(compatibilities),
@@ -150,6 +167,7 @@
                         part._search = normalizeText([
                             part.category, part.name, part.details, part.brands.join(' '),
                             part.references.map(function (reference) { return reference.code; }).join(' '),
+                            Object.values(part.byEngine).flat().map(function (reference) { return reference.code; }).join(' '),
                             part.vehicleName, part.vehicleInfo
                         ].join(' '));
                         part._compact = compact(part._search);
@@ -183,7 +201,13 @@
                 return { confirmed: false, reason: 'No hay una coincidencia exacta de marca, modelo y año en el catálogo.' };
             }
             const record = this.database[vehicleKey] || {};
-            const engineMatched = motor ? normalizeText(record.info).includes(normalizeText(motor)) : null;
+            const engines = this.engines[record.info] || [];
+            const motorKey = compact(motor);
+            const engineHits = motor ? engines.filter(function (engine) {
+                return (engine.code && motorKey.includes(compact(engine.code))) || compact(engine.label) === motorKey;
+            }) : [];
+            const engine = engineHits.length === 1 ? engineHits[0] : null;
+            const engineMatched = motor ? (Boolean(engine) || normalizeText(record.info).includes(normalizeText(motor))) : null;
             return {
                 confirmed: true,
                 vehicleKey: vehicleKey,
@@ -191,6 +215,8 @@
                 vehicleInfo: cleanText(record.info, 500),
                 engineProvided: Boolean(motor),
                 engineMatched: engineMatched,
+                engineId: engine ? engine.id : '',
+                engineLabel: engine ? cleanText(engine.label, 120) : '',
                 reason: engineMatched === false
                     ? 'Marca, modelo y año coinciden; el motor no está confirmado en la ficha técnica.'
                     : 'Coincidencia exacta de marca, modelo y año.'
@@ -207,7 +233,12 @@
                 name: part.name,
                 details: part.details,
                 brands: part.brands.slice(),
-                references: part.references.map(function (reference) { return Object.assign({}, reference); }),
+                references: (match && match.engineId && match.vehicleKey === part.vehicleKey && part.byEngine[match.engineId]
+                    ? part.byEngine[match.engineId].concat(part.references)
+                    : part.references).map(function (reference) { return Object.assign({}, reference); }),
+                referencesByEngine: Object.keys(part.byEngine).map(function (id) {
+                    return { engineId: id, engine: part.byEngine[id][0].engine, references: part.byEngine[id].map(function (reference) { return Object.assign({}, reference); }) };
+                }),
                 links: part.links.map(function (link) { return Object.assign({}, link); }),
                 interval: part.interval,
                 compatibility: part.compatibility.map(function (item) { return Object.assign({}, item); }),

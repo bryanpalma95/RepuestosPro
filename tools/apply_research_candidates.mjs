@@ -4,6 +4,7 @@
 // para que el índice de compatibilidad del catálogo cruce vehículos que comparten la misma pieza.
 import fs from 'node:fs';
 import path from 'node:path';
+import { loadEngineVersions, enginesOf, findEngine } from './engines.mjs';
 
 const root = process.cwd();
 const apply = process.argv.includes('--apply');
@@ -17,6 +18,24 @@ const isReplaceable = (ref) => isPlaceholder(ref.r) || ref.s === 'engine-inferre
 const INFERRED_NOTE = /\s*(·\s*)?Deducido por motor, sin verificar en ficha[^·]*/;
 const norm = (r) => String(r).toUpperCase().replace(/\s+/g, '');
 let changed = 0;
+const versiones = loadEngineVersions(root);
+
+// Candidato con motorVersion en un vehículo de varios motores: se guarda en part.byEngine[motor] y no toca el código general.
+function applyToEngine(vehicle, part, c, engine, newRefs, source, label, key) {
+  part.byEngine = part.byEngine || {};
+  const slot = part.byEngine[engine.id] || { refs: [] };
+  const real = slot.refs.filter((r) => !isReplaceable(r));
+  const have = new Set(real.map((r) => norm(r.r)));
+  const toAdd = newRefs.filter((r) => !have.has(norm(r)));
+  if (!toAdd.length && real.length === slot.refs.length) return false;
+  if (real.length && !toAdd.length) return false;
+  slot.refs = [...real, ...toAdd.map((r) => ({ r, s: 'candidate' }))];
+  slot.details = c.aplicabilidad;
+  slot.links = [{ t: label, u: source.url }];
+  part.byEngine[engine.id] = slot;
+  console.log(`${key} · ${c.categoria} [${engine.label}] + ${toAdd.join(', ')}`);
+  return true;
+}
 
 for (const file of files) {
   const research = JSON.parse(fs.readFileSync(path.resolve(root, file), 'utf8'));
@@ -30,9 +49,16 @@ for (const file of files) {
       const vehicle = db[`${c.marca}-${c.modelo}-${year}`];
       if (!vehicle) continue;
       if (c.motorContiene && !String(vehicle.info).includes(c.motorContiene)) continue;
+      const engines = enginesOf(vehicle, versiones);
+      const engine = c.motorVersion && engines.length ? findEngine(engines, c.motorVersion) : null;
+      if (c.motorVersion && engines.length && !engine) continue;
       for (const list of Object.values(vehicle.categories)) {
         for (const part of list) {
           if (part.cat !== c.categoria) continue;
+          if (engine) {
+            if (applyToEngine(vehicle, part, c, engine, newRefs, source, label, `${c.marca}-${c.modelo}-${year}`)) changed++;
+            continue;
+          }
           const refs = part.refs || [];
           const hadPlaceholder = refs.some(isReplaceable);
           const alreadyOurs = (c.referencias || []).length && refs.some((r) => norm(r.r) === norm(c.referencias[0]));

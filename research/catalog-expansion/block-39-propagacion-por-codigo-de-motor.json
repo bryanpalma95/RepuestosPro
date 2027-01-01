@@ -1,0 +1,2748 @@
+{
+ "metadata": {
+  "title": "Propagación por código de motor exacto (sin verificar)",
+  "generatedAt": "2027-01-01",
+  "categorias": [
+   "Filtro Aceite",
+   "Bujias",
+   "Bobina",
+   "Termostato",
+   "Bomba Agua",
+   "Sensor Cigueñal",
+   "Sensor Arbol Levas"
+  ],
+  "regla": "Misma marca, mismo código de motor y mismo tipo de pieza; todos los orígenes coinciden en el código principal; año dentro de los años con dato ±2. Se guarda en el espacio de ese motor con estado engine-inferred."
+ },
+ "asignaciones": [
+  {
+   "vehiculo": "bmw-mini-cooper-2016",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-mini-cooper-2017",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-1-2016",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-1-2017",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-1-2018",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-1-2019",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2016",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2017",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2018",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2019",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2020",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2021",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2022",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2023",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2024",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2025",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-serie-3-2026",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2016",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2017",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2018",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2019",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2020",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2021",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2022",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2023",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2024",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2025",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x1-2026",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2017",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2018",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2019",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2020",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2021",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2022",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2023",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2024",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2025",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x3-2026",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x5-2019",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x5-2020",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x5-2021",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x5-2022",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x5-2023",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x5-2024",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x5-2025",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "bmw-x5-2026",
+   "categoria": "Termostato",
+   "motor": "1.5T B38",
+   "codigos": [
+    "TM 135",
+    "TM 112 103"
+   ],
+   "copiadoDe": "bmw-mini-cooper-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=129121&typeNumber=129121"
+  },
+  {
+   "vehiculo": "chevrolet-captiva-2010",
+   "categoria": "Termostato",
+   "motor": "2.4L LE5",
+   "codigos": [
+    "TX 122 82"
+   ],
+   "copiadoDe": "chevrolet-captiva-2011",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=9538&typeNumber=9538"
+  },
+  {
+   "vehiculo": "chevrolet-captiva-2019",
+   "categoria": "Termostato",
+   "motor": "2.4L LE5",
+   "codigos": [
+    "TX 122 82"
+   ],
+   "copiadoDe": "chevrolet-captiva-2011",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=9538&typeNumber=9538"
+  },
+  {
+   "vehiculo": "chevrolet-captiva-2020",
+   "categoria": "Termostato",
+   "motor": "2.4L LE5",
+   "codigos": [
+    "TX 122 82"
+   ],
+   "copiadoDe": "chevrolet-captiva-2011",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=9538&typeNumber=9538"
+  },
+  {
+   "vehiculo": "chevrolet-corsa-2001",
+   "categoria": "Termostato",
+   "motor": "1.4L C14NZ",
+   "codigos": [
+    "TX 1 92D",
+    "TX 1 79D",
+    "TX 1 71D"
+   ],
+   "copiadoDe": "chevrolet-corsa-1994",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=54924&typeNumber=54924"
+  },
+  {
+   "vehiculo": "chevrolet-corsa-2002",
+   "categoria": "Termostato",
+   "motor": "1.4L C14NZ",
+   "codigos": [
+    "TX 1 92D",
+    "TX 1 79D",
+    "TX 1 71D"
+   ],
+   "copiadoDe": "chevrolet-corsa-1994",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=54924&typeNumber=54924"
+  },
+  {
+   "vehiculo": "honda-accord-2014",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2015",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2016",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2017",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2018",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2019",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2020",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2021",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2022",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2023",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-accord-2024",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2014",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2015",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2016",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2017",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2018",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2019",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2020",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2021",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2022",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2023",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2024",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2025",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-city-2026",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-civic-2014",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-civic-2015",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-civic-2016",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-civic-2023",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-civic-2024",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-civic-2025",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-civic-2026",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2014",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2015",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2016",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2017",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2018",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2019",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2020",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2021",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2022",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2023",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2024",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2025",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-cr-v-2026",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-fit-2014",
+   "categoria": "Termostato",
+   "motor": "1.5L L15B aspirado",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-fit-2015",
+   "categoria": "Termostato",
+   "motor": "1.5L L15B aspirado",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-fit-2016",
+   "categoria": "Termostato",
+   "motor": "1.5L L15B aspirado",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-fit-2017",
+   "categoria": "Termostato",
+   "motor": "1.5L L15B aspirado",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-fit-2018",
+   "categoria": "Termostato",
+   "motor": "1.5L L15B aspirado",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-fit-2019",
+   "categoria": "Termostato",
+   "motor": "1.5L L15B aspirado",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-fit-2020",
+   "categoria": "Termostato",
+   "motor": "1.5L L15B aspirado",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "honda-hr-v-2015",
+   "categoria": "Termostato",
+   "motor": "1.5T L15B",
+   "codigos": [
+    "TX 184 78D"
+   ],
+   "copiadoDe": "honda-civic-2017",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=126886&typeNumber=126886"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2020",
+   "categoria": "Termostato",
+   "motor": "1.2L G4LA",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-grand-i10-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=100584&typeNumber=100584"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2021",
+   "categoria": "Termostato",
+   "motor": "1.2L G4LA",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-grand-i10-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=100584&typeNumber=100584"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2020",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-accent-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=131831&typeNumber=131831"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2021",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-accent-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=131831&typeNumber=131831"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2022",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-accent-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=131831&typeNumber=131831"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2023",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-accent-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=131831&typeNumber=131831"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2024",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-accent-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=131831&typeNumber=131831"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2025",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-accent-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=131831&typeNumber=131831"
+  },
+  {
+   "vehiculo": "hyundai-grand-i10-2026",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "hyundai-accent-2018",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=131831&typeNumber=131831"
+  },
+  {
+   "vehiculo": "mazda-cx-3-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-3-2021",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-3-2022",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-3-2023",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-3-2024",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-3-2025",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-3-2026",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-30-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-30-2021",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-30-2022",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-30-2023",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-30-2024",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-30-2025",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-30-2026",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-5-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-5-2021",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-5-2022",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-5-2023",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-5-2024",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-5-2025",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-5-2026",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-9-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-9-2021",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-9-2022",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-9-2023",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-9-2024",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-9-2025",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-cx-9-2026",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-mazda-3-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-mazda-3-2021",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-mazda-3-2022",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-mazda-3-2023",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-mazda-3-2024",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-mazda-3-2025",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-mazda-3-2026",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mazda-mazda-6-2011",
+   "categoria": "Termostato",
+   "motor": "2.0L PE-VPS",
+   "codigos": [
+    "TX 71 82D"
+   ],
+   "copiadoDe": "mazda-mazda-6-2013",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58504&typeNumber=58504"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2018",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2019",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2021",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2022",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2023",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2024",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2025",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-eclipse-cross-2026",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-lancer-2012",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-lancer-2013",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-lancer-2014",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-lancer-2015",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-lancer-2016",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-lancer-2017",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-lancer-2018",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2012",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2013",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2014",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2015",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2016",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2017",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2018",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2019",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2021",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2022",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2023",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2024",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2025",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-outlander-2026",
+   "categoria": "Termostato",
+   "motor": "2.0L 4B11",
+   "codigos": [
+    "TX 73 82D"
+   ],
+   "copiadoDe": "mitsubishi-asx-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=5514&typeNumber=5514"
+  },
+  {
+   "vehiculo": "mitsubishi-l200-2014",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-l200-2015",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2014",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2015",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2016",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2017",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2018",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2019",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2020",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2021",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2022",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2023",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2024",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2025",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "mitsubishi-montero-sport-2026",
+   "categoria": "Termostato",
+   "motor": "2.4D 4N15",
+   "codigos": [
+    "TX 70 82"
+   ],
+   "copiadoDe": "mitsubishi-l200-2016",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=116161&typeNumber=116161"
+  },
+  {
+   "vehiculo": "renault-alaskan-2017",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-alaskan-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-alaskan-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-captur-2017",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-captur-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-captur-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-clio-2014",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-clio-2015",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-clio-2016",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-clio-2017",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-clio-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-clio-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-duster-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-duster-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-kangoo-2014",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-kangoo-2015",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-kangoo-2016",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-kangoo-2017",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-kangoo-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-kangoo-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-koleos-2017",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-koleos-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-koleos-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2010",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2011",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2012",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2013",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2014",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2015",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2016",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2017",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-megane-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-oroch-2016",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-oroch-2017",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-oroch-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-oroch-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-symbol-2014",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-symbol-2015",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-symbol-2016",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-symbol-2017",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-symbol-2018",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "renault-symbol-2019",
+   "categoria": "Termostato",
+   "motor": "1.6L K4M",
+   "codigos": [
+    "TX 100 89D"
+   ],
+   "copiadoDe": "renault-duster-2012",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=33039&typeNumber=33039"
+  },
+  {
+   "vehiculo": "subaru-forester-2019",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-forester-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2012",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2013",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2014",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2015",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2016",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2017",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2018",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2019",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-impreza-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-legacy-2015",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-legacy-2016",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-legacy-2017",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-legacy-2018",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-legacy-2019",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "subaru-legacy-2020",
+   "categoria": "Termostato",
+   "motor": "2.0L FB20",
+   "codigos": [
+    "TX 199 88D"
+   ],
+   "copiadoDe": "subaru-forester-2014",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=58700&typeNumber=58700"
+  },
+  {
+   "vehiculo": "kia-morning-2020",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-morning-2021",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-morning-2022",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-morning-2023",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-morning-2024",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-morning-2025",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-morning-2026",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-soluto-2020",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-soluto-2021",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-soluto-2022",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-soluto-2023",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-soluto-2024",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-soluto-2025",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  },
+  {
+   "vehiculo": "kia-soluto-2026",
+   "categoria": "Termostato",
+   "motor": "1.4L G4LC",
+   "codigos": [
+    "TX 118 82D"
+   ],
+   "copiadoDe": "kia-rio-2020",
+   "fuenteDelOrigen": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=125840&typeNumber=125840"
+  }
+ ]
+}

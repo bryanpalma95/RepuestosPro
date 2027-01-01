@@ -1,0 +1,984 @@
+{
+ "descripcion": "Versiones de motor por texto de motor del catálogo. Cada vehículo cuyo texto aparece aquí recibe su lista de motores; las piezas guardan un código por motor en byEngine. code es el código de motor usado para cruzar vehículos.",
+ "versiones": {
+  "0.8L F8CV / 1.0L B10S1 (Spark), 1.2L B12D1 (Spark GT)": [
+   {
+    "id": "0-8l-f8cv",
+    "label": "0.8L F8CV",
+    "code": "F8CV"
+   },
+   {
+    "id": "1-0l-b10s1",
+    "label": "1.0L B10S1",
+    "code": "B10S1"
+   },
+   {
+    "id": "1-2l-b12d1",
+    "label": "1.2L B12D1",
+    "code": "B12D1"
+   }
+  ],
+  "0.8L F8D / 1.0L K10B": [
+   {
+    "id": "0-8l-f8d",
+    "label": "0.8L F8D",
+    "code": "F8D"
+   },
+   {
+    "id": "1-0l-k10b",
+    "label": "1.0L K10B",
+    "code": "K10B"
+   }
+  ],
+  "1.0/1.2T PureTech (EB2)": [
+   {
+    "id": "1-0-1-2-puretech-atmosf-rico-eb2",
+    "label": "1.0/1.2 PureTech atmosférico (EB2)"
+   },
+   {
+    "id": "1-2t-puretech-turbo-eb2",
+    "label": "1.2T PureTech turbo (EB2)"
+   }
+  ],
+  "1.0L G3LA / 1.2L G4LA / 1.4L G4LC": [
+   {
+    "id": "1-0l-g3la",
+    "label": "1.0L G3LA",
+    "code": "G3LA"
+   },
+   {
+    "id": "1-2l-g4la",
+    "label": "1.2L G4LA",
+    "code": "G4LA"
+   },
+   {
+    "id": "1-4l-g4lc",
+    "label": "1.4L G4LC",
+    "code": "G4LC"
+   }
+  ],
+  "1.0L/1.2L (Justy), 2.0L Boxer (Legacy 90-00)": [
+   {
+    "id": "1-0l-1-2l-justy",
+    "label": "1.0L/1.2L (Justy)"
+   },
+   {
+    "id": "2-0l-boxer-legacy-90-00",
+    "label": "2.0L Boxer (Legacy 90-00)"
+   }
+  ],
+  "1.0L/1.3L Firefly / 1.8L E.torQ": [
+   {
+    "id": "1-0l-firefly",
+    "label": "1.0L Firefly"
+   },
+   {
+    "id": "1-3l-firefly",
+    "label": "1.3L Firefly"
+   },
+   {
+    "id": "1-8l-e-torq",
+    "label": "1.8L E.torQ"
+   }
+  ],
+  "1.0T 1KR-VET / 1.2L WA-VE (Raize)": [
+   {
+    "id": "1-0t-1kr-vet",
+    "label": "1.0T 1KR-VET",
+    "code": "1KR-VET"
+   },
+   {
+    "id": "1-2l-wa-ve",
+    "label": "1.2L WA-VE",
+    "code": "WA-VE"
+   }
+  ],
+  "1.0T 3cil / 1.5T 4cil | Cadena": [
+   {
+    "id": "1-0t-3-cilindros",
+    "label": "1.0T 3 cilindros"
+   },
+   {
+    "id": "1-5t-4-cilindros",
+    "label": "1.5T 4 cilindros"
+   }
+  ],
+  "1.0T/1.2T Ecotec (3cil)": [
+   {
+    "id": "1-0t-ecotec",
+    "label": "1.0T Ecotec"
+   },
+   {
+    "id": "1-2t-ecotec",
+    "label": "1.2T Ecotec"
+   }
+  ],
+  "1.0T/1.2T/1.4T/1.5T EA211": [
+   {
+    "id": "1-0t-ea211",
+    "label": "1.0T EA211"
+   },
+   {
+    "id": "1-2t-ea211",
+    "label": "1.2T EA211"
+   },
+   {
+    "id": "1-4t-ea211",
+    "label": "1.4T EA211"
+   },
+   {
+    "id": "1-5t-ea211",
+    "label": "1.5T EA211"
+   }
+  ],
+  "1.0T/1.4T EA211 / 2.0T EA888 (Ibiza, Leon, Octavia)": [
+   {
+    "id": "1-0t-ea211",
+    "label": "1.0T EA211"
+   },
+   {
+    "id": "1-4t-ea211",
+    "label": "1.4T EA211"
+   },
+   {
+    "id": "2-0t-ea888",
+    "label": "2.0T EA888"
+   }
+  ],
+  "1.3L K3-VE / 1.5L 2NR-VE (Avanza, Rush)": [
+   {
+    "id": "1-3l-k3-ve",
+    "label": "1.3L K3-VE",
+    "code": "K3-VE"
+   },
+   {
+    "id": "1-5l-2nr-ve",
+    "label": "1.5L 2NR-VE",
+    "code": "2NR-VE"
+   }
+  ],
+  "1.3L/1.5L (Tercel) / 2.4L-3.0D (Hilux viejo)": [
+   {
+    "id": "1-3l-1-5l-tercel",
+    "label": "1.3L/1.5L (Tercel)"
+   },
+   {
+    "id": "2-4l-3-0d-hilux-viejo",
+    "label": "2.4L-3.0D (Hilux viejo)"
+   }
+  ],
+  "1.3L/1.6L (Vitara 90-14), 1.0L/1.3L (Samurai), 0.8L (Maruti)": [
+   {
+    "id": "1-3l-1-6l-vitara-90-14",
+    "label": "1.3L/1.6L (Vitara 90-14)"
+   },
+   {
+    "id": "1-0l-1-3l-samurai",
+    "label": "1.0L/1.3L (Samurai)"
+   },
+   {
+    "id": "0-8l-maruti",
+    "label": "0.8L (Maruti)"
+   }
+  ],
+  "1.4L C14NZ / 1.6L C16SE (Corsa)": [
+   {
+    "id": "1-4l-c14nz",
+    "label": "1.4L C14NZ",
+    "code": "C14NZ"
+   },
+   {
+    "id": "1-6l-c16se",
+    "label": "1.6L C16SE",
+    "code": "C16SE"
+   }
+  ],
+  "1.4L G4FA / 1.6L G4FC (Verna/Accent viejo)": [
+   {
+    "id": "1-4l-g4fa",
+    "label": "1.4L G4FA",
+    "code": "G4FA"
+   },
+   {
+    "id": "1-6l-g4fc",
+    "label": "1.6L G4FC",
+    "code": "G4FC"
+   }
+  ],
+  "1.4L LCU / 1.5L L2B": [
+   {
+    "id": "1-4l-lcu",
+    "label": "1.4L LCU",
+    "code": "LCU"
+   },
+   {
+    "id": "1-5l-l2b",
+    "label": "1.5L L2B",
+    "code": "L2B"
+   }
+  ],
+  "1.4L TU3/ET3 / 1.6L TU5/EP6 (205, 206, 207, 306, 308, 405)": [
+   {
+    "id": "1-4l-tu3-et3",
+    "label": "1.4L TU3/ET3",
+    "code": "TU3"
+   },
+   {
+    "id": "1-6l-tu5",
+    "label": "1.6L TU5",
+    "code": "TU5"
+   },
+   {
+    "id": "1-6l-ep6",
+    "label": "1.6L EP6",
+    "code": "EP6"
+   }
+  ],
+  "1.4T/2.0T EA211/EA888 (Q3)": [
+   {
+    "id": "1-4t-ea211",
+    "label": "1.4T EA211"
+   },
+   {
+    "id": "2-0t-ea888",
+    "label": "2.0T EA888"
+   }
+  ],
+  "1.5L / 1.6L (Heaven, Racer)": [
+   {
+    "id": "1-5l",
+    "label": "1.5L"
+   },
+   {
+    "id": "1-6l",
+    "label": "1.6L"
+   }
+  ],
+  "1.5L 1NZ-FE / 2NR-FE": [
+   {
+    "id": "1-5l-1nz-fe",
+    "label": "1.5L 1NZ-FE",
+    "code": "1NZ-FE"
+   },
+   {
+    "id": "1-5l-2nr-fe",
+    "label": "1.5L 2NR-FE",
+    "code": "2NR-FE"
+   }
+  ],
+  "1.5L L15A/L15B (aspirado)": [
+   {
+    "id": "1-5l-l15a",
+    "label": "1.5L L15A",
+    "code": "L15A"
+   },
+   {
+    "id": "1-5l-l15b-aspirado",
+    "label": "1.5L L15B aspirado",
+    "code": "L15B"
+   }
+  ],
+  "1.5L LJ4A15M2 (Groove) / 1.2L LJ4A12KQ (N400)": [
+   {
+    "id": "1-5l-lj4a15m2-groove",
+    "label": "1.5L LJ4A15M2 (Groove)",
+    "code": "LJ4A15M2"
+   },
+   {
+    "id": "1-2l-lj4a12kq-n400",
+    "label": "1.2L LJ4A12KQ (N400)",
+    "code": "LJ4A12KQ"
+   }
+  ],
+  "1.5L VVT / 1.6L VVT / 2.0L HFC4GA3 / 2.0D HFC4DE1": [
+   {
+    "id": "1-5l-vvt",
+    "label": "1.5L VVT"
+   },
+   {
+    "id": "1-6l-vvt",
+    "label": "1.6L VVT"
+   },
+   {
+    "id": "2-0l-hfc4ga3",
+    "label": "2.0L HFC4GA3",
+    "code": "HFC4GA3"
+   },
+   {
+    "id": "2-0d-hfc4de1",
+    "label": "2.0D HFC4DE1",
+    "code": "HFC4DE1"
+   }
+  ],
+  "1.5L/1.5T | Cadena": [
+   {
+    "id": "1-5l",
+    "label": "1.5L"
+   },
+   {
+    "id": "1-5t",
+    "label": "1.5T"
+   }
+  ],
+  "1.5L/1.6L/1.8L (Sephia)": [
+   {
+    "id": "1-5l",
+    "label": "1.5L"
+   },
+   {
+    "id": "1-6l",
+    "label": "1.6L"
+   },
+   {
+    "id": "1-8l",
+    "label": "1.8L"
+   }
+  ],
+  "1.5T 15E4E / 1.5L 15S4C NSE": [
+   {
+    "id": "1-5t-15e4e",
+    "label": "1.5T 15E4E",
+    "code": "15E4E"
+   },
+   {
+    "id": "1-5l-15s4c-nse",
+    "label": "1.5L 15S4C NSE",
+    "code": "15S4C"
+   }
+  ],
+  "1.5T BlueCore / 1.6L H16 / 1.5L JL473QF": [
+   {
+    "id": "1-5t-bluecore",
+    "label": "1.5T BlueCore"
+   },
+   {
+    "id": "1-6l-h16",
+    "label": "1.6L H16",
+    "code": "H16"
+   },
+   {
+    "id": "1-5l-jl473qf",
+    "label": "1.5L JL473QF",
+    "code": "JL473QF"
+   }
+  ],
+  "1.5T GW4B15 / 2.0T GW4C20 / 2.0D GW4D20M": [
+   {
+    "id": "1-5t-gw4b15",
+    "label": "1.5T GW4B15",
+    "code": "GW4B15"
+   },
+   {
+    "id": "2-0t-gw4c20",
+    "label": "2.0T GW4C20",
+    "code": "GW4C20"
+   },
+   {
+    "id": "2-0d-gw4d20m",
+    "label": "2.0D GW4D20M",
+    "code": "GW4D20M"
+   }
+  ],
+  "1.5T L15B / 2.4L K24W": [
+   {
+    "id": "1-5t-l15b",
+    "label": "1.5T L15B",
+    "code": "L15B"
+   },
+   {
+    "id": "2-4l-k24w",
+    "label": "2.4L K24W",
+    "code": "K24W"
+   }
+  ],
+  "1.5T SQRF4J16 / 1.5L SQR477F / 1.6L SQRE4G16": [
+   {
+    "id": "1-5t-sqrf4j16",
+    "label": "1.5T SQRF4J16",
+    "code": "SQRF4J16"
+   },
+   {
+    "id": "1-5l-sqr477f",
+    "label": "1.5L SQR477F",
+    "code": "SQR477F"
+   },
+   {
+    "id": "1-6l-sqre4g16",
+    "label": "1.6L SQRE4G16",
+    "code": "SQRE4G16"
+   }
+  ],
+  "1.5T/1.6T (Dashing)": [
+   {
+    "id": "1-5t",
+    "label": "1.5T"
+   },
+   {
+    "id": "1-6t",
+    "label": "1.6T"
+   }
+  ],
+  "1.5T/1.6T Forthing Dynamics | Cadena": [
+   {
+    "id": "1-5t",
+    "label": "1.5T"
+   },
+   {
+    "id": "1-6t",
+    "label": "1.6T"
+   }
+  ],
+  "1.6D DV6 HDi / 1.5D DV5 BlueHDi / 2.0D BlueHDi": [
+   {
+    "id": "1-6d-dv6-hdi",
+    "label": "1.6D DV6 HDi",
+    "code": "DV6"
+   },
+   {
+    "id": "1-5d-dv5-bluehdi",
+    "label": "1.5D DV5 BlueHDi",
+    "code": "DV5"
+   },
+   {
+    "id": "2-0d-bluehdi",
+    "label": "2.0D BlueHDi"
+   }
+  ],
+  "1.6L 4A92 / 2.0L 4B11": [
+   {
+    "id": "1-6l-4a92",
+    "label": "1.6L 4A92",
+    "code": "4A92"
+   },
+   {
+    "id": "2-0l-4b11",
+    "label": "2.0L 4B11",
+    "code": "4B11"
+   }
+  ],
+  "1.6L EA111 / 1.6L MSI": [
+   {
+    "id": "1-6l-ea111",
+    "label": "1.6L EA111"
+   },
+   {
+    "id": "1-6l-msi",
+    "label": "1.6L MSI"
+   }
+  ],
+  "1.6L F16D3 / 1.8L T18SED (Optra)": [
+   {
+    "id": "1-6l-f16d3",
+    "label": "1.6L F16D3",
+    "code": "F16D3"
+   },
+   {
+    "id": "1-8l-t18sed",
+    "label": "1.8L T18SED",
+    "code": "T18SED"
+   }
+  ],
+  "1.6L G4FG / 2.0L G4NA / 1.6T G4FP": [
+   {
+    "id": "1-6l-g4fg",
+    "label": "1.6L G4FG",
+    "code": "G4FG"
+   },
+   {
+    "id": "2-0l-g4na",
+    "label": "2.0L G4NA",
+    "code": "G4NA"
+   },
+   {
+    "id": "1-6t-g4fp",
+    "label": "1.6T G4FP",
+    "code": "G4FP"
+   }
+  ],
+  "1.6L K4M / 2.0L F4R": [
+   {
+    "id": "1-6l-k4m",
+    "label": "1.6L K4M",
+    "code": "K4M"
+   },
+   {
+    "id": "2-0l-f4r",
+    "label": "2.0L F4R",
+    "code": "F4R"
+   }
+  ],
+  "1.6L K4M / 2.0L F4R / 1.3T H5Ht (Megane, Oroch, Alaskan)": [
+   {
+    "id": "1-6l-k4m",
+    "label": "1.6L K4M",
+    "code": "K4M"
+   },
+   {
+    "id": "2-0l-f4r",
+    "label": "2.0L F4R",
+    "code": "F4R"
+   },
+   {
+    "id": "1-3t-h5ht",
+    "label": "1.3T H5Ht",
+    "code": "H5HT"
+   }
+  ],
+  "1.6L Kappa GDi Hybrid (Ioniq) / 1.6T Gamma (Veloster)": [
+   {
+    "id": "1-6l-kappa-gdi-hybrid",
+    "label": "1.6L Kappa GDi Hybrid"
+   },
+   {
+    "id": "1-6t-gamma",
+    "label": "1.6T Gamma"
+   }
+  ],
+  "1.6L Kappa GDi Hybrid (Niro) / 2.0L Nu (Optima/K5)": [
+   {
+    "id": "1-6l-kappa-gdi-hybrid",
+    "label": "1.6L Kappa GDi Hybrid"
+   },
+   {
+    "id": "2-0l-nu",
+    "label": "2.0L Nu"
+   }
+  ],
+  "1.6L Sigma / 1.5L Dragon": [
+   {
+    "id": "1-6l-sigma",
+    "label": "1.6L Sigma"
+   },
+   {
+    "id": "1-5l-dragon",
+    "label": "1.5L Dragon"
+   }
+  ],
+  "1.6T MR16DDT / 1.0T HR10DET": [
+   {
+    "id": "1-6t-mr16ddt",
+    "label": "1.6T MR16DDT",
+    "code": "MR16DDT"
+   },
+   {
+    "id": "1-0t-hr10det",
+    "label": "1.0T HR10DET",
+    "code": "HR10DET"
+   }
+  ],
+  "1.8L 2ZR-FE / 2.0L M20A-FKS": [
+   {
+    "id": "1-8l-2zr-fe",
+    "label": "1.8L 2ZR-FE",
+    "code": "2ZR-FE"
+   },
+   {
+    "id": "2-0l-m20a-fks",
+    "label": "2.0L M20A-FKS",
+    "code": "M20A-FKS"
+   }
+  ],
+  "1.8L F18D4 / 1.4T LUJ": [
+   {
+    "id": "1-8l-f18d4",
+    "label": "1.8L F18D4",
+    "code": "F18D4"
+   },
+   {
+    "id": "1-4t-luj",
+    "label": "1.4T LUJ",
+    "code": "LUJ"
+   }
+  ],
+  "2.0D D20DTF/D20DTR / 2.2D D22DTF": [
+   {
+    "id": "2-0d-d20dtf-d20dtr",
+    "label": "2.0D D20DTF/D20DTR",
+    "code": "D20DTF"
+   },
+   {
+    "id": "2-2d-d22dtf",
+    "label": "2.2D D22DTF",
+    "code": "D22DTF"
+   }
+  ],
+  "2.0L 8v / 1.8T / 2.5L 5cil (Bora/Vento)": [
+   {
+    "id": "2-0l-8v",
+    "label": "2.0L 8v"
+   },
+   {
+    "id": "1-8t",
+    "label": "1.8T"
+   },
+   {
+    "id": "2-5l-5-cilindros",
+    "label": "2.5L 5 cilindros"
+   }
+  ],
+  "2.0L EcoBlue / 2.2L/3.2L Duratorq": [
+   {
+    "id": "2-0l-ecoblue",
+    "label": "2.0L EcoBlue"
+   },
+   {
+    "id": "2-2l-duratorq",
+    "label": "2.2L Duratorq"
+   },
+   {
+    "id": "3-2l-duratorq",
+    "label": "3.2L Duratorq"
+   }
+  ],
+  "2.0L FB20 / 2.5L FB25 Boxer": [
+   {
+    "id": "2-0l-fb20",
+    "label": "2.0L FB20",
+    "code": "FB20"
+   },
+   {
+    "id": "2-5l-fb25",
+    "label": "2.5L FB25",
+    "code": "FB25"
+   }
+  ],
+  "2.0L Nu / 1.6T Smartstream (Optima/K5)": [
+   {
+    "id": "2-0l-nu",
+    "label": "2.0L Nu"
+   },
+   {
+    "id": "1-6t-smartstream",
+    "label": "1.6T Smartstream"
+   }
+  ],
+  "2.0L Nu / 2.5L / 1.6T Smartstream (Sonata)": [
+   {
+    "id": "2-0l-nu",
+    "label": "2.0L Nu"
+   },
+   {
+    "id": "2-5l-smartstream",
+    "label": "2.5L Smartstream"
+   },
+   {
+    "id": "1-6t-smartstream",
+    "label": "1.6T Smartstream"
+   }
+  ],
+  "2.0L PE-VPS / 2.5L PY-VPS Skyactiv-G": [
+   {
+    "id": "2-0l-pe-vps",
+    "label": "2.0L PE-VPS",
+    "code": "PE-VPS"
+   },
+   {
+    "id": "2-5l-py-vps",
+    "label": "2.5L PY-VPS",
+    "code": "PY-VPS"
+   }
+  ],
+  "2.0T B48 / 1.5T B38": [
+   {
+    "id": "2-0t-b48",
+    "label": "2.0T B48",
+    "code": "B48"
+   },
+   {
+    "id": "1-5t-b38",
+    "label": "1.5T B38",
+    "code": "B38"
+   }
+  ],
+  "2.0T EA888 / 3.0T EA839 V6": [
+   {
+    "id": "2-0t-ea888",
+    "label": "2.0T EA888"
+   },
+   {
+    "id": "3-0t-ea839-v6",
+    "label": "3.0T EA839 V6"
+   }
+  ],
+  "2.0T FA20DIT / 2.4T FA24DIT Boxer": [
+   {
+    "id": "2-0t-fa20dit",
+    "label": "2.0T FA20DIT",
+    "code": "FA20DIT"
+   },
+   {
+    "id": "2-4t-fa24dit",
+    "label": "2.4T FA24DIT",
+    "code": "FA24DIT"
+   }
+  ],
+  "2.0T M264/M254 / 1.3T M282": [
+   {
+    "id": "2-0t-m264-m254",
+    "label": "2.0T M264/M254",
+    "code": "M264"
+   },
+   {
+    "id": "1-3t-m282",
+    "label": "1.3T M282",
+    "code": "M282"
+   }
+  ],
+  "2.0T/2.3T EcoBoost / 2.5L Duratec": [
+   {
+    "id": "2-0t-ecoboost",
+    "label": "2.0T EcoBoost"
+   },
+   {
+    "id": "2-3t-ecoboost",
+    "label": "2.3T EcoBoost"
+   },
+   {
+    "id": "2-5l-duratec",
+    "label": "2.5L Duratec"
+   }
+  ],
+  "2.2D D4HB / 2.4L G4KJ (Santa Fe, Sorento)": [
+   {
+    "id": "2-2d-d4hb",
+    "label": "2.2D D4HB",
+    "code": "D4HB"
+   },
+   {
+    "id": "2-4l-g4kj",
+    "label": "2.4L G4KJ",
+    "code": "G4KJ"
+   }
+  ],
+  "2.3D YS23 / 2.5D YD25DDTi": [
+   {
+    "id": "2-3d-ys23",
+    "label": "2.3D YS23",
+    "code": "YS23"
+   },
+   {
+    "id": "2-5d-yd25ddti",
+    "label": "2.5D YD25DDTi",
+    "code": "YD25DDTI"
+   }
+  ],
+  "2.3L (LUV), 2.8D/3.2L V6 (Trooper)": [
+   {
+    "id": "2-3l-luv",
+    "label": "2.3L (LUV)"
+   },
+   {
+    "id": "2-8d-trooper",
+    "label": "2.8D (Trooper)"
+   },
+   {
+    "id": "3-2l-v6-trooper",
+    "label": "3.2L V6 (Trooper)"
+   }
+  ],
+  "2.4D 2GD-FTV / 2.8D 1GD-FTV": [
+   {
+    "id": "2-4d-2gd-ftv",
+    "label": "2.4D 2GD-FTV",
+    "code": "2GD-FTV"
+   },
+   {
+    "id": "2-8d-1gd-ftv",
+    "label": "2.8D 1GD-FTV",
+    "code": "1GD-FTV"
+   }
+  ],
+  "2.4D 4N15 / 2.5D 4D56": [
+   {
+    "id": "2-4d-4n15",
+    "label": "2.4D 4N15",
+    "code": "4N15"
+   },
+   {
+    "id": "2-5d-4d56",
+    "label": "2.5D 4D56",
+    "code": "4D56"
+   }
+  ],
+  "2.4L / 2.5D (D21 legacy), 1.6L (V16 legacy)": [
+   {
+    "id": "2-4l-d21",
+    "label": "2.4L (D21)"
+   },
+   {
+    "id": "2-5d-d21",
+    "label": "2.5D (D21)"
+   },
+   {
+    "id": "1-6l-v16",
+    "label": "1.6L (V16)"
+   }
+  ],
+  "2.4L 4G64 / 2.5D 4D56 (L300)": [
+   {
+    "id": "2-4l-4g64",
+    "label": "2.4L 4G64",
+    "code": "4G64"
+   },
+   {
+    "id": "2-5d-4d56",
+    "label": "2.5D 4D56",
+    "code": "4D56"
+   }
+  ],
+  "2.4L J24B / 1.6L M16A (Grand Vitara/Nomade)": [
+   {
+    "id": "2-4l-j24b",
+    "label": "2.4L J24B",
+    "code": "J24B"
+   },
+   {
+    "id": "1-6l-m16a",
+    "label": "1.6L M16A",
+    "code": "M16A"
+   }
+  ],
+  "2.4L KA24DE / 2.5D YD25DDTi (D21/NP300)": [
+   {
+    "id": "2-4l-ka24de",
+    "label": "2.4L KA24DE",
+    "code": "KA24DE"
+   },
+   {
+    "id": "2-5d-yd25ddti",
+    "label": "2.5D YD25DDTi",
+    "code": "YD25DDTI"
+   }
+  ],
+  "2.4L LE5 / 2.2D Z22D1 / 1.5T L3T": [
+   {
+    "id": "2-4l-le5",
+    "label": "2.4L LE5",
+    "code": "LE5"
+   },
+   {
+    "id": "2-2d-z22d1",
+    "label": "2.2D Z22D1",
+    "code": "Z22D1"
+   },
+   {
+    "id": "1-5t-l3t",
+    "label": "1.5T L3T",
+    "code": "L3T"
+   }
+  ],
+  "2.4L Tigershark / 1.3T GSE-T (Compass, Renegade)": [
+   {
+    "id": "2-4l-tigershark",
+    "label": "2.4L Tigershark"
+   },
+   {
+    "id": "1-3t-gse-t",
+    "label": "1.3T GSE-T"
+   }
+  ],
+  "2.5D 4JK1-TC / 2.8D Duramax / 3.0D 4JJ1-TC": [
+   {
+    "id": "2-5d-4jk1-tc",
+    "label": "2.5D 4JK1-TC",
+    "code": "4JK1-TC"
+   },
+   {
+    "id": "2-8d-duramax",
+    "label": "2.8D Duramax"
+   },
+   {
+    "id": "3-0d-4jj1-tc",
+    "label": "3.0D 4JJ1-TC",
+    "code": "4JJ1-TC"
+   }
+  ],
+  "2.5D D4BH / 2.7L J2 (Frontier)": [
+   {
+    "id": "2-5d-d4bh",
+    "label": "2.5D D4BH",
+    "code": "D4BH"
+   },
+   {
+    "id": "2-7l-j2",
+    "label": "2.7L J2"
+   }
+  ],
+  "2.5L A25A / Hybrid": [
+   {
+    "id": "2-5l-a25a",
+    "label": "2.5L A25A",
+    "code": "A25A"
+   },
+   {
+    "id": "2-5l-a25a-hybrid",
+    "label": "2.5L A25A Hybrid"
+   }
+  ],
+  "2.5L QR25DE / 3.5L VQ35DE": [
+   {
+    "id": "2-5l-qr25de",
+    "label": "2.5L QR25DE",
+    "code": "QR25DE"
+   },
+   {
+    "id": "3-5l-vq35de",
+    "label": "3.5L VQ35DE",
+    "code": "VQ35DE"
+   }
+  ],
+  "2.8D VM R428 / 2.0D GW4D20T (T60, Deliver 9)": [
+   {
+    "id": "2-8d-vm-r428",
+    "label": "2.8D VM R428",
+    "code": "R428"
+   },
+   {
+    "id": "2-0d-gw4d20t",
+    "label": "2.0D GW4D20T",
+    "code": "GW4D20T"
+   }
+  ],
+  "3.2D P5AT / 3.0D Denso (BT-50)": [
+   {
+    "id": "3-2d-p5at",
+    "label": "3.2D P5AT",
+    "code": "P5AT"
+   },
+   {
+    "id": "3-0d-denso",
+    "label": "3.0D Denso"
+   }
+  ],
+  "5.0L Coyote V8 / 3.5T EcoBoost V6": [
+   {
+    "id": "5-0l-coyote-v8",
+    "label": "5.0L Coyote V8"
+   },
+   {
+    "id": "3-5t-ecoboost-v6",
+    "label": "3.5T EcoBoost V6"
+   }
+  ],
+  "5.3L EcoTec3 V8 / 6.2L V8": [
+   {
+    "id": "5-3l-ecotec3-v8",
+    "label": "5.3L EcoTec3 V8"
+   },
+   {
+    "id": "6-2l-v8",
+    "label": "6.2L V8"
+   }
+  ],
+  "5.7L HEMI V8 / 6.7L Cummins": [
+   {
+    "id": "5-7l-hemi-v8",
+    "label": "5.7L HEMI V8"
+   },
+   {
+    "id": "6-7l-cummins",
+    "label": "6.7L Cummins"
+   }
+  ]
+ }
+}
