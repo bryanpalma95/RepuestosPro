@@ -1,0 +1,1169 @@
+{
+ "metadata": {
+  "tema": "Peugeot",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., Europa, México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "marca": "peugeot",
+   "modelo": "peugeot-208",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "DT1317H",
+   "referencias": [
+    "9675849380",
+    "9676409580",
+    "MAHLE TI 285 83",
+    "SASIC 3300022"
+   ],
+   "fuente": "Dayco DT1317H (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/thermostat-deau-peugeot-208-5-portes-1-2-vti-12v-82-cv-316-34603-0-gt",
+   "aplicabilidad": "Peugeot 208 I 5 puertas 1.2 VTi 12V 82 cv, motor EB2/EB2F (datos mercado europeo; la página no da años, 208 I se fabricó hasta 2019)",
+   "motorVersion": "1.0/1.2 PureTech atmosférico (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "308",
+   "categoria": "Termostato",
+   "años": [
+    2017,
+    2021
+   ],
+   "codigo": "DT1318H",
+   "referencias": [
+    "9807198480",
+    "SASIC 3300027"
+   ],
+   "fuente": "Dayco DT1318H (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/thermostat-deau-peugeot-308-ii-phase-ii-1-2-thp-puretech-12v-110-cv-316-58650-0-gt",
+   "aplicabilidad": "Peugeot 308 II (T9) Fase II 1.2 THP PureTech 12V 110 cv, motor EB2DT (datos mercado europeo; la página no da años, Fase II desde 2017; hay otras variantes de termostato para el mismo motor, verificar)",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "2008",
+   "categoria": "Bobina",
+   "años": [
+    2019,
+    2019
+   ],
+   "codigo": "NGK 49549",
+   "referencias": [
+    "9808653680",
+    "VALEO 245762",
+    "DELPHI GN11140-12B1",
+    "HELLA 5DA 358 290-651"
+   ],
+   "fuente": "NGK 49549 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/bobine-dallumage-peugeot-2008-a94-5hb-1-2-thp-puretech-12v-bvm6-ss-110-cv-689-65042-0-gt",
+   "aplicabilidad": "Peugeot 2008 (A94) 1.2 THP PureTech 12V BVM6 S&S 110 cv, de 06/2019 a 10/2019 según la página (datos mercado europeo)",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "205",
+   "categoria": "Bobina",
+   "años": [
+    1996,
+    1998
+   ],
+   "codigo": "F 01R 00A 025",
+   "referencias": [
+    "NGK 48030",
+    "DELPHI GN10488-12B1",
+    "BERU ZS232",
+    "SASIC 9200015 (OE 597070)"
+   ],
+   "fuente": "Bosch F 01R 00A 025 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/bobine-dallumage-peugeot-205-phase-2-1-4-75cv-moteur-tu-689-6941-0-gt",
+   "aplicabilidad": "Peugeot 205 Fase 2 1.4 75 cv (motor TU), desde 01/1996, motor n° desde 18081179 (datos mercado europeo)",
+   "motorVersion": "1.4L TU3/ET3"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "205",
+   "categoria": "Bobina",
+   "años": [
+    1992,
+    1995
+   ],
+   "codigo": "0 221 503 024",
+   "referencias": [
+    "BERU ZS231",
+    "NGK 48067",
+    "MEAT & DORIA 10388 (OE 597049)"
+   ],
+   "fuente": "Bosch 0 221 503 024 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/bobine-dallumage-peugeot-205-phase-2-1-4-75cv-moteur-tu-689-6941-0-gt",
+   "aplicabilidad": "Peugeot 205 Fase 2 1.4 75 cv (motor TU), 09/1992 a 12/1995, motor n° hasta 1808178 (datos mercado europeo)",
+   "motorVersion": "1.4L TU3/ET3"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "3008",
+   "categoria": "Bobina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "245762",
+   "referencias": [
+    "9808653680",
+    "NGK 49549",
+    "NISSENS 966351",
+    "QUINTON HAZELL XIC8637"
+   ],
+   "fuente": "Valeo 245762 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/bobine-dallumage-peugeot-3008-ii-1-2-thp-puretech-12v-ss-130-cv-689-51821-0-gt",
+   "aplicabilidad": "Peugeot 3008 II 1.2 THP PureTech 12V S&S 130 cv, desde 05/2018 según la página (datos mercado europeo)",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "3008",
+   "categoria": "Bobina",
+   "años": [
+    2017,
+    2018
+   ],
+   "codigo": "0 986 221 102",
+   "referencias": [
+    "9675390980 (OE en Nissens 966473)",
+    "NGK 49100 (EB2DT/EB2DTM)",
+    "VALEO 245374",
+    "VEMO V42-70-0015"
+   ],
+   "fuente": "Bosch 0 986 221 102 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/bobine-dallumage-peugeot-3008-ii-1-2-thp-puretech-12v-ss-130-cv-689-51821-0-gt",
+   "aplicabilidad": "Peugeot 3008 II 1.2 THP PureTech 12V S&S 130 cv, 07/2016 a 12/2018 según la página (datos mercado europeo)",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "rifter",
+   "categoria": "Bobina",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "NGK 49549",
+   "referencias": [
+    "9808653680",
+    "VALEO 245762",
+    "DELPHI GN11140-12B1",
+    "HELLA 5DA 358 290-651"
+   ],
+   "fuente": "NGK 49549 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/bobine-dallumage-peugeot-rifter-l1-1-2-thp-12v-ss-110-cv-689-59066-0-gt",
+   "aplicabilidad": "Peugeot Rifter L1 1.2 THP 12V S&S 110 cv (datos mercado europeo; la página no da límites de fecha)",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "2008",
+   "categoria": "Bobina",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "NGK 49549",
+   "referencias": [
+    "9808653680 (OE en Nissens 966351)",
+    "VALEO 245762",
+    "NGK 49097 (EB2ADTD)",
+    "SASIC 9200022 (OE 9671214580)"
+   ],
+   "fuente": "NGK 49549 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/bobine-dallumage-peugeot-2008-ii-p24e-5hb-1-2-thp-puretech-12v-ss-100-cv-689-60750-0-gt",
+   "aplicabilidad": "Peugeot 2008 II (P24E) 1.2 THP PureTech 12V S&S 100 cv (datos mercado europeo; sin límites de fecha en la página; 2008 II desde 2020)",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "206",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2000,
+    2010
+   ],
+   "codigo": "83.492",
+   "referencias": [
+    "9635080680",
+    "963 505 72 80",
+    "6160 70",
+    "MEAT & DORIA 87568E",
+    "MEYLE 40-14 899 0001"
+   ],
+   "fuente": "Sidat 83.492 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/capteur-vitesseregime-peugeot-206-sd-1-4-i-75-cv-1190-28440-0-gt",
+   "aplicabilidad": "Peugeot 206 SD 1.4 i 75 cv (captador velocidad/régimen); la página no da años (datos mercado europeo)",
+   "motorVersion": "1.4L TU3/ET3"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "206",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2000,
+    2010
+   ],
+   "codigo": "6PU 358 380-271",
+   "referencias": [
+    "DELPHI SS11035",
+    "FEBI 177100",
+    "VALEO/VERNET CS0263",
+    "METZGER 0903136"
+   ],
+   "fuente": "Hella 6PU 358 380-271 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/capteur-position-darbre-a-cames-peugeot-206-1-4-i-16v-90cv-3946-16815-0-gt",
+   "aplicabilidad": "Peugeot 206 1.4 i 16V 90 cv (motor ET3); la página no da años ni código OE (datos mercado europeo)",
+   "motorVersion": "1.4L TU3/ET3"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "207",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2009,
+    2014
+   ],
+   "codigo": "6PU 358 380-271",
+   "referencias": [
+    "DELPHI SS11035",
+    "FEBI 177100",
+    "QUINTON HAZELL XREV294",
+    "METZGER 0903136"
+   ],
+   "fuente": "Hella 6PU 358 380-271 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/capteur-position-darbre-a-cames-peugeot-207-5-portes-1-4-e-16v-90-cv-3946-32059-0-gt",
+   "aplicabilidad": "Peugeot 207 5 puertas 1.4 16V 90 cv (motor ET3), desde 04/2006 según la página (datos mercado europeo)",
+   "motorVersion": "1.4L TU3/ET3"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "206",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2000,
+    2007
+   ],
+   "codigo": "0 986 280 408",
+   "referencias": [
+    "HELLA 6PU 009 163-461",
+    "DELPHI SS10747-12B1",
+    "VALEO 366143"
+   ],
+   "fuente": "Bosch 0 986 280 408 (tienda Oscaro, ficha por vehículo)",
+   "url": "https://www.oscaro.com/generateur-dimpulsions-vilebrequin-peugeot-206-cc-1-6-i-16v-110cv-boite-auto-833-6952-0-gt",
+   "aplicabilidad": "Peugeot 206 CC 1.6 i 16V 110 cv, caja manual, hasta 03/2007 según la página (datos mercado europeo; hay variantes para caja automática)",
+   "motorVersion": "1.6L TU5"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "peugeot-208",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "33-3006",
+   "referencias": [
+    "9674725580",
+    "674725580",
+    "9675725580",
+    "B000754480",
+    "1612889480 (Citroën)"
+   ],
+   "fuente": "K&N 33-3006 (filtro lavable de alto flujo)",
+   "url": "https://www.knfilters.com/33-3006-replacement-air-filter",
+   "aplicabilidad": "Peugeot 208 L3 1.0L inyección, 2012-2016 según la ficha; en las páginas de vehículo K&N 208 1.2L L3 2014 y 2020 aparece como 'Except Turbo' (datos K&N EE.UU.; es filtro de reemplazo lavable, no de papel)",
+   "motorVersion": "1.0/1.2 PureTech atmosférico (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "peugeot-208",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "33-3039",
+   "referencias": [],
+   "fuente": "K&N 33-3039 (filtro lavable de alto flujo)",
+   "url": "https://www.knfilters.com/air-filters/peugeot/208/1.2l-l3-gas/2014",
+   "aplicabilidad": "Peugeot 208 2014 1.2L L3 gasolina, versión Turbo (datos K&N EE.UU.; también listado en la página 2020)",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "2008",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "33-3006",
+   "referencias": [
+    "9674725580"
+   ],
+   "fuente": "K&N 33-3006 (filtro lavable de alto flujo)",
+   "url": "https://www.knfilters.com/air-filters/peugeot/2008/1.2l-l3-gas/2014",
+   "aplicabilidad": "Peugeot 2008 2014 1.2L L3 gasolina, 'Except Turbo' (datos K&N EE.UU.)",
+   "motorVersion": "1.0/1.2 PureTech atmosférico (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "2008",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "33-3039",
+   "referencias": [],
+   "fuente": "K&N 33-3039 (filtro lavable de alto flujo)",
+   "url": "https://www.knfilters.com/air-filters/peugeot/2008/1.2l-l3-gas/2014",
+   "aplicabilidad": "Peugeot 2008 2014 1.2L L3 gasolina, versión Turbo (datos K&N EE.UU.)",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "308",
+   "años": [
+    2010,
+    2013
+   ],
+   "categoria": "Pastillas Tras.",
+   "codigo": "SPC-86X4-Z",
+   "referencias": [
+    "FMSI 9062-D1831"
+   ],
+   "fuente": "Fritec SPC-86X4-Z (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/FRITEC-DISC-BRAKE-PADS/DISK-BRAKE-PADS/p/SPC-86X4-Z",
+   "aplicabilidad": "Pastillas traseras Peugeot 308 2009-2014 1.6 L DOHC 16V (códigos de motor 5FX/5FV/5FT, familia EP6), mercado mexicano",
+   "motorVersion": "1.6L EP6"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "306",
+   "años": [
+    1997,
+    1997
+   ],
+   "categoria": "Pastillas Del.",
+   "codigo": "M-8342-Z",
+   "referencias": [
+    "FMSI 8342-D1221"
+   ],
+   "fuente": "Fritec M-8342-Z (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/FRITEC-DISC-BRAKE-PADS/DISC-BRAKE-PAD/p/M-8342-Z",
+   "aplicabilidad": "Pastillas delanteras Peugeot 306 SR/XR 1997, 1.6 L 1587 cc DOHC 16V (cilindrada del TU5; la página no da código de motor); también 306 1.8/2.0 1998-2002, mercado mexicano",
+   "motorVersion": "1.6L TU5"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "partner",
+   "años": [
+    2022,
+    2025
+   ],
+   "categoria": "Pastillas Del.",
+   "codigo": "SHD9713-Z",
+   "referencias": [
+    "FMSI 9713-D2484"
+   ],
+   "fuente": "Fritec SHD9713-Z (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/FRITEC-DISC-BRAKE-PADS-HEAVY-DUTY/DISC-BRAKE-PAD/p/SHD9713-Z",
+   "aplicabilidad": "Pastillas delanteras Peugeot Partner Maxi / Maxi Pack 2022-2025, 1.2 L 1199 cc 3 cil. DOHC 12V (la página no indica si es turbo); también Rifter 1.2 EB2DTS 2022-2025, mercado mexicano"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "306",
+   "años": [
+    1997,
+    1997
+   ],
+   "categoria": "Pastillas Del.",
+   "codigo": "SPC-72Y1-Z",
+   "referencias": [
+    "FMSI 8681-D1483"
+   ],
+   "fuente": "Fritec SPC-72Y1-Z (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/Todas-las-lineas/FRITEC-PASTILLA-DISCO/PASTILLAS-FRENO-DISCO-F395-JGO-4-PZAS/p/SPC-72Y1-Z",
+   "aplicabilidad": "Pastillas delanteras (F395) Peugeot 306 SR/XR 1997, 1.6 L 1587 cc DOHC 16V (cilindrada del TU5; sin código de motor en la página); alternativa a M-8342-Z, mercado mexicano",
+   "motorVersion": "1.6L TU5"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "rifter",
+   "años": [
+    2022,
+    2023
+   ],
+   "categoria": "Pastillas Tras.",
+   "codigo": "SHD9119-Z",
+   "referencias": [
+    "D1891 (título de la ficha)"
+   ],
+   "fuente": "Fritec SHD9119-Z (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-Systems/BRAKES/DISC-BRAKE-PAD/p/SHD9119-Z",
+   "aplicabilidad": "Pastillas traseras Peugeot Rifter Allure Pack / GT 2022-2023, 1.2 L 1199 cc EB2DTS (también Rifter 1.6 DV6DTED 2020-2023), mercado mexicano",
+   "motorVersion": "1.2T PureTech turbo (EB2)"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "207",
+   "años": [
+    2010,
+    2011
+   ],
+   "categoria": "Disco Del.",
+   "codigo": "BD4752",
+   "referencias": [],
+   "fuente": "Dacomsa BD4752 (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/DACOMSA/BRAKE-ROTOR/p/BD4752",
+   "aplicabilidad": "Disco delantero ventilado 282,8 mm x 26 mm, Peugeot 207 Feline/Trendy 2010-2011 1.6 L TU5JP4 DOHC 16V, mercado mexicano",
+   "motorVersion": "1.6L TU5"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "207",
+   "años": [
+    2012,
+    2013
+   ],
+   "categoria": "Disco Del.",
+   "codigo": "BD4752",
+   "referencias": [],
+   "fuente": "Dacomsa BD4752 (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/DACOMSA/BRAKE-ROTOR/p/BD4752",
+   "aplicabilidad": "Disco delantero ventilado 282,8 mm x 26 mm, Peugeot 207 Active/Allure/Feline 2012-2013 1.6 L EP6C DOHC 16V, mercado mexicano",
+   "motorVersion": "1.6L EP6"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "207",
+   "años": [
+    2009,
+    2009
+   ],
+   "categoria": "Disco Del.",
+   "codigo": "BD4752",
+   "referencias": [],
+   "fuente": "Dacomsa BD4752 (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/DACOMSA/BRAKE-ROTOR/p/BD4752",
+   "aplicabilidad": "Disco delantero ventilado 282,8 mm, Peugeot 207 Compact Urban 2009 1.4 L TU3JP, mercado mexicano (207 Compact)",
+   "motorVersion": "1.4L TU3/ET3"
+  },
+  {
+   "marca": "peugeot",
+   "modelo": "peugeot-208",
+   "años": [
+    2019,
+    2019
+   ],
+   "categoria": "Disco Del.",
+   "codigo": "BD4752",
+   "referencias": [],
+   "fuente": "Dacomsa BD4752 (Dacomsa México)",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/DACOMSA/BRAKE-ROTOR/p/BD4752",
+   "aplicabilidad": "Disco delantero ventilado 282,8 mm x 26 mm, Peugeot 208 Allure PureTech 2019, 1.2 L 1199 cc 3 cil. DOHC 12V (la página no indica si es turbo), mercado mexicano"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "2008",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "2008",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "2008",
+   "categoria": "Disco Del.",
+   "motivo": "Las fichas Dacomsa encontradas para este modelo nombran motor EP6 1.6 (no EB2 PureTech); se descartaron"
+  },
+  {
+   "modelo": "2008",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "2008",
+   "categoria": "Pastillas Del.",
+   "motivo": "Las fichas Dacomsa encontradas para este modelo nombran motor EP6 1.6 (no EB2 PureTech); se descartaron"
+  },
+  {
+   "modelo": "2008",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "2008",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "2008",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "2008",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Disco Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Pastillas Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "205",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "206",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "206",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "206",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "206",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "206",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "206",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "206",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Pastillas Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "207",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "3008",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "3008",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "3008",
+   "categoria": "Disco Del.",
+   "motivo": "Las fichas Dacomsa encontradas para este modelo nombran motor EP6 1.6 (no EB2 PureTech); se descartaron"
+  },
+  {
+   "modelo": "3008",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "3008",
+   "categoria": "Pastillas Del.",
+   "motivo": "Las fichas Dacomsa encontradas para este modelo nombran motor EP6 1.6 (no EB2 PureTech); se descartaron"
+  },
+  {
+   "modelo": "3008",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "3008",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "3008",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Disco Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Pastillas Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "301",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Disco Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "306",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Disco Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Pastillas Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2010-2013)",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2010-2013)",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2010-2013)",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2010-2013)",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2010-2013)",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2010-2013)",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2010-2013)",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Disco Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Pastillas Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "405",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Disco Del.",
+   "motivo": "Las fichas Dacomsa encontradas para este modelo nombran motor EP6 1.6 (no EB2 PureTech); se descartaron"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Pastillas Del.",
+   "motivo": "Las fichas Dacomsa encontradas para este modelo nombran motor EP6 1.6 (no EB2 PureTech); se descartaron"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "5008",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "berlingo",
+   "categoria": "Bomba Agua",
+   "motivo": "Motor diésel DV6/DV5 BlueHDi: no se encontró ficha pública que nombre Berlingo con ese motor; cupo de consultas web agotado"
+  },
+  {
+   "modelo": "berlingo",
+   "categoria": "Disco Del.",
+   "motivo": "Motor diésel DV6/DV5 BlueHDi: no se encontró ficha pública que nombre Berlingo con ese motor; cupo de consultas web agotado"
+  },
+  {
+   "modelo": "berlingo",
+   "categoria": "Filtro Aire",
+   "motivo": "Motor diésel DV6/DV5 BlueHDi: no se encontró ficha pública que nombre Berlingo con ese motor; cupo de consultas web agotado"
+  },
+  {
+   "modelo": "berlingo",
+   "categoria": "Pastillas Del.",
+   "motivo": "Motor diésel DV6/DV5 BlueHDi: no se encontró ficha pública que nombre Berlingo con ese motor; cupo de consultas web agotado"
+  },
+  {
+   "modelo": "berlingo",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Motor diésel DV6/DV5 BlueHDi: no se encontró ficha pública que nombre Berlingo con ese motor; cupo de consultas web agotado"
+  },
+  {
+   "modelo": "berlingo",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Motor diésel DV6/DV5 BlueHDi: no se encontró ficha pública que nombre Berlingo con ese motor; cupo de consultas web agotado"
+  },
+  {
+   "modelo": "berlingo",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Motor diésel DV6/DV5 BlueHDi: no se encontró ficha pública que nombre Berlingo con ese motor; cupo de consultas web agotado"
+  },
+  {
+   "modelo": "berlingo",
+   "categoria": "Termostato",
+   "motivo": "Motor diésel DV6/DV5 BlueHDi: no se encontró ficha pública que nombre Berlingo con ese motor; cupo de consultas web agotado"
+  },
+  {
+   "modelo": "citroen-berlingo",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "citroen-berlingo",
+   "categoria": "Disco Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "citroen-berlingo",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "citroen-berlingo",
+   "categoria": "Pastillas Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "citroen-berlingo",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "citroen-berlingo",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "citroen-berlingo",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "citroen-berlingo",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "partner",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "partner",
+   "categoria": "Disco Del.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "partner",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "partner",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "partner",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "partner",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "partner",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "peugeot-208",
+   "categoria": "Bobina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "peugeot-208",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "peugeot-208",
+   "categoria": "Bujias",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "peugeot-208",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "peugeot-208",
+   "categoria": "Pastillas Del.",
+   "motivo": "Las fichas Dacomsa encontradas para este modelo nombran motor EP6 1.6 (no EB2 PureTech); se descartaron"
+  },
+  {
+   "modelo": "peugeot-208",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "peugeot-208",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "peugeot-208",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "rifter",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "rifter",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "rifter",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "rifter",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "rifter",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2014-2026)",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  },
+  {
+   "modelo": "308 (2010-2013)",
+   "categoria": "Termostato",
+   "motivo": "No se encontró ficha pública con código, años y motor coincidentes en el tiempo disponible (se agotó el cupo de consultas web)"
+  }
+ ]
+}

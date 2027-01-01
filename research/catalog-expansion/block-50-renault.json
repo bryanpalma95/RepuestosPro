@@ -1,0 +1,1100 @@
+{
+ "metadata": {
+  "tema": "Renault",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., Europa, México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "WA6595",
+   "referencias": [],
+   "fuente": "WIX WA6595",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wa6595_wix.html",
+   "aplicabilidad": "Filtro de aire. Renault/Dacia Duster I 1.6 16V K4M (690/696/606/616, incl. 1.6 16V Hi-Flex K4M 10/11-12/15), 04/10 a 01/18. Catálogo WIX global (datos europeos/TecDoc).",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "WA6595",
+   "referencias": [],
+   "fuente": "WIX WA6595",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wa6595_wix.html",
+   "aplicabilidad": "Filtro de aire. Renault Duster I 2.0 16V F4R (incl. 4x4), 10/11 a 01/18. Catálogo WIX global (datos europeos/TecDoc).",
+   "motorVersion": "2.0L F4R"
+  },
+  {
+   "marca": "renault",
+   "modelo": "oroch",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "WA6595",
+   "referencias": [],
+   "fuente": "WIX WA6595",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wa6595_wix.html",
+   "aplicabilidad": "Filtro de aire. Renault Oroch 1.6 16V Flex (Expression/Dynamique) K4M, desde 09/15 (sin fecha de término; la página lista 1.6 SCe H4M desde 08/22). Catálogo WIX global.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "WA6595",
+   "referencias": [],
+   "fuente": "WIX WA6595",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wa6595_wix.html",
+   "aplicabilidad": "Filtro de aire. Renault Kangoo II 1.6 16V K4M 830 desde 02/08 y Kangoo/Kangoo Express 1.6i 16V K4M-730/706 desde 02/08 (sin fecha de término en la página; tope 2021 puesto por fin de Kangoo II). Catálogo WIX global (datos europeos).",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "WP6990",
+   "referencias": [],
+   "fuente": "WIX WP6990",
+   "url": "https://www.wixfilters.com/en-ap/catalog/results/product.html/wp6990_wix.html",
+   "aplicabilidad": "Filtro de habitáculo (partículas). Dacia/Renault Duster I 1.6 16V K4M 690/696/606/616, 04/10 a 01/18. Datos europeos (Duster I europeo); verificar en Duster fabricado en Brasil/Colombia.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "WP6990",
+   "referencias": [],
+   "fuente": "WIX WP6990",
+   "url": "https://www.wixfilters.com/en-ap/catalog/results/product.html/wp6990_wix.html",
+   "aplicabilidad": "Filtro de habitáculo (partículas). Dacia/Renault Duster I 2.0 16V F4R (incl. 4x4), 02/12 a 01/18. Datos europeos; verificar en Duster sudamericano.",
+   "motorVersion": "2.0L F4R"
+  },
+  {
+   "marca": "renault",
+   "modelo": "captur",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "WP2110",
+   "referencias": [],
+   "fuente": "WIX WP2110",
+   "url": "https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html",
+   "aplicabilidad": "Filtro de habitáculo. Renault Captur (J5, H5) 2.0 16V F4R desde 01/17. Catálogo WIX global.",
+   "motorVersion": "2.0L F4R"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "WP2037",
+   "referencias": [],
+   "fuente": "WIX WP2037",
+   "url": "https://www.wixfilters.com/en-eu/catalog/results/product.html/wp2037_wix.html",
+   "aplicabilidad": "Filtro de habitáculo carbón activado. Renault Mégane III 1.6 16V K4M 848/858, 11/08 a 08/15 (y K4M 848/858 desde 01/13). Catálogo WIX Europa.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "WP2037",
+   "referencias": [],
+   "fuente": "WIX WP2037",
+   "url": "https://www.wixfilters.com/en-eu/catalog/results/product.html/wp2037_wix.html",
+   "aplicabilidad": "Filtro de habitáculo carbón activado. Renault Mégane III 2.0 16V RS F4R 874 desde 12/09 y 2.0 16V TCe F4R 870/872 01/09-08/15. Ojo: estas versiones F4R son turbo (RS/TCe); catálogo WIX Europa.",
+   "motorVersion": "2.0L F4R"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2016
+   ],
+   "codigo": "WA9655",
+   "referencias": [],
+   "fuente": "WIX WA9655",
+   "url": "https://www.wixfilters.com/en-eu/catalog/results/product.html/wa9655_wix.html",
+   "aplicabilidad": "Filtro de aire panel. Renault Mégane III 1.6 16V K4M 848/858, 11/08 a 08/15 y desde 01/13 (sin término). También Mégane CC 1.6 16V K4M 858/866. Catálogo WIX Europa.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2016
+   ],
+   "codigo": "WA9655",
+   "referencias": [],
+   "fuente": "WIX WA9655",
+   "url": "https://www.wixfilters.com/en-eu/catalog/results/product.html/wa9655_wix.html",
+   "aplicabilidad": "Filtro de aire panel. Renault Mégane III 2.0 16V TCe F4R 870/872 (01/09-08/15) y 2.0 RS F4R 874 (desde 12/09). Solo versiones turbo F4R; catálogo WIX Europa.",
+   "motorVersion": "2.0L F4R"
+  },
+  {
+   "marca": "renault",
+   "modelo": "captur",
+   "categoria": "Filtro Aire",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "WA9830",
+   "referencias": [],
+   "fuente": "WIX WA9830",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wa9830_wix.html",
+   "aplicabilidad": "Filtro de aire. Renault Captur (J5, H5) 2.0 16V F4R desde 01/17. Catálogo WIX global.",
+   "motorVersion": "2.0L F4R"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Bujias",
+   "años": [
+    2013,
+    2018
+   ],
+   "codigo": "0 242 235 666",
+   "referencias": [
+    "7700500180"
+   ],
+   "fuente": "Bosch 0 242 235 666 (tienda Autodoc, listado por vehículo con datos TecDoc)",
+   "url": "https://www.auto-doc.ie/car-parts/spark-plug-10251/renault/duster/duster-2011/126380-1-6-16v-hsat",
+   "aplicabilidad": "Bujía para Renault Duster (HS_) 1.6 16V K4M 616 105 hp, 2011-2018; la ficha del producto indica motor K4M 842 y fabricación desde 09/2013. En la misma página figura la bujía original Renault 7700500180. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Bobina",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "48002",
+   "referencias": [
+    "0 986 221 045",
+    "224332597R",
+    "8200568671"
+   ],
+   "fuente": "NGK 48002 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/ignition-coil-10250/renault/duster/duster-2011/126380-1-6-16v-hsat",
+   "aplicabilidad": "Bobina de encendido tipo lápiz, 2 pines, para Renault Duster (HS_) 1.6 16V K4M 616, 2011-2018. En la misma página: Bosch 0 986 221 045 y originales Renault 224332597R / 8200568671 (estos con nota K4M 842 desde 09/2013). Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Termostato",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "TH23389G1",
+   "referencias": [
+    "8200772985"
+   ],
+   "fuente": "Gates TH23389G1 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/thermostat-10195/renault/duster/duster-2011/126380-1-6-16v-hsat",
+   "aplicabilidad": "Termostato 89°C con juntas, sin carcasa, para Renault Duster (HS_) 1.6 16V K4M 616, fabricación hasta 01/2018. Original Renault 8200772985 (89°C) en la misma página. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Bomba Agua",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "21239",
+   "referencias": [
+    "ADBP910012",
+    "60 92 1239",
+    "700 223",
+    "24-1043"
+   ],
+   "fuente": "febi bilstein 21239 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/water-pump-10191/renault/duster/duster-2011/126380-1-6-16v-hsat",
+   "aplicabilidad": "Bomba de agua para Renault Duster (HS_) 1.6 16V K4M 616, 2011-2018. Misma página: Blue Print ADBP910012, SWAG 60 92 1239, Topran 700 223, Metelli 24-1043. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2013,
+    2018
+   ],
+   "codigo": "0 986 280 455",
+   "referencias": [
+    "8200647554",
+    "700 756",
+    "106518"
+   ],
+   "fuente": "Bosch 0 986 280 455 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/crankshaft-sensor-15032/renault/duster/duster-2011/126380-1-6-16v-hsat",
+   "aplicabilidad": "Sensor de cigüeñal (RPM) para Renault Duster (HS_) 1.6 16V K4M 616; la ficha Bosch indica K4M 842 desde 09/2013 y OE 8200647554. Misma página: Topran 700 756, febi 106518. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "duster",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2012,
+    2018
+   ],
+   "codigo": "237310776R",
+   "referencias": [
+    "ADN17249",
+    "23760-00Q0E",
+    "1005779",
+    "33 11 4950"
+   ],
+   "fuente": "Renault (original) 237310776R (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/camshaft-sensor-15033/renault/duster/duster-2011/126380-1-6-16v-hsat",
+   "aplicabilidad": "Sensor de posición de árbol de levas, 3 pines, para Renault Duster (HS_) 1.6 16V K4M 616, 2011-2018. Misma página: Blue Print ADN17249 (OE 23760-00Q0E), febi 1005779, SWAG 33 11 4950. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Termostato",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "TH7159.89J",
+   "referencias": [
+    "810-89K",
+    "8200700092",
+    "8200772985"
+   ],
+   "fuente": "Calorstat by Vernet TH7159.89J (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/thermostat-10195/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Termostato 89°C para Renault Mégane III Hatchback (BZ0/1) 1.6 16V K4M 848/858, 116 hp, 2013-2015. Misma página: Motorad 810-89K (ref. 8200700092, hasta 08/2015); OEM listados 8200772985, 8200700092. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Bujias",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "K20TT",
+   "referencias": [
+    "IK20TT",
+    "0 242 235 666",
+    "7700500180"
+   ],
+   "fuente": "Denso K20TT (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/spark-plug-10251/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Bujía níquel TT para Renault Mégane III Hatchback 1.6 16V, ficha indica motores K4M 838/848/858; vehículo 2013-2015. Misma página: Bosch 0 242 235 666 (K4M 838, hasta 12/2016) y Renault 7700500180. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Bobina",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "48002",
+   "referencias": [
+    "ZS552",
+    "ZS052",
+    "CE20014-12B1",
+    "8200568671"
+   ],
+   "fuente": "NGK 48002 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/ignition-coil-10250/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Bobina de encendido (conector SAE, 4 por motor) para Renault Mégane III Hatchback (BZ0/1) 1.6 16V K4M 848/858, 116 hp, 2013-2015. Misma página: Beru ZS552/ZS052, Delphi CE20014-12B1; OEM listado 8200568671. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Bomba Agua",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "VKPC 86416",
+   "referencias": [
+    "21239",
+    "P842",
+    "PA1043",
+    "506655",
+    "210100753R",
+    "8200582675"
+   ],
+   "fuente": "SKF VKPC 86416 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/water-pump-10191/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Bomba de agua (20 dientes, correa de distribución) para Renault Mégane III Hatchback 1.6 16V K4M 848/858, 2013-2015. Misma página: febi 21239, Hepu P842, Graf PA1043, Valeo 506655; OEM listados 210100753R, 8200582675. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "6PU 009 146-991",
+   "referencias": [
+    "0 986 280 455",
+    "81225",
+    "700 756",
+    "8200647554"
+   ],
+   "fuente": "Hella 6PU 009 146-991 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/crankshaft-sensor-15032/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Sensor de cigüeñal para Renault Mégane III Hatchback 1.6 16V 116 hp (K4M 848/858), 2013-2015; ficha Hella indica K4M858. Misma página: Bosch 0 986 280 455 (OE 8200647554), NTK 81225, Topran 700 756. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "366135",
+   "referencias": [
+    "SS11142",
+    "9.0616",
+    "CS0221",
+    "237310776R",
+    "8200033686"
+   ],
+   "fuente": "Valeo 366135 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/camshaft-sensor-15033/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Sensor de posición de árbol de levas (Hall, sin cable) para Renault Mégane III Hatchback 1.6 16V 116 hp, ficha indica K4M858; vehículo 2013-2015. Misma página: Delphi SS11142, Facet 9.0616, Vernet CS0221; OEM del vehículo 237310776R, 8200033686. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "P 68 050",
+   "referencias": [
+    "FDB4180",
+    "0 986 494 441"
+   ],
+   "fuente": "Brembo P 68 050 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/brake-pad-set-10130/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Pastillas delanteras (sistema ATE/Teves, 155 mm ancho, 18 mm) para Renault Mégane III Hatchback 1.6 16V K4M 858, 116 hp, 2013-2015. Misma página eje delantero: Ferodo FDB4180, Bosch 0 986 494 441. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "GDB1330",
+   "referencias": [
+    "P 68 024",
+    "FDB4260",
+    "0 986 494 387"
+   ],
+   "fuente": "TRW GDB1330 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/brake-pad-set-10130/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Pastillas traseras (sistema TRW, 17 mm) para Renault Mégane III Hatchback 1.6 16V K4M 858, 2013-2015, versión SIN freno de estacionamiento eléctrico. Misma página eje trasero sin EPB: Brembo P 68 024, Ferodo FDB4260; Bosch 0 986 494 387. Con freno eléctrico usar otras (Brembo P 68 041 / Ferodo FDB4435). Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "megane",
+   "categoria": "Disco Del.",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "09.A727.11",
+   "referencias": [
+    "09.A727.14",
+    "DF6072",
+    "DDF1728",
+    "24.0124-0221.1",
+    "0 986 479 C62",
+    "402060010R"
+   ],
+   "fuente": "Brembo 09.A727.11 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/brake-disc-10132/renault/megane/megane-iii-hatchback-bz0/121722-1-6-16v",
+   "aplicabilidad": "Disco delantero ventilado 280 x 24 mm para Renault Mégane III Hatchback 1.6 16V K4M 858, 116 hp, 2013-2015. Misma página: TRW DF6072, Ferodo DDF1728, ATE 24.0124-0221.1, Bosch 0 986 479 C62; OEM listado 402060010R. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "810-83K",
+   "referencias": [
+    "4006042",
+    "V46-99-1386",
+    "8200700094"
+   ],
+   "fuente": "Motorad 810-83K (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/thermostat-10195/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Termostato 83°C con carcasa, sensor y junta para Renault Kangoo II Express (FW) 1.6 16V K4M 830/831/834, 106 hp; la página da rango 2008-2027 (catálogo; tope 2021 puesto por fin de Kangoo II). Misma página: Metzger 4006042 y OE 8200700094. La versión 1.6 16V FLEX KW01 (K4M 834/835) también lista 83°C (Mahle TH 59 83, Motorad 810-83K). Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "0 242 235 666",
+   "referencias": [
+    "K20TT",
+    "0 242 232 802",
+    "0 242 235 912"
+   ],
+   "fuente": "Bosch 0 242 235 666 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/spark-plug-10251/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Bujía para Renault Kangoo II Express (FW) 1.6 16V K4M 830/831/834, 106 hp; ficha Bosch indica fabricación hasta 12/2018. Misma página: Denso K20TT (K4M 834/835/836), Bosch 0 242 232 802 / 0 242 235 912. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Bobina",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "CE20014-12B1",
+   "referencias": [
+    "48002",
+    "ZS552",
+    "8200568671"
+   ],
+   "fuente": "Delphi CE20014-12B1 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/ignition-coil-10250/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Bobina de encendido para Renault Kangoo II Express/Rapid (FW) 1.6 16V K4M 830/831/834; ficha Delphi indica fabricación desde 02/2012 (sin término; tope 2021 puesto por fin de Kangoo II). Misma página: NGK 48002, Beru ZS552; OEM 8200568671. Las Valeo 402353/245104 son hasta 04/2013. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "VKPC 86416",
+   "referencias": [
+    "506655",
+    "21239",
+    "538 0375 10",
+    "R236",
+    "210100753R",
+    "8200582675"
+   ],
+   "fuente": "SKF VKPC 86416 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/water-pump-10191/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Bomba de agua (20 dientes, correa de distribución) para Renault Kangoo II Express (FW) 1.6 16V K4M 830/831/834, 106 hp; la página da rango 2008-2027 (tope 2021 puesto por fin de Kangoo II). Misma página: Valeo 506655, febi 21239, INA 538 0375 10, Dolz R236; OEM 210100753R, 8200582675. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "P 68 033",
+   "referencias": [
+    "GDB3332",
+    "FDB1617",
+    "13.0460-2709.2",
+    "573125J"
+   ],
+   "fuente": "Brembo P 68 033 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/brake-pad-set-10130/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Pastillas delanteras (sistema TRW/Lucas, llanta 14\", 17 mm) para Renault Kangoo II Express (FW) 1.6 16V K4M, versiones con TAMBOR trasero. Misma página: TRW GDB3332, Ferodo FDB1617, ATE 13.0460-2709.2, Jurid 573125J. Versiones llanta 15/16\" con disco trasero usan otras (Brembo P 68 058 / Ferodo FDB4185). Sin años en la ficha; rango 2014-2021 por modelo. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "0 986 494 331",
+   "referencias": [
+    "FDB4186"
+   ],
+   "fuente": "Bosch 0 986 494 331 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/brake-pad-set-10130/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Pastillas traseras para Renault Kangoo II Express (FW) 1.6 16V K4M, SOLO versiones con disco trasero (llanta 15/16\"); ficha Bosch hasta 12/2018. Misma página: Ferodo FDB4186. Las versiones base llevan tambor trasero. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "09.9078.20",
+   "referencias": [
+    "DF6186",
+    "DDF1978",
+    "24.0122-0270.1",
+    "0 986 479 C17"
+   ],
+   "fuente": "Brembo 09.9078.20 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/brake-disc-10132/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Disco delantero ventilado 258 x 22 mm, 4 agujeros, para Renault Kangoo II Express 1.6 16V K4M (versión base 4 pernos). Misma página: TRW DF6186, Ferodo DDF1978, ATE 24.0122-0270.1, Bosch 0 986 479 C17 (hasta 12/2018). Versión de 5 pernos usa disco 280 x 24 (TRW DF6110 / Bosch 0 986 479 555). Sin años en la ficha; rango por modelo. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "254010",
+   "referencias": [
+    "0 986 280 455",
+    "700 756",
+    "8200647554"
+   ],
+   "fuente": "Valeo 254010 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/crankshaft-sensor-15032/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Sensor de cigüeñal 250 ohm para Renault Kangoo II Express 1.6 16V; ficha Valeo indica motores K4M830/831/834/835/836. Misma página: Bosch 0 986 280 455 (hasta 12/2018), Topran 700 756; OEM 8200647554. Sin años en la ficha Valeo; rango por modelo. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "kangoo",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "CU 2418-2",
+   "referencias": [
+    "FP 2418-2",
+    "LA 468/S",
+    "1 987 432 078",
+    "715649",
+    "8201676037",
+    "272770741R"
+   ],
+   "fuente": "MANN-FILTER CU 2418-2 (tienda Autodoc, listado por vehículo)",
+   "url": "https://www.auto-doc.ie/car-parts/air-filter-passenger-compartment-10363/renault/kangoo/kangoo-express-fw0-1/23492-1-6-16v-fw03-fw09-fw0d-fw0u-fw0w-fw13",
+   "aplicabilidad": "Filtro de habitáculo (partículas), juego de 2, bajo consola central, para Renault Kangoo II Express (FW) 1.6 16V K4M 106 hp. Misma página: MANN FP 2418-2 (carbón activado), Mahle LA 468/S, Bosch 1 987 432 078 (hasta 12/2018), Valeo 715649; OEM 8201676037, 272770741R. Sin años en la ficha; rango por modelo. Datos europeos/TecDoc.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "clio",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "WP6990",
+   "referencias": [],
+   "fuente": "WIX WP6990",
+   "url": "https://www.wixfilters.com/en-ap/catalog/results/product.html/wp6990_wix.html",
+   "aplicabilidad": "Filtro de habitáculo (partículas). Renault Clio III / Clio Collection 1.6 16V (GT) K4M 862, 05/09 a 12/14. Solo cubre el año 2014 del rango. Catálogo WIX global.",
+   "motorVersion": "1.6L K4M"
+  },
+  {
+   "marca": "renault",
+   "modelo": "clio",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "WP6990",
+   "referencias": [],
+   "fuente": "WIX WP6990",
+   "url": "https://www.wixfilters.com/en-ap/catalog/results/product.html/wp6990_wix.html",
+   "aplicabilidad": "Filtro de habitáculo (partículas). Renault Clio III 2.0 16V F4R 830 (RS, 147 kW), 05/06 a 12/14. Solo año 2014 del rango. Catálogo WIX global.",
+   "motorVersion": "2.0L F4R"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "duster",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Duster I (HS) lleva tambor trasero: Brembo (https://www.bremboparts.com/europe/en/catalogue/renault-duster-hs-2-0/000055286-1) muestra tambor 228,6 mm y zapatas traseras para Duster 2.0 02/2012-01/2018, y Autodoc lista solo pastillas delanteras para Duster 1.6 K4M. No aplica pastilla trasera salvo versiones con disco trasero no encontradas."
+  },
+  {
+   "modelo": "kangoo",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "En Autodoc (Kangoo II Express 1.6 16V K4M) los productos listados como sensor de árbol de levas parecen sensores de RPM/volante (2 pines); no se encontró un código confiable."
+  },
+  {
+   "modelo": "alaskan",
+   "categoria": "Bomba Agua",
+   "motivo": "Los motores del input (K4M/F4R/H5Ht) no corresponden a los de Alaskan (2.5 QR25 / 2.3 dCi según catálogos); no se encontró página con esos motores."
+  },
+  {
+   "modelo": "alaskan",
+   "categoria": "Filtro Aire",
+   "motivo": "Los motores del input (K4M/F4R/H5Ht) no corresponden a los de Alaskan (2.5 QR25 / 2.3 dCi según catálogos); no se encontró página con esos motores."
+  },
+  {
+   "modelo": "alaskan",
+   "categoria": "Filtro Cabina",
+   "motivo": "Los motores del input (K4M/F4R/H5Ht) no corresponden a los de Alaskan (2.5 QR25 / 2.3 dCi según catálogos); no se encontró página con esos motores."
+  },
+  {
+   "modelo": "alaskan",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Los motores del input (K4M/F4R/H5Ht) no corresponden a los de Alaskan (2.5 QR25 / 2.3 dCi según catálogos); no se encontró página con esos motores."
+  },
+  {
+   "modelo": "alaskan",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Los motores del input (K4M/F4R/H5Ht) no corresponden a los de Alaskan (2.5 QR25 / 2.3 dCi según catálogos); no se encontró página con esos motores."
+  },
+  {
+   "modelo": "alaskan",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Los motores del input (K4M/F4R/H5Ht) no corresponden a los de Alaskan (2.5 QR25 / 2.3 dCi según catálogos); no se encontró página con esos motores."
+  },
+  {
+   "modelo": "alaskan",
+   "categoria": "Termostato",
+   "motivo": "Los motores del input (K4M/F4R/H5Ht) no corresponden a los de Alaskan (2.5 QR25 / 2.3 dCi según catálogos); no se encontró página con esos motores."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Bobina",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Bomba Agua",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Bujias",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Filtro Aire",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Filtro Cabina",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "arkana",
+   "categoria": "Termostato",
+   "motivo": "No investigado a fondo por tiempo/límite de consultas. WIX WP2110 (https://www.wixfilters.com/en-mea/catalog/results/product.html/wp2110_wix.html) lista Arkana 1.3 TCe 150 y 1.6 desde 08/19 sin código de motor; no se registró por no nombrar el motor."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Bobina",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Bomba Agua",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Bujias",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Disco Del.",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Pastillas Del.",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "captur",
+   "categoria": "Termostato",
+   "motivo": "Solo se encontraron filtros (WIX) para Captur 2.0 F4R; el 1.6 aparece como H4M o sin código de motor. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "clio",
+   "categoria": "Bobina",
+   "motivo": "Clio IV no trae K4M/F4R en los catálogos revisados (WIX WP2110 lista Clio IV sin K4M/F4R); Clio III K4M/F4R termina en 12/2014. No se encontró código para el rango."
+  },
+  {
+   "modelo": "clio",
+   "categoria": "Bomba Agua",
+   "motivo": "Clio IV no trae K4M/F4R en los catálogos revisados (WIX WP2110 lista Clio IV sin K4M/F4R); Clio III K4M/F4R termina en 12/2014. No se encontró código para el rango."
+  },
+  {
+   "modelo": "clio",
+   "categoria": "Bujias",
+   "motivo": "Clio IV no trae K4M/F4R en los catálogos revisados (WIX WP2110 lista Clio IV sin K4M/F4R); Clio III K4M/F4R termina en 12/2014. No se encontró código para el rango."
+  },
+  {
+   "modelo": "clio",
+   "categoria": "Filtro Aire",
+   "motivo": "Clio IV no trae K4M/F4R en los catálogos revisados (WIX WP2110 lista Clio IV sin K4M/F4R); Clio III K4M/F4R termina en 12/2014. No se encontró código para el rango."
+  },
+  {
+   "modelo": "clio",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Clio IV no trae K4M/F4R en los catálogos revisados (WIX WP2110 lista Clio IV sin K4M/F4R); Clio III K4M/F4R termina en 12/2014. No se encontró código para el rango."
+  },
+  {
+   "modelo": "clio",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Clio IV no trae K4M/F4R en los catálogos revisados (WIX WP2110 lista Clio IV sin K4M/F4R); Clio III K4M/F4R termina en 12/2014. No se encontró código para el rango."
+  },
+  {
+   "modelo": "clio",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Clio IV no trae K4M/F4R en los catálogos revisados (WIX WP2110 lista Clio IV sin K4M/F4R); Clio III K4M/F4R termina en 12/2014. No se encontró código para el rango."
+  },
+  {
+   "modelo": "clio",
+   "categoria": "Termostato",
+   "motivo": "Clio IV no trae K4M/F4R en los catálogos revisados (WIX WP2110 lista Clio IV sin K4M/F4R); Clio III K4M/F4R termina en 12/2014. No se encontró código para el rango."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Bujias",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Disco Del.",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Pastillas Del.",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "koleos",
+   "categoria": "Termostato",
+   "motivo": "No se encontró página que liste Koleos con K4M/F4R (Koleos II usa otros motores); no se buscó más por tiempo."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Bobina",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Bomba Agua",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Bujias",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Filtro Cabina",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "oroch",
+   "categoria": "Termostato",
+   "motivo": "No investigado por tiempo/límite de consultas (solo filtro de aire WIX WA6595 para 1.6 K4M)."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Bobina",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Bomba Agua",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Bujias",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Filtro Aire",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Filtro Cabina",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Pastillas Tras.",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "symbol",
+   "categoria": "Termostato",
+   "motivo": "WIX WA6595 (aire) y WP2110 (habitáculo) listan Dacia Logan II 1.6 16V K4M-842/K4M 845 desde 11-12/2013; Symbol II es la versión Renault del Logan II pero la página no nombra Symbol, así que no se registró. Resto no investigado por tiempo."
+  },
+  {
+   "modelo": "duster",
+   "categoria": "Bujias",
+   "motivo": "Solo se encontró código para 1.6L K4M; falta versión 2.0L F4R (página Autodoc del Duster 2.0 sin código de motor ni productos útiles)."
+  },
+  {
+   "modelo": "duster",
+   "categoria": "Bobina",
+   "motivo": "Solo se encontró código para 1.6L K4M; falta versión 2.0L F4R (página Autodoc del Duster 2.0 sin código de motor ni productos útiles)."
+  },
+  {
+   "modelo": "duster",
+   "categoria": "Termostato",
+   "motivo": "Solo se encontró código para 1.6L K4M; falta versión 2.0L F4R (página Autodoc del Duster 2.0 sin código de motor ni productos útiles)."
+  },
+  {
+   "modelo": "duster",
+   "categoria": "Bomba Agua",
+   "motivo": "Solo se encontró código para 1.6L K4M; falta versión 2.0L F4R (página Autodoc del Duster 2.0 sin código de motor ni productos útiles)."
+  },
+  {
+   "modelo": "duster",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Solo se encontró código para 1.6L K4M; falta versión 2.0L F4R (página Autodoc del Duster 2.0 sin código de motor ni productos útiles)."
+  },
+  {
+   "modelo": "duster",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Solo se encontró código para 1.6L K4M; falta versión 2.0L F4R (página Autodoc del Duster 2.0 sin código de motor ni productos útiles)."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Termostato",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Bomba Agua",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Bujias",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Bobina",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Pastillas Del.",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  },
+  {
+   "modelo": "megane",
+   "categoria": "Disco Del.",
+   "motivo": "Solo se encontró código para Mégane III 1.6L K4M 2013-2015 (Autodoc); faltan 2010-2012, 2016-2024 y la versión 2.0L F4R."
+  }
+ ]
+}

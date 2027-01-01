@@ -1,0 +1,1507 @@
+{
+ "metadata": {
+  "tema": "Ford",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., Europa, México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "CU 24 006",
+   "referencias": [
+    "AB3919N619AA",
+    "AB3919N619A",
+    "1718 237",
+    "2286591"
+   ],
+   "fuente": "MANN-FILTER CU 24 006",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu24006_mann-filter.html",
+   "aplicabilidad": "Ranger 2012 (TKE/PX) 2.2 TDCi 125/130/150/160 HP desde 04/11 (catálogo MANN internacional; generación PX hasta 2022)",
+   "motorVersion": "2.2L Duratorq"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "CU 24 006",
+   "referencias": [
+    "AB3919N619AA",
+    "AB3919N619A",
+    "1718 237",
+    "2286591"
+   ],
+   "fuente": "MANN-FILTER CU 24 006",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu24006_mann-filter.html",
+   "aplicabilidad": "Ranger 2012 (TKE/PX) 3.2 TDCi 200 HP desde 11/11 (catálogo MANN internacional; generación PX hasta 2022)",
+   "motorVersion": "3.2L Duratorq"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2019,
+    2022
+   ],
+   "codigo": "CU 24 006",
+   "referencias": [
+    "AB3919N619AA",
+    "AB3919N619A",
+    "1718 237",
+    "2286591"
+   ],
+   "fuente": "MANN-FILTER CU 24 006",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu24006_mann-filter.html",
+   "aplicabilidad": "Ranger 2012 (TKE/PX) 2.0 TDCi EcoBlue 131/170/213 HP desde 02/19 (catálogo MANN internacional)",
+   "motorVersion": "2.0L EcoBlue"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2023,
+    2026
+   ],
+   "codigo": "CU 28 009",
+   "referencias": [
+    "MB3B-19N619-CA",
+    "MB3B-19N619-DA",
+    "JX6A-18D483-DA",
+    "2562 952"
+   ],
+   "fuente": "MANN-FILTER CU 28 009",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu28009_mann-filter.html",
+   "aplicabilidad": "Ranger nueva generación (PY / TRA-TRB) 2.0 EcoBlue / 2.0 Bi-Turbo desde 06/22-11/22 (catálogo MANN Australia)",
+   "motorVersion": "2.0L EcoBlue"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "C 22 024",
+   "referencias": [
+    "AB39-9601-AB",
+    "1720 719",
+    "1921 356"
+   ],
+   "fuente": "MANN-FILTER C 22 024",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c22024_mann-filter.html",
+   "aplicabilidad": "Ranger 2012 (TKE/PX) 2.2 TDCi 125/130/150/160 HP desde 04/11 (catálogo MANN Malasia; generación PX hasta 2022)",
+   "motorVersion": "2.2L Duratorq"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "C 22 024",
+   "referencias": [
+    "AB39-9601-AB",
+    "1720 719",
+    "1921 356"
+   ],
+   "fuente": "MANN-FILTER C 22 024",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c22024_mann-filter.html",
+   "aplicabilidad": "Ranger 2012 (TKE/PX) 3.2 TDCi 200 HP desde 11/11 (catálogo MANN Malasia; guía MANN Australia Utes indica PX 2011-2022)",
+   "motorVersion": "3.2L Duratorq"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Aire",
+   "años": [
+    2019,
+    2022
+   ],
+   "codigo": "C 30 039",
+   "referencias": [
+    "5339 890"
+   ],
+   "fuente": "MANN-FILTER C 30 039",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c30039_mann-filter.html",
+   "aplicabilidad": "Ranger 2012 (TKE/PX) 2.0 TDCi EcoBlue 131/170/213 HP desde 09/18-02/19 (catálogo MANN internacional)",
+   "motorVersion": "2.0L EcoBlue"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Aire",
+   "años": [
+    2023,
+    2026
+   ],
+   "codigo": "C 34 001",
+   "referencias": [
+    "MB3G-9601-BA",
+    "2562 972"
+   ],
+   "fuente": "MANN-FILTER C 34 001",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c34001_mann-filter.html",
+   "aplicabilidad": "2.0 EcoBlue (TRB) 170/205 HP desde 11/22; la guía MANN Australia Utes lo asigna a Ranger PY 2.0 Turbo/Bi-Turbo 2022-",
+   "motorVersion": "2.0L EcoBlue"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "HU 7002 z",
+   "referencias": [
+    "BB3Q-6744-BA",
+    "JU2J-6744-AA",
+    "1720 612"
+   ],
+   "fuente": "MANN-FILTER HU 7002 z",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/hu7002z_mann-filter.html",
+   "aplicabilidad": "Ranger PX 2.2 TDCi (TKE) 125/130/150/160 HP desde 04/11 (catálogo MANN Australia)",
+   "motorVersion": "2.2L Duratorq"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "HU 7002 z",
+   "referencias": [
+    "BB3Q-6744-BA",
+    "JU2J-6744-AA",
+    "1720 612"
+   ],
+   "fuente": "MANN-FILTER HU 7002 z",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/hu7002z_mann-filter.html",
+   "aplicabilidad": "Ranger PX 3.2 TDCi (TKE) 200 HP desde 11/11; 3.2 TDdi (PX) 01/11-12/21 (catálogo MANN Australia)",
+   "motorVersion": "3.2L Duratorq"
+  },
+  {
+   "marca": "ford",
+   "modelo": "ranger",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "HU 7002 z",
+   "referencias": [
+    "BB3Q-6744-BA",
+    "JU2J-6744-AA",
+    "1720 612"
+   ],
+   "fuente": "MANN-FILTER HU 7002 z",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/hu7002z_mann-filter.html",
+   "aplicabilidad": "Ranger PX 2.0 TDCi EcoBlue desde 07/18 y Ranger PY/TRB 2.0 EcoBlue desde 06/22-11/22 (catálogo MANN Australia)",
+   "motorVersion": "2.0L EcoBlue"
+  },
+  {
+   "marca": "ford",
+   "modelo": "transit",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "C 28 100",
+   "referencias": [
+    "BK31 9601 BA",
+    "1C15-9601-AC",
+    "1741 635"
+   ],
+   "fuente": "MANN-FILTER C 28 100",
+   "url": "https://www.mann-filter.com/uk-en/catalogue/search-results/product.html/c28100_mann-filter.html",
+   "aplicabilidad": "Transit 2014 (V363) 2.2 TDCi RWD y 4x4, 100/125/135/155 HP, 08/13 a 12/18 (catálogo MANN Reino Unido; para tracción delantera MANN indica C 35 009)",
+   "motorVersion": "2.2L Duratorq"
+  },
+  {
+   "marca": "ford",
+   "modelo": "transit",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "W 7050",
+   "referencias": [
+    "BK2Q-6714-BA",
+    "BK2Q-6714-AA",
+    "1812 551",
+    "2128 722"
+   ],
+   "fuente": "MANN-FILTER W 7050",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/w7050_mann-filter.html",
+   "aplicabilidad": "Transit 2014 2.2 TDCi 125/155 HP, 08/13 a 12/18; la página lista códigos de motor CY14, CYF5, CYFG, USF6, CVF5 (versiones de tracción delantera); verificar en versiones RWD (catálogo MANN Australia)",
+   "motorVersion": "2.2L Duratorq"
+  },
+  {
+   "marca": "ford",
+   "modelo": "transit",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "W 7034",
+   "referencias": [
+    "GK2Q-6714-AA",
+    "2007 929"
+   ],
+   "fuente": "MANN-FILTER W 7034",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/w7034_mann-filter.html",
+   "aplicabilidad": "Transit 2014 2.0 TDCi EcoBlue 105/130/170/185 HP, tracción delantera y RWD, desde 03/16 (catálogo MANN Medio Oriente/África; la guía MANN LCV indica W 7038 para 4x4)",
+   "motorVersion": "2.0L EcoBlue"
+  },
+  {
+   "marca": "ford",
+   "modelo": "mustang",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2023
+   ],
+   "codigo": "FR3Z-9601-A",
+   "referencias": [
+    "FA1918 (Motorcraft, según ford.com)"
+   ],
+   "fuente": "Ford OEM FR3Z-9601-A (tienda CJ Pony Parts)",
+   "url": "https://www.cjponyparts.com/ford-air-filter-mustang-v6-ecoboost-gt/p/ACE38/",
+   "aplicabilidad": "Mustang EcoBoost y GT 2015-2023, V6 2015-2017; no Shelby GT350/GT500 (datos mercado EE.UU.). ford.com muestra FA1918 = FR3Z9601A: https://www.ford.com/product/engine-air-filter-p4000099146",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "f-150",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "KL3Z-19N619-AA",
+   "referencias": [
+    "FL3Z-19N619-A",
+    "FP-79"
+   ],
+   "fuente": "Ford OEM KL3Z-19N619-AA (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-f_150-cabin_air_filter.html",
+   "aplicabilidad": "F-150 2015-2026, incluye 8 Cyl 5.0L Coyote (reemplaza FL3Z-19N619-A / FP-79) (datos mercado EE.UU.)",
+   "motorVersion": "5.0L Coyote V8"
+  },
+  {
+   "marca": "ford",
+   "modelo": "f-150",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "KL3Z-19N619-AA",
+   "referencias": [
+    "FL3Z-19N619-A",
+    "FP-79"
+   ],
+   "fuente": "Ford OEM KL3Z-19N619-AA (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-f_150-cabin_air_filter.html",
+   "aplicabilidad": "F-150 2015-2026, incluye 6 Cyl 3.5L GTDI (EcoBoost) (reemplaza FL3Z-19N619-A / FP-79) (datos mercado EE.UU.)",
+   "motorVersion": "3.5T EcoBoost V6"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Bujias",
+   "años": [
+    2012,
+    2013
+   ],
+   "codigo": "CYFS-12Y-PC",
+   "referencias": [
+    "CYFS-12Y-PCTX (reemplazo)"
+   ],
+   "fuente": "Ford OEM CYFS-12Y-PC (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-spark_plug.html",
+   "aplicabilidad": "Explorer 2012-2013 4 Cyl 2.0L EcoBoost (240PS); reemplazado por CYFS-12Y-PCTX (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Bujias",
+   "años": [
+    2013,
+    2019
+   ],
+   "codigo": "CYFS-12Y-2",
+   "referencias": [
+    "CYFS-12Y-PCTX (reemplazo)"
+   ],
+   "fuente": "Ford OEM CYFS-12Y-2 (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-spark_plug.html",
+   "aplicabilidad": "Explorer 2013-2019 4 Cyl 2.0L EcoBoost (240PS) y 4 Cyl 2.3L TIVCT DI TC; reemplazado por CYFS-12Y-PCTX (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Bujias",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "CYFS-12Y-2",
+   "referencias": [
+    "CYFS-12Y-PCTX (reemplazo)"
+   ],
+   "fuente": "Ford OEM CYFS-12Y-2 (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-spark_plug.html",
+   "aplicabilidad": "Explorer 2013-2019 4 Cyl 2.0L EcoBoost (240PS) y 4 Cyl 2.3L TIVCT DI TC; el 2.3 se ofreció desde 2016 (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Bujias",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "CYFS-12Y-RT3",
+   "referencias": [
+    "SP594 (Motorcraft Iridium)",
+    "CYFS-12Y-PT",
+    "CYFS-092-YPT"
+   ],
+   "fuente": "Ford OEM CYFS-12Y-RT3 / Motorcraft SP594 (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-spark_plug.html",
+   "aplicabilidad": "Explorer 2020-2026 4 Cyl 2.3 L GAS y 6 Cyl 3.0 L (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Termostato",
+   "años": [
+    2013,
+    2016
+   ],
+   "codigo": "CJ5Z-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM CJ5Z-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-thermostat.html",
+   "aplicabilidad": "Escape 2013-2016 4 Cyl 2.0L (EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Termostato",
+   "años": [
+    2017,
+    2019
+   ],
+   "codigo": "FR3Z-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM FR3Z-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-thermostat.html",
+   "aplicabilidad": "Escape 2017-2019 4 Cyl 2.0L EcoBoost (240PS) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Termostato",
+   "años": [
+    2020,
+    2022
+   ],
+   "codigo": "K2GZ-8575-C",
+   "referencias": [
+    "K2GZ-8575-A",
+    "K2GZ-8575-B",
+    "RT-1246",
+    "RT-1244"
+   ],
+   "fuente": "Ford OEM K2GZ-8575-C (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-thermostat.html",
+   "aplicabilidad": "Escape 2020-2022 4 Cyl 2.0 L GAS (EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Termostato",
+   "años": [
+    2023,
+    2026
+   ],
+   "codigo": "P2GZ-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM P2GZ-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-thermostat.html",
+   "aplicabilidad": "Escape 2023-2026 4 Cyl 2.0 L GAS (EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Termostato",
+   "años": [
+    2013,
+    2019
+   ],
+   "codigo": "3M4Z-8575-B",
+   "referencias": [
+    "3M4Z-8575-A",
+    "3M4Z-8575-AB"
+   ],
+   "fuente": "Ford OEM 3M4Z-8575-B (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-thermostat.html",
+   "aplicabilidad": "Escape 2005-2019 4 Cyl 2.5L Duratec (150PS / FFV 170PS) y 2.3L (datos mercado EE.UU.)",
+   "motorVersion": "2.5L Duratec"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Bujias",
+   "años": [
+    2013,
+    2022
+   ],
+   "codigo": "CYFS-12Y-PCTX",
+   "referencias": [
+    "CYFS-12Y-PC",
+    "CYFS-12Y-PCT",
+    "SP-527",
+    "SP-550",
+    "CYFS-12Y-2"
+   ],
+   "fuente": "Ford OEM CYFS-12Y-PCTX (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-spark_plug.html",
+   "aplicabilidad": "Escape 2013-2022 4 Cyl 2.0L EcoBoost (240PS) y 1.5L 3 Cyl; reemplaza CYFS-12Y-2 / SP-527 / SP-550 (datos mercado EE.UU.). Para 2020-2022 2.0L la página lista además CYFS-12Y-RT3",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Bujias",
+   "años": [
+    2013,
+    2023
+   ],
+   "codigo": "AYFS-32Y-RX",
+   "referencias": [
+    "AYFS-32Y-R",
+    "SP-490",
+    "SP-530",
+    "AYSF-32Y-PC"
+   ],
+   "fuente": "Ford OEM AYFS-32Y-RX (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-spark_plug.html",
+   "aplicabilidad": "Escape 2009-2023 2.5L Duratec / Duratec FFV / híbridos 2.5L; reemplaza AYFS-32Y-R, SP-490, SP-530 (datos mercado EE.UU.)",
+   "motorVersion": "2.5L Duratec"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Bomba Agua",
+   "años": [
+    2013,
+    2016
+   ],
+   "codigo": "1S7Z-8501-A",
+   "referencias": [
+    "1S7Z-8501-K (reemplazo)"
+   ],
+   "fuente": "Ford OEM 1S7Z-8501-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-water_pump.html",
+   "aplicabilidad": "Escape 2013-2016 4 Cyl 2.0L (EcoBoost); reemplazado por 1S7Z-8501-K (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Bomba Agua",
+   "años": [
+    2017,
+    2019
+   ],
+   "codigo": "EJ7Z-8501-D",
+   "referencias": [
+    "EJ7Z-8501-H (reemplazo)"
+   ],
+   "fuente": "Ford OEM EJ7Z-8501-D (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-water_pump.html",
+   "aplicabilidad": "Escape 2017-2019 4 Cyl 2.0L EcoBoost (240PS); reemplazado por EJ7Z-8501-H (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Bomba Agua",
+   "años": [
+    2020,
+    2022
+   ],
+   "codigo": "K2GZ-8501-A",
+   "referencias": [],
+   "fuente": "Ford OEM K2GZ-8501-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-water_pump.html",
+   "aplicabilidad": "Escape 2020-2022 4 Cyl 2.0 L GAS (EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Bomba Agua",
+   "años": [
+    2023,
+    2026
+   ],
+   "codigo": "P2GZ-8501-A",
+   "referencias": [],
+   "fuente": "Ford OEM P2GZ-8501-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-water_pump.html",
+   "aplicabilidad": "Escape 2023-2026 4 Cyl 2.0 L GAS (EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "escape",
+   "categoria": "Bomba Agua",
+   "años": [
+    2013,
+    2019
+   ],
+   "codigo": "4S4Z-8501-AA",
+   "referencias": [
+    "4S4Z-8501-E (reemplazo)"
+   ],
+   "fuente": "Ford OEM 4S4Z-8501-AA (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-escape-water_pump.html",
+   "aplicabilidad": "Escape 2005-2019 4 Cyl 2.5L Duratec (150PS / FFV 170PS) y 2.3L; reemplazado por 4S4Z-8501-E (datos mercado EE.UU.)",
+   "motorVersion": "2.5L Duratec"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Termostato",
+   "años": [
+    2012,
+    2013
+   ],
+   "codigo": "AG9Z-8575-B",
+   "referencias": [],
+   "fuente": "Ford OEM AG9Z-8575-B (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-thermostat.html",
+   "aplicabilidad": "Explorer 2012-2013 4 Cyl 2.0L EcoBoost (240PS) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Termostato",
+   "años": [
+    2013,
+    2015
+   ],
+   "codigo": "CJ5Z-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM CJ5Z-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-thermostat.html",
+   "aplicabilidad": "Explorer 2013-2015 4 Cyl 2.0L EcoBoost (240PS) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Termostato",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "FR3Z-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM FR3Z-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-thermostat.html",
+   "aplicabilidad": "Explorer 2016-2019 4 Cyl 2.3L TIVCT DI TC (EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Termostato",
+   "años": [
+    2020,
+    2024
+   ],
+   "codigo": "LB5Z-8575-C",
+   "referencias": [
+    "LB5Z-8575-B"
+   ],
+   "fuente": "Ford OEM LB5Z-8575-C (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-thermostat.html",
+   "aplicabilidad": "Explorer 2020-2024 4 Cyl 2.3 L GAS (EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Termostato",
+   "años": [
+    2024,
+    2026
+   ],
+   "codigo": "P2GZ-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM P2GZ-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-thermostat.html",
+   "aplicabilidad": "Explorer 2024-2026 4 Cyl 2.3 L GAS (EcoBoost); según oemfordpartsoutlet aplica desde 13/05/2024 (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Bomba Agua",
+   "años": [
+    2012,
+    2015
+   ],
+   "codigo": "1S7Z-8501-A",
+   "referencias": [
+    "1S7Z-8501-K (reemplazo)"
+   ],
+   "fuente": "Ford OEM 1S7Z-8501-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-water_pump.html",
+   "aplicabilidad": "Explorer 2012-2015 4 Cyl 2.0L EcoBoost (240PS); reemplazado por 1S7Z-8501-K (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Bomba Agua",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "EJ7Z-8501-D",
+   "referencias": [
+    "EJ7Z-8501-H (reemplazo)"
+   ],
+   "fuente": "Ford OEM EJ7Z-8501-D (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-water_pump.html",
+   "aplicabilidad": "Explorer 2016-2019 4 Cyl 2.3L TIVCT DI TC (EcoBoost); reemplazado por EJ7Z-8501-H (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "explorer",
+   "categoria": "Bomba Agua",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "L1MZ-8501-E",
+   "referencias": [
+    "L1MZ-8501-A",
+    "L1MZ-8501-C",
+    "PW-659"
+   ],
+   "fuente": "Ford OEM L1MZ-8501-E (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-explorer-water_pump.html",
+   "aplicabilidad": "Explorer 2020-2025 4 Cyl 2.3 L GAS (EcoBoost); la página también lista L1MZ-8501-D (2020-2023) y LB5Z-8501-A (2020-2024) para el mismo motor, verificar por VIN (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "FR3Z-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM FR3Z-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-edge-thermostat.html",
+   "aplicabilidad": "Edge 2015-2018 4 Cyl 2.0L EcoBoost (240PS) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Termostato",
+   "años": [
+    2019,
+    2024
+   ],
+   "codigo": "K2GZ-8575-C",
+   "referencias": [
+    "K2GZ-8575-A",
+    "K2GZ-8575-B",
+    "RT-1246",
+    "RT-1244"
+   ],
+   "fuente": "Ford OEM K2GZ-8575-C (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-edge-thermostat.html",
+   "aplicabilidad": "Edge 2019-2024 4 Cyl 2.0L EcoBoost (240PS) / 2.0 L GAS (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Bujias",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "CYFS-12Y-PC",
+   "referencias": [
+    "CYFS-12Y-PCTX (reemplazo)"
+   ],
+   "fuente": "Ford OEM CYFS-12Y-PC (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-edge-spark_plug.html",
+   "aplicabilidad": "Edge 2015-2018 (y 2012-2013) 4 Cyl 2.0L EcoBoost (240PS); reemplazado por CYFS-12Y-PCTX (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Bujias",
+   "años": [
+    2019,
+    2019
+   ],
+   "codigo": "CYFS-12Y-PCT",
+   "referencias": [
+    "CYFS-12Y-PCTX (reemplazo)"
+   ],
+   "fuente": "Ford OEM CYFS-12Y-PCT (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-edge-spark_plug.html",
+   "aplicabilidad": "Edge 2019 4 Cyl 2.0L EcoBoost (240PS); reemplazado por CYFS-12Y-PCTX (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Bujias",
+   "años": [
+    2020,
+    2024
+   ],
+   "codigo": "CYFS-12Y-RT3",
+   "referencias": [
+    "SP594 (Motorcraft Iridium)",
+    "CYFS-12Y-PT",
+    "CYFS-092-YPT"
+   ],
+   "fuente": "Ford OEM CYFS-12Y-RT3 / Motorcraft SP594 (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-edge-spark_plug.html",
+   "aplicabilidad": "Edge 2015-2024 4 Cyl 2.0 L GAS y V6 2.7L (el rótulo '2.0 L GAS' corresponde a años recientes; verificar) (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "EJ7Z-8501-D",
+   "referencias": [
+    "EJ7Z-8501-H (reemplazo)"
+   ],
+   "fuente": "Ford OEM EJ7Z-8501-D (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-edge-water_pump.html",
+   "aplicabilidad": "Edge 2015-2018 4 Cyl 2.0L EcoBoost (240PS); reemplazado por EJ7Z-8501-H; para 2015 también figura EJ7Z-8501-A (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "edge",
+   "categoria": "Bomba Agua",
+   "años": [
+    2019,
+    2024
+   ],
+   "codigo": "K2GZ-8501-A",
+   "referencias": [],
+   "fuente": "Ford OEM K2GZ-8501-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-edge-water_pump.html",
+   "aplicabilidad": "Edge 2019-2024 4 Cyl 2.0L EcoBoost (240PS) / 2.0 L GAS (datos mercado EE.UU.)",
+   "motorVersion": "2.0T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "f-150",
+   "categoria": "Termostato",
+   "años": [
+    2011,
+    2025
+   ],
+   "codigo": "BR3Z-8575-F",
+   "referencias": [
+    "BR3Z-8575-C",
+    "BR3Z-8575-E",
+    "RT-1217",
+    "RT-1227"
+   ],
+   "fuente": "Ford OEM BR3Z-8575-F (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-f_150-thermostat.html",
+   "aplicabilidad": "F-150 2011-2025 8 Cyl 5.0L Coyote / 5.0L MOD DOHC / 5.0 FLEX (datos mercado EE.UU.)",
+   "motorVersion": "5.0L Coyote V8"
+  },
+  {
+   "marca": "ford",
+   "modelo": "f-150",
+   "categoria": "Termostato",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "BL3Z-8575-B",
+   "referencias": [
+    "BL3Z-8575-A",
+    "RT-1213"
+   ],
+   "fuente": "Ford OEM BL3Z-8575-B (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-f_150-thermostat.html",
+   "aplicabilidad": "F-150 2011-2023 6 Cyl 3.5L GTDI (EcoBoost) y 3.5L TIVCT; desde 2017 la página lista también HL3Z-8575-B para 3.5 GTDI (datos mercado EE.UU.)",
+   "motorVersion": "3.5T EcoBoost V6"
+  },
+  {
+   "marca": "ford",
+   "modelo": "f-150",
+   "categoria": "Termostato",
+   "años": [
+    2017,
+    2020
+   ],
+   "codigo": "HL3Z-8575-B",
+   "referencias": [
+    "HL3Z-8575-A",
+    "RT-1238"
+   ],
+   "fuente": "Ford OEM HL3Z-8575-B (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-f_150-thermostat.html",
+   "aplicabilidad": "F-150 2017-2020 6 Cyl 3.5L GTDI (EcoBoost 2ª gen.) / 3.5 L GAS (datos mercado EE.UU.)",
+   "motorVersion": "3.5T EcoBoost V6"
+  },
+  {
+   "marca": "ford",
+   "modelo": "f-150",
+   "categoria": "Bomba Agua",
+   "años": [
+    2013,
+    2025
+   ],
+   "codigo": "BR3Z-8501-S",
+   "referencias": [
+    "BR3Z-8501-R",
+    "BR3Z-8501-J",
+    "BR3Z-8501-P",
+    "PW-547"
+   ],
+   "fuente": "Ford OEM BR3Z-8501-S (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-f_150-water_pump.html",
+   "aplicabilidad": "F-150 2013-2025 8 Cyl 5.0L Coyote / 5.0 FLEX; reemplaza PW-547 (datos mercado EE.UU.)",
+   "motorVersion": "5.0L Coyote V8"
+  },
+  {
+   "marca": "ford",
+   "modelo": "f-150",
+   "categoria": "Bomba Agua",
+   "años": [
+    2013,
+    2016
+   ],
+   "codigo": "BL3Z-8501-C",
+   "referencias": [
+    "BL3Z-8501-A (2011-2015, polea 4 pernos; reemplazado por ER3Z-8501-C)"
+   ],
+   "fuente": "Ford OEM BL3Z-8501-C (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-f_150-water_pump.html",
+   "aplicabilidad": "F-150 2013-2016 6 Cyl 3.5L GTDI (EcoBoost), para brida de polea de 3 pernos (datos mercado EE.UU.)",
+   "motorVersion": "3.5T EcoBoost V6"
+  },
+  {
+   "marca": "ford",
+   "modelo": "f-150",
+   "categoria": "Bomba Agua",
+   "años": [
+    2018,
+    2020
+   ],
+   "codigo": "JL3Z-8501-B",
+   "referencias": [
+    "HL3Z-8501-A (solo 2017)"
+   ],
+   "fuente": "Ford OEM JL3Z-8501-B (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-f_150-water_pump.html",
+   "aplicabilidad": "F-150 2018-2020 6 Cyl 3.5L GTDI (EcoBoost) / 3.5 L GAS; para 2017 la página lista HL3Z-8501-A (datos mercado EE.UU.)",
+   "motorVersion": "3.5T EcoBoost V6"
+  },
+  {
+   "marca": "ford",
+   "modelo": "mustang",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2023
+   ],
+   "codigo": "FR3Z-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM FR3Z-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-mustang-thermostat.html",
+   "aplicabilidad": "Mustang 2015-2023 4 Cyl 2.3L TIVCT DI TC (EcoBoost) / 2.3 L GAS (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "mustang",
+   "categoria": "Termostato",
+   "años": [
+    2024,
+    2026
+   ],
+   "codigo": "P2GZ-8575-A",
+   "referencias": [],
+   "fuente": "Ford OEM P2GZ-8575-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-mustang-thermostat.html",
+   "aplicabilidad": "Mustang 2024-2026 4 Cyl 2.3 L GAS (EcoBoost; la página no usa la palabra EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "mustang",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2023
+   ],
+   "codigo": "EJ7Z-8501-H",
+   "referencias": [
+    "EJ7Z-8501-B",
+    "EJ7Z-8501-G",
+    "EJ7Z-8501-D",
+    "PW-549",
+    "PW-561"
+   ],
+   "fuente": "Ford OEM EJ7Z-8501-H (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-mustang-water_pump.html",
+   "aplicabilidad": "Mustang 2015-2023 4 Cyl 2.3L TIVCT DI TC (EcoBoost); reemplaza EJ7Z-8501-D/G y Motorcraft PW-549/PW-561 (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  },
+  {
+   "marca": "ford",
+   "modelo": "mustang",
+   "categoria": "Bomba Agua",
+   "años": [
+    2024,
+    2026
+   ],
+   "codigo": "P2GZ-8501-A",
+   "referencias": [],
+   "fuente": "Ford OEM P2GZ-8501-A (catálogo Ford Parts Giant)",
+   "url": "https://www.fordpartsgiant.com/oem-ford-mustang-water_pump.html",
+   "aplicabilidad": "Mustang 2024-2026 4 Cyl 2.3 L GAS (EcoBoost) (datos mercado EE.UU.)",
+   "motorVersion": "2.3T EcoBoost"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "bronco-sport",
+   "categoria": "Bomba Agua",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "bronco-sport",
+   "categoria": "Bujias",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "bronco-sport",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "bronco-sport",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "bronco-sport",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "bronco-sport",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "bronco-sport",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "bronco-sport",
+   "categoria": "Termostato",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ecosport",
+   "categoria": "Bobina",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ecosport",
+   "categoria": "Bomba Agua",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ecosport",
+   "categoria": "Bujias",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ecosport",
+   "categoria": "Pastillas Tras.",
+   "motivo": "EcoSport 2013-2022 usa freno trasero de tambor en la mayoría de versiones; además presupuesto web agotado."
+  },
+  {
+   "modelo": "ecosport",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ecosport",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ecosport",
+   "categoria": "Termostato",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "edge",
+   "categoria": "Bomba Agua",
+   "motivo": "Cubierto solo para 2.0T EcoBoost; falta 2.3T EcoBoost, 2.5L Duratec. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "edge",
+   "categoria": "Bujias",
+   "motivo": "Cubierto solo para 2.0T EcoBoost; falta 2.3T EcoBoost, 2.5L Duratec. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "edge",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "edge",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "edge",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "edge",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "edge",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "edge",
+   "categoria": "Termostato",
+   "motivo": "Cubierto solo para 2.0T EcoBoost; falta 2.3T EcoBoost, 2.5L Duratec. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "escape",
+   "categoria": "Bomba Agua",
+   "motivo": "Cubierto solo para 2.0T EcoBoost, 2.5L Duratec; falta 2.3T EcoBoost. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "escape",
+   "categoria": "Bujias",
+   "motivo": "Cubierto solo para 2.0T EcoBoost, 2.5L Duratec; falta 2.3T EcoBoost. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "escape",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "escape",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "escape",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "escape",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "escape",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "escape",
+   "categoria": "Termostato",
+   "motivo": "Cubierto solo para 2.0T EcoBoost, 2.5L Duratec; falta 2.3T EcoBoost. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "explorer",
+   "categoria": "Bomba Agua",
+   "motivo": "Cubierto solo para 2.0T EcoBoost, 2.3T EcoBoost; falta 2.5L Duratec. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "explorer",
+   "categoria": "Bujias",
+   "motivo": "Cubierto solo para 2.0T EcoBoost, 2.3T EcoBoost; falta 2.5L Duratec. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "explorer",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "explorer",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "explorer",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "explorer",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "explorer",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "explorer",
+   "categoria": "Termostato",
+   "motivo": "Cubierto solo para 2.0T EcoBoost, 2.3T EcoBoost; falta 2.5L Duratec. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "f-150",
+   "categoria": "Bobina",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "f-150",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "f-150",
+   "categoria": "Filtro Aire",
+   "motivo": "Páginas vistas no confiables: fordpartsgiant 2015 lista 7C3Z-9601-A para todos los motores; ford.com FA1883B7/7C3Z9601C '5.0L' sin lista de vehículos. Falta confirmar."
+  },
+  {
+   "modelo": "f-150",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "f-150",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "f-150",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "f-150",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Bobina",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Bomba Agua",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Bujias",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "fiesta",
+   "categoria": "Termostato",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "focus",
+   "categoria": "Bomba Agua",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "focus",
+   "categoria": "Bujias",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "focus",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "focus",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "focus",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "focus",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "focus",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "focus",
+   "categoria": "Termostato",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Bobina",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Bomba Agua",
+   "motivo": "Cubierto solo para 2.3T EcoBoost; falta 2.0T EcoBoost, 2.5L Duratec. Presupuesto de consultas web agotado antes de completar. Nota: Mustang no usa 2.0T ni 2.5L Duratec (revisar motorTexto)."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Filtro Aire",
+   "motivo": "Cubierto solo para 2.3T EcoBoost; falta 2.0T EcoBoost, 2.5L Duratec. Presupuesto de consultas web agotado antes de completar. Nota: Mustang no usa 2.0T ni 2.5L Duratec (revisar motorTexto)."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Filtro Cabina",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "mustang",
+   "categoria": "Termostato",
+   "motivo": "Cubierto solo para 2.3T EcoBoost; falta 2.0T EcoBoost, 2.5L Duratec. Presupuesto de consultas web agotado antes de completar. Nota: Mustang no usa 2.0T ni 2.5L Duratec (revisar motorTexto)."
+  },
+  {
+   "modelo": "ranger",
+   "categoria": "Bomba Agua",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ranger",
+   "categoria": "Disco Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ranger",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ranger",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ranger",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ranger",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "ranger",
+   "categoria": "Termostato",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "territory",
+   "categoria": "Bomba Agua",
+   "motivo": "El texto de motor de entrada (2.0T/2.3T EcoBoost / 2.5L Duratec) no corresponde a los motores de Territory (1.5T/1.8T); no se buscó para no asignar códigos de otro motor. Revisar motorTexto."
+  },
+  {
+   "modelo": "territory",
+   "categoria": "Bujias",
+   "motivo": "El texto de motor de entrada (2.0T/2.3T EcoBoost / 2.5L Duratec) no corresponde a los motores de Territory (1.5T/1.8T); no se buscó para no asignar códigos de otro motor. Revisar motorTexto."
+  },
+  {
+   "modelo": "territory",
+   "categoria": "Disco Del.",
+   "motivo": "El texto de motor de entrada (2.0T/2.3T EcoBoost / 2.5L Duratec) no corresponde a los motores de Territory (1.5T/1.8T); no se buscó para no asignar códigos de otro motor. Revisar motorTexto."
+  },
+  {
+   "modelo": "territory",
+   "categoria": "Pastillas Del.",
+   "motivo": "El texto de motor de entrada (2.0T/2.3T EcoBoost / 2.5L Duratec) no corresponde a los motores de Territory (1.5T/1.8T); no se buscó para no asignar códigos de otro motor. Revisar motorTexto."
+  },
+  {
+   "modelo": "territory",
+   "categoria": "Pastillas Tras.",
+   "motivo": "El texto de motor de entrada (2.0T/2.3T EcoBoost / 2.5L Duratec) no corresponde a los motores de Territory (1.5T/1.8T); no se buscó para no asignar códigos de otro motor. Revisar motorTexto."
+  },
+  {
+   "modelo": "territory",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "El texto de motor de entrada (2.0T/2.3T EcoBoost / 2.5L Duratec) no corresponde a los motores de Territory (1.5T/1.8T); no se buscó para no asignar códigos de otro motor. Revisar motorTexto."
+  },
+  {
+   "modelo": "territory",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "El texto de motor de entrada (2.0T/2.3T EcoBoost / 2.5L Duratec) no corresponde a los motores de Territory (1.5T/1.8T); no se buscó para no asignar códigos de otro motor. Revisar motorTexto."
+  },
+  {
+   "modelo": "territory",
+   "categoria": "Termostato",
+   "motivo": "El texto de motor de entrada (2.0T/2.3T EcoBoost / 2.5L Duratec) no corresponde a los motores de Territory (1.5T/1.8T); no se buscó para no asignar códigos de otro motor. Revisar motorTexto."
+  },
+  {
+   "modelo": "transit",
+   "categoria": "Bomba Agua",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "transit",
+   "categoria": "Filtro Aceite",
+   "motivo": "Cubierto solo para 2.0L EcoBlue, 2.2L Duratorq; falta 3.2L Duratorq. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "transit",
+   "categoria": "Filtro Aire",
+   "motivo": "Cubierto solo para 2.2L Duratorq; falta 2.0L EcoBlue, 3.2L Duratorq. Presupuesto de consultas web agotado antes de completar."
+  },
+  {
+   "modelo": "transit",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "transit",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "transit",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  },
+  {
+   "modelo": "transit",
+   "categoria": "Termostato",
+   "motivo": "No investigado: el presupuesto compartido de consultas web (400/h) se agotó a mitad de la búsqueda."
+  }
+ ]
+}

@@ -1,0 +1,1135 @@
+{
+ "metadata": {
+  "tema": "Volkswagen",
+  "fecha": "2027-01-01",
+  "notas": [
+   "Filtros: catálogo web MANN-FILTER Brasil (mercado sudamericano).",
+   "Vento 2014-2022 en Chile/México es el Polo sedán con motor 1.6 MSI; el motorTexto de entrada (2.0 8v/1.8T/2.5) corresponde a Bora/Jetta A4/A5, por lo que no se usaron códigos de Vento 1.6.",
+   "Presupuesto compartido de WebFetch (400/hora) se agotó varias veces; búsqueda detenida a ~60 min."
+  ],
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., Europa, México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "modelo": "amarok",
+   "categoria": "Filtro Aire",
+   "años": [
+    2011,
+    2019
+   ],
+   "codigo": "C 31 003/1",
+   "referencias": [
+    "2H0 129 620 A"
+   ],
+   "fuente": "MANN-FILTER C 31 003/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c31003/1_mann-filter.html",
+   "aplicabilidad": "Amarok (2H) 2.0 16V TDI Diesel, motores CDCA (120 kW, 01/10-04/12), CDBA/CNFA (90 kW, 04/11-05/12), CNFB (103 kW, 07/12-10/16), CNEA/CSHA (132 kW, 04/12-07/19). Catálogo MANN Brasil.",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2011,
+    2019
+   ],
+   "codigo": "CU 2842",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2842",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2842_mann-filter.html",
+   "aplicabilidad": "Amarok (2H) 2.0 16V TDI Diesel, motores CDCA (01/10-04/12), CDBA/CNFA (04/11-05/12), CNFB (07/12-10/16), CNEA/CSHA (04/12-07/19). Catálogo MANN Brasil.",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Filtro Aire",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "C 22 035/1",
+   "referencias": [
+    "04C 129 620 A"
+   ],
+   "fuente": "MANN-FILTER C 22 035/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c22035/1_mann-filter.html",
+   "aplicabilidad": "Polo 1.0 12V Turbo Flex TSI EA211 3 cil. (94 kW) desde 09/17 y Polo VI (AW) 1.0 TSI EA211 (85 kW) desde 07/22. Fecha abierta ('→'). Catálogo MANN Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2022
+   ],
+   "codigo": "C 22 035/1",
+   "referencias": [
+    "04C 129 620 A"
+   ],
+   "fuente": "MANN-FILTER C 22 035/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c22035/1_mann-filter.html",
+   "aplicabilidad": "Golf VII (5G1/BA5) 1.0 TSI, motores CHZD/DKRF (85 kW) desde 05/15, CHZK (63 kW) desde 01/17, DHSA/DHSB (92 kW) desde 01/16. Fecha abierta ('→'); año final limitado al rango del modelo. Catálogo MANN Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Filtro Aire",
+   "años": [
+    2013,
+    2019
+   ],
+   "codigo": "C 27 009",
+   "referencias": [
+    "04E 129 620"
+   ],
+   "fuente": "MANN-FILTER C 27 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c27009_mann-filter.html",
+   "aplicabilidad": "Golf VII (5G1/BA5) 1.4 16V TSI, motores CHPA/CPTA (103 kW, 10/13-03/17) y 1.4 TSI Flex CZEA/CZDA/CHPB/CUKB (110 kW, 01/17-05/19). Catálogo MANN Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "C 27 009",
+   "referencias": [
+    "04E 129 620"
+   ],
+   "fuente": "MANN-FILTER C 27 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c27009_mann-filter.html",
+   "aplicabilidad": "Jetta (162) 1.4 TSI CZDA/CZTA (110 kW, 02/16-12/17) y Jetta (BU3) 1.4 16V 250 TSI CWLA (110 kW) desde 05/18. Fecha abierta ('→'). La página también lista Jetta 1.4 TSI CAVA/CTHA desde 05/11 (motor EA111, no incluido). Catálogo MANN Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Filtro Aire",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "C 27 009",
+   "referencias": [
+    "04E 129 620"
+   ],
+   "fuente": "MANN-FILTER C 27 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c27009_mann-filter.html",
+   "aplicabilidad": "Taos 1.4 250 TSI Total Flex (CQ1, CL1), motor DJKA, 110 kW, desde 06/21. Catálogo MANN Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "C 27 009",
+   "referencias": [
+    "04E 129 620"
+   ],
+   "fuente": "MANN-FILTER C 27 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c27009_mann-filter.html",
+   "aplicabilidad": "Tiguan I (5N) 1.4 TSI CZDA (05/15-07/18), Tiguan II (AD1) 1.4 TSI CZDA/CZEA/DJVA (01/16-07/18) y Tiguan Allspace 1.4 TSI CWLA (desde 07/17). Catálogo MANN Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Filtro Aire",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "C 27 009",
+   "referencias": [
+    "04E 129 620"
+   ],
+   "fuente": "MANN-FILTER C 27 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c27009_mann-filter.html",
+   "aplicabilidad": "Polo 1.4 16V GTS Flex EA211 (110 kW) desde 11/19. Catálogo MANN Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "CU 26 009",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 26 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26009_mann-filter.html",
+   "aplicabilidad": "Golf VII 1.0 12V DHSA/DHSB (92 kW) desde 01/16; fecha abierta, año final limitado al rango del modelo. Catálogo MANN Brasil.",
+   "marca": "volkswagen",
+   "motorVersion": "1.0T EA211"
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2013,
+    2017
+   ],
+   "codigo": "CU 26 009",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 26 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26009_mann-filter.html",
+   "aplicabilidad": "Golf VII 1.4 16V TSI CHPA/CPTA (103 kW) 10/13-03/17. Catálogo MANN Brasil.",
+   "marca": "volkswagen",
+   "motorVersion": "1.4T EA211"
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2019,
+    2022
+   ],
+   "codigo": "CU 26 009",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 26 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26009_mann-filter.html",
+   "aplicabilidad": "Golf VIII 1.5 TSI DPBA (96 kW) / DPCA (110 kW) desde 07/19; año final limitado al rango del modelo. Catálogo MANN Brasil.",
+   "marca": "volkswagen",
+   "motorVersion": "1.5T EA211"
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 26 009",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 26 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26009_mann-filter.html",
+   "aplicabilidad": "Jetta (BU3) 1.4 16V 250 TSI Total Flex, motor CWLA, 110 kW, desde 05/18. Catálogo MANN Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "CU 26 009",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 26 009",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26009_mann-filter.html",
+   "aplicabilidad": "Tiguan II (AD1) 1.4 TSI CZDA/CZEA/DJVA (01/16-07/18) y Tiguan Allspace 1.4 TSI CWLA (desde 07/17). Catálogo MANN Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "CU 26 021/1",
+   "referencias": [
+    "2Q0 819 644"
+   ],
+   "fuente": "MANN-FILTER CU 26 021/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26021/1_mann-filter.html",
+   "aplicabilidad": "Nivus 1.0 12V TSI Flex, motor DHSB, 94 kW, desde 06/20. Catálogo MANN Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2022,
+    2026
+   ],
+   "codigo": "CU 26 021/1",
+   "referencias": [
+    "2Q0 819 644"
+   ],
+   "fuente": "MANN-FILTER CU 26 021/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26021/1_mann-filter.html",
+   "aplicabilidad": "Polo VI (AW) 1.0 12V Flex TSI EA211 (85 kW) desde 07/22. Ojo: la página de CU 2545/1 lista Polo 1.0 TSI desde 09/17 con fecha abierta; probable cambio de filtro en 2022.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "CU 2545/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2545/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545/1_mann-filter.html",
+   "aplicabilidad": "Polo 1.0 12V Turbo Flex TSI EA211 (94 kW) desde 09/17, fecha abierta en la página; año final 2022 inferido porque CU 26 021/1 aparece para Polo AW 1.0 TSI desde 07/22. Catálogo MANN Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 2545/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2545/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545/1_mann-filter.html",
+   "aplicabilidad": "Virtus 1.0 200 TSI Flex, motor DHSB, 94 kW, desde 01/18. Fecha abierta. Catálogo MANN Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2011,
+    2017
+   ],
+   "codigo": "2H0-698-151-A",
+   "referencias": [
+    "JZZ-698-151-AH",
+    "Cobreq N-293"
+   ],
+   "fuente": "Volkswagen 2H0-698-151-A (catálogo VW Economy Brasil)",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Pastillas de freno delanteras Amarok 2010>2017 (número de serie VW; Economy JZZ-698-151-AH; aftermarket Cobreq N-293). La página no distingue motor.",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2011,
+    2017
+   ],
+   "codigo": "7H0-819-631",
+   "referencias": [
+    "7H0-819-631-A",
+    "JZW-819-653-E",
+    "Fram CFA9881"
+   ],
+   "fuente": "Volkswagen 7H0-819-631 (catálogo VW Economy Brasil)",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Filtro de aire acondicionado (cabina) Amarok 2010>2017 y Touareg 2004>2010. Ojo: la extracción del PDF fue ambigua en el nombre de la fila; el grupo 819 de VW corresponde a ventilación/cabina.",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "DS 1867",
+   "referencias": [
+    "04L906433A",
+    "04L906433B",
+    "MTE 70591",
+    "TSA T080080"
+   ],
+   "fuente": "DS 1867",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1867",
+   "aplicabilidad": "T-Cross 1.0 3 cil. 12v gasolina Turbo TSI, 20 > 26 (catálogo DS Brasil).",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595",
+    "Gauss GS9007"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Jetta 1.4 4 cil. 16v Flex TSI, 18 > (fecha abierta). Catálogo DS Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Nivus 1.0 3 cil. 12v Flex, 21 > (la página no dice TSI, pero el Nivus solo trae 1.0 TSI). Catálogo DS Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Polo 1.0 3 cil. 12v Flex Turbo TSI, 18 > (también MPI y MSI). Catálogo DS Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Polo 1.4 4 cil. 16v Flex Turbo TSI, 18 >; y 1.4 gasolina TSI 20 > 25. Catálogo DS Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "T-Cross 1.0 3 cil. 12v Turbo TSI (gasolina y Flex), 20 > 26. Catálogo DS Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "T-Cross 1.4 4 cil. 16v Flex TSI, 20 > 26. Catálogo DS Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2021,
+    2021
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Taos 1.4 4 cil. 16v Flex, 21 > 21 (el Taos solo trae 1.4 TSI). Catálogo DS Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2017,
+    2021
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Tiguan 1.4 4 cil. 16v Flex Turbo TSI, 17 > 21. Catálogo DS Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Virtus 1.0 3 cil. 12v Flex Turbo TSI, 18 > (fecha abierta). Catálogo DS Brasil.",
+   "motorVersion": "1.0T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "04C907601",
+    "04C907601L",
+    "04C907601K",
+    "MTE 70595"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Virtus 1.4 4 cil. 16v Flex Turbo TSI, 18 > (fecha abierta). Catálogo DS Brasil.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Bujias",
+   "años": [
+    2019,
+    2021
+   ],
+   "codigo": "04E905602D",
+   "referencias": [
+    "NGK 94224"
+   ],
+   "fuente": "NGK 94224 / VW 04E905602D (tienda FCP Euro reproduce la aplicación)",
+   "url": "https://www.fcpeuro.com/products/vw-spark-plug-kit-ngk-04e905612c",
+   "aplicabilidad": "Jetta 2019-2021 1.4L L4 turbo, motores DGXA/DJXA (EA211). Datos del mercado EE.UU.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Bujias",
+   "años": [
+    2019,
+    2021
+   ],
+   "codigo": "04E905602D",
+   "referencias": [
+    "NGK 94224"
+   ],
+   "fuente": "NGK 94224 / VW 04E905602D (tienda FCP Euro reproduce la aplicación)",
+   "url": "https://www.fcpeuro.com/products/vw-spark-plug-kit-ngk-04e905612c",
+   "aplicabilidad": "Golf 2019-2021 1.4L L4 turbo, motor DGXA (EA211). Datos del mercado EE.UU.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Bobina",
+   "años": [
+    2019,
+    2021
+   ],
+   "codigo": "04C-905-110-N",
+   "referencias": [
+    "4C905110E"
+   ],
+   "fuente": "Volkswagen 04C-905-110-N (sitio de repuestos de concesionario VW)",
+   "url": "https://www.wolfsburgpartsdirect.com/parts/volkswagen-ignition-coil-4c905110n",
+   "aplicabilidad": "Bobina Hitachi, Jetta 1.4L y Golf SportWagen 1.4L; años 2019-2021 según el título de la página (no desglosa por modelo). Reemplaza a 4C905110E. Datos del mercado EE.UU.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Bomba Agua",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "43024BHWT",
+   "referencias": [
+    "04E121600CB",
+    "04E121600AL",
+    "04E121600BD",
+    "04E121600P",
+    "URO 04E121600CB",
+    "GMB 180-3070"
+   ],
+   "fuente": "Gates 43024BHWT (tienda finditparts reproduce la aplicación)",
+   "url": "https://www.finditparts.com/products/12504270/gates-43024bhwt",
+   "aplicabilidad": "Bomba de agua (módulo con carcasa de termostato según la ficha, que se contradice) para Jetta 4 cil. 1.4 L 2016-2021 según el resumen de aplicación; la lista 'Fits Vehicles' dice Jetta 2013-2019 y 2021. Datos del mercado EE.UU.",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2018
+   ],
+   "codigo": "CU 2939",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2939",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2939_mann-filter.html",
+   "aplicabilidad": "Tiguan I (5N) 1.4 TSI, motor CZDA, 110 kW, 05/15-07/18. Catálogo MANN Brasil. (Tiguan II / Allspace 1.4 TSI usan CU 26 009.)",
+   "motorVersion": "1.4T EA211",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "kombi",
+   "categoria": "Pastillas/Balatas Del.",
+   "años": [
+    1997,
+    2013
+   ],
+   "codigo": "7X0-698-151",
+   "referencias": [
+    "JZW-698-151-AE",
+    "Bosch 0 986 BB0 254"
+   ],
+   "fuente": "Volkswagen 7X0-698-151 (catálogo VW Economy Brasil 08/2020)",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Pastillas de freno delanteras Kombi 1997>2014 (la fila no nombra motor). Año final limitado al rango del modelo.",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2022
+   ],
+   "codigo": "BIO 9437-D2196",
+   "referencias": [
+    "FMSI 9437-D2196"
+   ],
+   "fuente": "Dacomsa BIO 9437-D2196",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/Todas-las-lineas/BIOCERAMIC-PASTILLAS-DE-FRENO/Pastillas-freno-de-disco-JGO-4-piezas/p/BIO+9437-D2196",
+   "aplicabilidad": "Pastillas delanteras Amarok 2018-2022 con motor 2.0 L 4 cil. (también V6 3.0). Catálogo Dacomsa, mercado México.",
+   "marca": "volkswagen"
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Disco Del.",
+   "años": [
+    2018,
+    2018
+   ],
+   "codigo": "BD6384",
+   "referencias": [],
+   "fuente": "Dacomsa BD6384",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en//BRAKE-ROTOR/p/BD6384",
+   "aplicabilidad": "Disco delantero Amarok Highline 2018, motor 2.0 L 4 cil. DOHC 16 (y 3.0 V6 CRCA); ficha principal dice 'AMAROK 3.0 [2018- ]'. Catálogo Dacomsa, mercado México.",
+   "marca": "volkswagen"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "jetta",
+   "categoria": "Disco Del.",
+   "motivo": "VW Economy 08/2020 da 1K0-615-301-AK (280x22, Fremax BD-5614) para Jetta 2011>2018 y 1K0-615-301-T (288x25, Fremax BD-5615) para Jetta 2005>2018, pero no dice motor; no se asignó a 1.4T EA211."
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Pastillas Del.",
+   "motivo": "VW Economy 08/2020 da 5Q0-698-151-B (Cobreq N-298) para Golf 2013>> sin motor; no se asignó motorVersion."
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Pastillas Tras.",
+   "motivo": "VW Economy da 5Q0-698-451-P / 5Q0-698-451-N (Cobreq N-2000) para Golf 2013>2017; la extracción del PDF lo agrupó con delanteras (el sufijo 698-451 de VW suele ser trasera) y no dice motor."
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Pastillas Del.",
+   "motivo": "VW Economy da 5N0-698-151 (Cobreq N-294) para Tiguan 2009>2017 sin motor; no se asignó motorVersion."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Pastillas Del.",
+   "motivo": "VW Economy da 1J0-698-151-M (Cobreq N-264) y 1J0-698-151-G/1K0-698-151-A (Cobreq N-254) para Bora 2005>2011, sin motor; no se asignó motorVersion."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Disco Del.",
+   "motivo": "VW Economy da 1J0-615-301-M / 1J0-615-301-E (280x22, Bosch 0 986 479 R68) para Bora 2005>2011, sin motor; no se asignó motorVersion."
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró CMP verificable con motor y años para este modelo."
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "amarok",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página de fabricante/concesionario con motor y años para este modelo."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Bujias",
+   "motivo": "No se encontró página de NGK/Bosch con motor y años legible (catálogos JS o PDF Bosch 2019 sin carga)."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró página MANN/otra con este motor."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró CMP verificable con motor y años para este modelo."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "bora",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "escarabajo",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró página de fabricante legible para el 1.6 enfriado por aire (VW Economy solo lista Kombi 1.4 EA111, otro motor)."
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página de fabricante/concesionario con motor y años para este modelo."
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Disco Del.",
+   "motivo": "Sin fuente con motor explícito y años (Dacomsa BD5650 lista Polo 1.0/1.6 MSI 2018 sin decir TSI)."
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró CMP verificable con motor y años para este modelo."
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "golf",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin fuente con motor explícito (VW Economy no nombra motor; Dacomsa de Virtus/T-Cross muestra 1.6 MSI o 1.0 sin decir TSI, y dos FMSI distintos para Virtus 2023)."
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "jetta",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "kombi",
+   "categoria": "Filtro Aire",
+   "motivo": "No se encontró página de fabricante legible para el 1.6 enfriado por aire (VW Economy solo lista Kombi 1.4 EA111, otro motor)."
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página de fabricante/concesionario con motor y años para este modelo."
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Bujias",
+   "motivo": "No se encontró página de NGK/Bosch con motor y años legible (catálogos JS o PDF Bosch 2019 sin carga)."
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Disco Del.",
+   "motivo": "Sin fuente con motor explícito y años (Dacomsa BD5650 lista Polo 1.0/1.6 MSI 2018 sin decir TSI)."
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin fuente con motor explícito (VW Economy no nombra motor; Dacomsa de Virtus/T-Cross muestra 1.6 MSI o 1.0 sin decir TSI, y dos FMSI distintos para Virtus 2023)."
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "nivus",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página de fabricante/concesionario con motor y años para este modelo."
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Bujias",
+   "motivo": "No se encontró página de NGK/Bosch con motor y años legible (catálogos JS o PDF Bosch 2019 sin carga)."
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Disco Del.",
+   "motivo": "Sin fuente con motor explícito y años (Dacomsa BD5650 lista Polo 1.0/1.6 MSI 2018 sin decir TSI)."
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin fuente con motor explícito (VW Economy no nombra motor; Dacomsa de Virtus/T-Cross muestra 1.6 MSI o 1.0 sin decir TSI, y dos FMSI distintos para Virtus 2023)."
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "polo",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página de fabricante/concesionario con motor y años para este modelo."
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Bujias",
+   "motivo": "No se encontró página de NGK/Bosch con motor y años legible (catálogos JS o PDF Bosch 2019 sin carga)."
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Disco Del.",
+   "motivo": "Sin fuente con motor explícito y años (Dacomsa BD5650 lista Polo 1.0/1.6 MSI 2018 sin decir TSI)."
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin fuente con motor explícito (VW Economy no nombra motor; Dacomsa de Virtus/T-Cross muestra 1.6 MSI o 1.0 sin decir TSI, y dos FMSI distintos para Virtus 2023)."
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "t-cross",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página de fabricante/concesionario con motor y años para este modelo."
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Bujias",
+   "motivo": "No se encontró página de NGK/Bosch con motor y años legible (catálogos JS o PDF Bosch 2019 sin carga)."
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Disco Del.",
+   "motivo": "Sin fuente con motor explícito y años (Dacomsa BD5650 lista Polo 1.0/1.6 MSI 2018 sin decir TSI)."
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin fuente con motor explícito (VW Economy no nombra motor; Dacomsa de Virtus/T-Cross muestra 1.6 MSI o 1.0 sin decir TSI, y dos FMSI distintos para Virtus 2023)."
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "taos",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página de fabricante/concesionario con motor y años para este modelo."
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Bujias",
+   "motivo": "No se encontró página de NGK/Bosch con motor y años legible (catálogos JS o PDF Bosch 2019 sin carga)."
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Disco Del.",
+   "motivo": "Sin fuente con motor explícito y años (Dacomsa BD5650 lista Polo 1.0/1.6 MSI 2018 sin decir TSI)."
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "tiguan",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Bobina",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Bomba Agua",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Bujias",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Disco Del.",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Filtro Aire",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Filtro Cabina",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Pastillas Del.",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "vento",
+   "categoria": "Termostato",
+   "motivo": "Vento 2014-2022 (Chile/México) es el Polo sedán 1.6 MSI/1.6; el motorTexto de entrada (2.0 8v/1.8T/2.5) no corresponde, no se usaron códigos."
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Bobina",
+   "motivo": "No se encontró página de fabricante/concesionario con motor y años para este modelo."
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página de fabricante legible con motor y años para este modelo."
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Bujias",
+   "motivo": "No se encontró página de NGK/Bosch con motor y años legible (catálogos JS o PDF Bosch 2019 sin carga)."
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Disco Del.",
+   "motivo": "Sin fuente con motor explícito y años (Dacomsa BD5650 lista Polo 1.0/1.6 MSI 2018 sin decir TSI)."
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin fuente con motor explícito (VW Economy no nombra motor; Dacomsa de Virtus/T-Cross muestra 1.6 MSI o 1.0 sin decir TSI, y dos FMSI distintos para Virtus 2023)."
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin fuente con motor y años (Cobreq N-884 para Virtus 200 TSI traseras aparece en nota de prensa sin años)."
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "DS 1867 solo lista T-Cross TSI (y Polo MPI/MSI); no se encontró CKP verificable para este modelo/motor."
+  },
+  {
+   "modelo": "virtus",
+   "categoria": "Termostato",
+   "motivo": "Sin catálogo público legible con motor (MAHLE/Wahler/MTE son catálogos JS o tiendas); no se encontró código verificable."
+  }
+ ]
+}
