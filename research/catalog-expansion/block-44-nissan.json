@@ -1,0 +1,1877 @@
+{
+ "metadata": {
+  "tema": "Nissan",
+  "fecha": "2027-01-01",
+  "notas": [
+   "Value Advantage = línea de repuestos avalada por Nissan México (catálogo 2024); cada código VA trae su número OE Nissan en la tabla de correspondencia del mismo PDF. Mercado México: confirmar equivalencia con versiones Chile.",
+   "En March/Versa N17/NP300 D22 el freno trasero es de tambor: se registró la zapata bajo 'Pastillas Tras.' y se indica en aplicabilidad."
+  ],
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2016
+   ],
+   "codigo": "DA06M57G9PNW",
+   "referencias": [
+    "410602S790"
+   ],
+   "fuente": "Nissan Value Advantage DA06M57G9PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras NP300 D22 2008-2016, motor KA24DE + YD25DDTI (fila 4x2; hay otra fila 4X4). OE 410602S790.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2016
+   ],
+   "codigo": "DA06M7Z02PNW",
+   "referencias": [
+    "D1060VK190"
+   ],
+   "fuente": "Nissan Value Advantage DA06M7Z02PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras NP300 D22 2008-2016, KA24DE + YD25DDTI + 4X4. OE D1060VK190.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Disco Del.",
+   "años": [
+    2008,
+    2016
+   ],
+   "codigo": "D02069Z00JNW",
+   "referencias": [
+    "40206VJ200"
+   ],
+   "fuente": "Nissan Value Advantage D02069Z00JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Disco delantero NP300 D22 2008-2016, todos los motores. OE 40206VJ200.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2008
+   ],
+   "codigo": "DA06M57G9PNW",
+   "referencias": [
+    "410602S790"
+   ],
+   "fuente": "Nissan Value Advantage DA06M57G9PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras NP300 D22 2008-2016, motor KA24DE + YD25DDTI (fila 4x2; hay otra fila 4X4). OE 410602S790.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2008
+   ],
+   "codigo": "DA06M7Z02PNW",
+   "referencias": [
+    "D1060VK190"
+   ],
+   "fuente": "Nissan Value Advantage DA06M7Z02PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras NP300 D22 2008-2016, KA24DE + YD25DDTI + 4X4. OE D1060VK190.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Disco Del.",
+   "años": [
+    2008,
+    2008
+   ],
+   "codigo": "D02069Z00JNW",
+   "referencias": [
+    "40206VJ200"
+   ],
+   "fuente": "Nissan Value Advantage D02069Z00JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Disco delantero NP300 D22 2008-2016, todos los motores. OE 40206VJ200.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2008
+   ],
+   "codigo": "DA06M57G9PNW",
+   "referencias": [
+    "410602S790"
+   ],
+   "fuente": "Nissan Value Advantage DA06M57G9PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras NP300 D22 2008-2016, motor KA24DE + YD25DDTI (fila 4x2; hay otra fila 4X4). OE 410602S790.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2008
+   ],
+   "codigo": "DA06M7Z02PNW",
+   "referencias": [
+    "D1060VK190"
+   ],
+   "fuente": "Nissan Value Advantage DA06M7Z02PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras NP300 D22 2008-2016, KA24DE + YD25DDTI + 4X4. OE D1060VK190.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Disco Del.",
+   "años": [
+    2008,
+    2008
+   ],
+   "codigo": "D02069Z00JNW",
+   "referencias": [
+    "40206VJ200"
+   ],
+   "fuente": "Nissan Value Advantage D02069Z00JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Disco delantero NP300 D22 2008-2016, todos los motores. OE 40206VJ200.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2008,
+    2016
+   ],
+   "codigo": "DD06M0W72JNW",
+   "referencias": [
+    "D40600W71A",
+    "D4M600W71A"
+   ],
+   "fuente": "Nissan Value Advantage DD06M0W72JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Zapatas traseras (freno de tambor) NP300 D22 2008-2016, motor YD25DDTI. OE D40600W71A / D4M600W71A.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2008,
+    2008
+   ],
+   "codigo": "DD06M7B42JNW",
+   "referencias": [
+    "44060VE426"
+   ],
+   "fuente": "Nissan Value Advantage DD06M7B42JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Zapatas traseras (freno de tambor) NP300 D22 2008-2016, motor KA24DE. OE 44060VE426.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2008,
+    2008
+   ],
+   "codigo": "DD06M0W72JNW",
+   "referencias": [
+    "D40600W71A",
+    "D4M600W71A"
+   ],
+   "fuente": "Nissan Value Advantage DD06M0W72JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Zapatas traseras (freno de tambor) NP300 D22 2008-2016, motor YD25DDTI. OE D40600W71A / D4M600W71A.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "np300-navara",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "AF54M4JM1PNW",
+   "referencias": [
+    "165464JM1A"
+   ],
+   "fuente": "Nissan Value Advantage AF54M4JM1PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Filtro de aire NP300 D23 2014-2024, motor YS23 (también QR25DE). OE 165464JM1A.",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "np300-navara",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "DA06M4KH0PNW",
+   "referencias": [
+    "D10604KH0C"
+   ],
+   "fuente": "Nissan Value Advantage DA06M4KH0PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras NP300 D23 2014-2024, 'Todos' los motores (en México: QR25DE y YS23). OE D10604KH0C.",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "AF54M4JM1PNW",
+   "referencias": [
+    "165464JM1A"
+   ],
+   "fuente": "Nissan Value Advantage AF54M4JM1PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Filtro de aire NP300 D23 2014-2024, motor YS23 (también QR25DE). OE 165464JM1A.",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "DA06M4KH0PNW",
+   "referencias": [
+    "D10604KH0C"
+   ],
+   "fuente": "Nissan Value Advantage DA06M4KH0PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras NP300 D23 2014-2024, 'Todos' los motores (en México: QR25DE y YS23). OE D10604KH0C.",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "march",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2011,
+    2021
+   ],
+   "codigo": "DA06M1HL0PNW",
+   "referencias": [
+    "D10601HL0B"
+   ],
+   "fuente": "Nissan Value Advantage DA06M1HL0PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras March K13 2011-2024, HR16DE (también Versa N17). OE D10601HL0B."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "march",
+   "categoria": "Disco Del.",
+   "años": [
+    2011,
+    2021
+   ],
+   "codigo": "D02061HL0JNW",
+   "referencias": [
+    "402061HL0C"
+   ],
+   "fuente": "Nissan Value Advantage D02061HL0JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Disco delantero March K13 2011-2024, HR16DE. OE 402061HL0C."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "march",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2011,
+    2021
+   ],
+   "codigo": "DD06M1HL0JNW",
+   "referencias": [
+    "D40603VA0B"
+   ],
+   "fuente": "Nissan Value Advantage DD06M1HL0JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Zapatas traseras (freno de tambor) March K13 2011-2024, HR16DE. OE D40603VA0B."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "DA06M1HL0PNW",
+   "referencias": [
+    "D10601HL0B"
+   ],
+   "fuente": "Nissan Value Advantage DA06M1HL0PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras Versa N17 2011-2018, HR16DE. OE D10601HL0B."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2019,
+    2024
+   ],
+   "codigo": "DA06M5RB0PNW",
+   "referencias": [
+    "D10605RB0B"
+   ],
+   "fuente": "Nissan Value Advantage DA06M5RB0PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras Versa N18 2019-2024 (motor no indicado). OE D10605RB0B."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "D02061HL0JNW",
+   "referencias": [
+    "402061HL0C"
+   ],
+   "fuente": "Nissan Value Advantage D02061HL0JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Disco delantero Versa N17 2011-2018, HR16DE. OE 402061HL0C."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "DD06M1HL0JNW",
+   "referencias": [
+    "D40603VA0B"
+   ],
+   "fuente": "Nissan Value Advantage DD06M1HL0JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Zapatas traseras (freno de tambor) Versa N17 2011-2018, HR16DE. OE D40603VA0B."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "kicks",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2024
+   ],
+   "codigo": "DA06M5RB0PNW",
+   "referencias": [
+    "D10605RB0B"
+   ],
+   "fuente": "Nissan Value Advantage DA06M5RB0PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras Kicks P15 2016-2024, HR16DE, excepto versiones SV y SR. OE D10605RB0B."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "x-trail",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "DA06M9N00PNW",
+   "referencias": [
+    "D1M604BA0A"
+   ],
+   "fuente": "Nissan Value Advantage DA06M9N00PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras X-Trail/Rogue T32 2014-2022, QR25DE, versión 2 filas de asientos. OE D1M604BA0A."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "x-trail",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "DA06M4GA0PNW",
+   "referencias": [
+    "D10604GA0A"
+   ],
+   "fuente": "Nissan Value Advantage DA06M4GA0PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras X-Trail/Rogue T32 2014-2022, QR25DE, versión 3 filas de asientos. OE D10604GA0A."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "x-trail",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "DD06M8H38PNW",
+   "referencias": [
+    "D4060JA00J"
+   ],
+   "fuente": "Nissan Value Advantage DD06M8H38PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas traseras X-Trail/Rogue T32 2014-2022, QR25DE. OE D4060JA00J."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "x-trail",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "D02064BA0JNW",
+   "referencias": [
+    "402064BT0B"
+   ],
+   "fuente": "Nissan Value Advantage D02064BA0JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Disco delantero X-Trail/Rogue T32 2014-2022, QR25DE. OE 402064BT0B."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "sentra",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2010,
+    2020
+   ],
+   "codigo": "DD06M8H38PNW",
+   "referencias": [
+    "D4060JA00J"
+   ],
+   "fuente": "Nissan Value Advantage DD06M8H38PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas traseras Sentra B16 2006-2011 y B17 2012-2020, todos los motores. OE D4060JA00J."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "tiida",
+   "categoria": "Disco Del.",
+   "años": [
+    2007,
+    2013
+   ],
+   "codigo": "D0206AZ61JNW",
+   "referencias": [],
+   "fuente": "Nissan Value Advantage D0206AZ61JNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Disco delantero Tiida C11 2006-2013, 'Todos' (catálogo México lista solo MR18DE)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Filtro Aire",
+   "años": [
+    2002,
+    2008
+   ],
+   "codigo": "WA9540",
+   "referencias": [
+    "16546-VM00A",
+    "16546-9S000",
+    "16546-VK501",
+    "16546-9S001",
+    "16546-VK500"
+   ],
+   "fuente": "WIX WA9540",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wa9540_wix.html",
+   "aplicabilidad": "Pick Up / Navara D22 2.5 dCi YD25DDTi 98 kW desde 03/02 (abierto); año final = fin del modelo en la lista.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Filtro Aire",
+   "años": [
+    2008,
+    2016
+   ],
+   "codigo": "WA9540",
+   "referencias": [
+    "16546-VM00A",
+    "16546-9S000",
+    "16546-VK501",
+    "16546-9S001",
+    "16546-VK500"
+   ],
+   "fuente": "WIX WA9540",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wa9540_wix.html",
+   "aplicabilidad": "NP300 Pick Up 2.5 dCi 98 kW desde 04/08 (página abierta '→'; fin 2016 inferido por término NP300 D22 en catálogo Nissan México).",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "np300-navara",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "WA9875",
+   "referencias": [
+    "16546-4JA1B",
+    "165464-JM1C",
+    "16546 4JM1A",
+    "16546-4JA1A"
+   ],
+   "fuente": "WIX WA9875",
+   "url": "https://www.wixfilters.com/en-ap/catalog/results/product.html/wa9875_wix.html",
+   "aplicabilidad": "Navara NP300 D23 2.3 dCi YS23DDT (120 kW) / YS23DDTT (140 kW) desde 11/15 (abierto).",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "WA9875",
+   "referencias": [
+    "16546-4JA1B",
+    "165464-JM1C",
+    "16546 4JM1A",
+    "16546-4JA1A"
+   ],
+   "fuente": "WIX WA9875",
+   "url": "https://www.wixfilters.com/en-ap/catalog/results/product.html/wa9875_wix.html",
+   "aplicabilidad": "Navara NP300 D23 2.3 dCi YS23DDT (120 kW) / YS23DDTT (140 kW) desde 11/15 (abierto).",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2002,
+    2008
+   ],
+   "codigo": "WP9376",
+   "referencias": [
+    "27274-EA000"
+   ],
+   "fuente": "WIX WP9376",
+   "url": "https://www.wixfilters.com/en-ap/catalog/results/product.html/wp9376_wix.html",
+   "aplicabilidad": "Navara D22 2.5 Di / Pick Up D22 2.5 dCi YD25DDTi 98 kW desde 02/02-03/02 (abierto).",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2008,
+    2016
+   ],
+   "codigo": "WP9376",
+   "referencias": [
+    "27274-EA000"
+   ],
+   "fuente": "WIX WP9376",
+   "url": "https://www.wixfilters.com/en-ap/catalog/results/product.html/wp9376_wix.html",
+   "aplicabilidad": "NP300 Pick Up 2.5 dCi 98 kW desde 04/08 (abierto; fin 2016 inferido por término NP300 D22).",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "np300-navara",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "WP2180",
+   "referencias": [
+    "27277-6RR0A",
+    "27277-5XA1A",
+    "27277-4KJ0A",
+    "27277-5XA0A",
+    "27277-6UN0A",
+    "27277-6RC0A",
+    "27277-76N0A",
+    "27277-6RF0A"
+   ],
+   "fuente": "WIX WP2180",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wp2180_wix.html",
+   "aplicabilidad": "Navara NP300 D23 2.3 dCi YS23DDT/YS23DDTT desde 11/15 (abierto).",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "np300-navara",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "WP2180",
+   "referencias": [
+    "27277-6RR0A",
+    "27277-5XA1A",
+    "27277-4KJ0A",
+    "27277-5XA0A",
+    "27277-6UN0A",
+    "27277-6RC0A",
+    "27277-76N0A",
+    "27277-6RF0A"
+   ],
+   "fuente": "WIX WP2180",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wp2180_wix.html",
+   "aplicabilidad": "Navara NP300 D23 2.5 DDTi 120 kW desde 01/15 (abierto; código de motor en blanco en la página).",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "WP2180",
+   "referencias": [
+    "27277-6RR0A",
+    "27277-5XA1A",
+    "27277-4KJ0A",
+    "27277-5XA0A",
+    "27277-6UN0A",
+    "27277-6RC0A",
+    "27277-76N0A",
+    "27277-6RF0A"
+   ],
+   "fuente": "WIX WP2180",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wp2180_wix.html",
+   "aplicabilidad": "Navara NP300 D23 2.3 dCi YS23DDT/YS23DDTT desde 11/15 (abierto).",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "WP2180",
+   "referencias": [
+    "27277-6RR0A",
+    "27277-5XA1A",
+    "27277-4KJ0A",
+    "27277-5XA0A",
+    "27277-6UN0A",
+    "27277-6RC0A",
+    "27277-76N0A",
+    "27277-6RF0A"
+   ],
+   "fuente": "WIX WP2180",
+   "url": "https://www.wixfilters.com/en-ph/catalog/results/product.html/wp2180_wix.html",
+   "aplicabilidad": "Navara NP300 D23 2.5 DDTi 120 kW desde 01/15 (abierto; código de motor en blanco en la página).",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Filtro Aire",
+   "años": [
+    2002,
+    2008
+   ],
+   "codigo": "WA11412A",
+   "referencias": [
+    "16546-VM00A",
+    "16546-9S000",
+    "16546-VK501",
+    "16546-9S001",
+    "16546-VK500"
+   ],
+   "fuente": "WIX WA11412A",
+   "url": "https://www.wixfilters.com/en-mea/catalog/results/product.html/wa11412a_wix.html",
+   "aplicabilidad": "Navara/Pick Up D22 2.5 Di / 2.5 dCi YD25DDTi 98 kW desde 02/02-03/02 (abierto). Alternativa a WA9540 (mismos OE).",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Filtro Aire",
+   "años": [
+    2008,
+    2016
+   ],
+   "codigo": "WA11412A",
+   "referencias": [
+    "16546-VM00A",
+    "16546-9S000",
+    "16546-VK501",
+    "16546-9S001",
+    "16546-VK500"
+   ],
+   "fuente": "WIX WA11412A",
+   "url": "https://www.wixfilters.com/en-mea/catalog/results/product.html/wa11412a_wix.html",
+   "aplicabilidad": "NP300 Pick Up 2.5 dCi 98 kW desde 04/08 (abierto; fin 2016 inferido). Alternativa a WA9540.",
+   "motorVersion": "2.5D YD25DDTi"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "np300-navara",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "E1455L",
+   "referencias": [
+    "16546-4JA1A",
+    "16546-4JA1B",
+    "16546-4KV0A",
+    "16 54 64J M1A"
+   ],
+   "fuente": "Hengst E1455L",
+   "url": "https://catalog.hengst.com/en/online-catalog/product/7461310000-01/eu",
+   "aplicabilidad": "Navara NP300 Pick-up D23 2.3 dCi YS23DDT (116/120 kW) desde 01/2015 y YS23DDTT (140 kW) desde 10/2015 (abierto).",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21-np300",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "E1455L",
+   "referencias": [
+    "16546-4JA1A",
+    "16546-4JA1B",
+    "16546-4KV0A",
+    "16 54 64J M1A"
+   ],
+   "fuente": "Hengst E1455L",
+   "url": "https://catalog.hengst.com/en/online-catalog/product/7461310000-01/eu",
+   "aplicabilidad": "Navara NP300 Pick-up D23 2.3 dCi YS23DDT (116/120 kW) desde 01/2015 y YS23DDTT (140 kW) desde 10/2015 (abierto).",
+   "motorVersion": "2.3D YS23"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "juke",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2017
+   ],
+   "codigo": "B1010-1KC0B",
+   "referencias": [
+    "B1010-1KC0C",
+    "B1010-1KC0A"
+   ],
+   "fuente": "Nissan OEM B1010-1KC0B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-juke-water-pump.html",
+   "aplicabilidad": "Kit bomba de agua Juke 2015-2017 1.6L MR16DDT (reemplazado por B1010-1KC0C; mercado EE.UU.).",
+   "motorVersion": "1.6T MR16DDT"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "juke",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "21010-BV80A",
+   "referencias": [],
+   "fuente": "Nissan OEM 21010-BV80A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-juke-water-pump.html",
+   "aplicabilidad": "Bomba de agua (Pump Assy-Water) Juke 2014-2016 1.6L MR16DDT (EE.UU.).",
+   "motorVersion": "1.6T MR16DDT"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "juke",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "23731-1KC1A",
+   "referencias": [],
+   "fuente": "Nissan OEM 23731-1KC1A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-juke-camshaft-position-sensor.html",
+   "aplicabilidad": "Sensor posición árbol de levas Juke 2011-2017 1.6L MR16DDT (EE.UU.).",
+   "motorVersion": "1.6T MR16DDT"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "juke",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "21200-ED00A",
+   "referencias": [
+    "21200-ED000"
+   ],
+   "fuente": "Nissan OEM 21200-ED00A",
+   "url": "https://www.nissanpartsdeal.com/parts/nissan-thermostat~21200-ed00a.html",
+   "aplicabilidad": "Termostato Juke 2011-2017 1.6L MR16DDT (también Versa HR16DE 2008-2021, Kicks 2021). Reemplaza 21200-ED000.",
+   "motorVersion": "1.6T MR16DDT"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "juke",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "D4M60-9N00B",
+   "referencias": [
+    "D4M60-9N00A"
+   ],
+   "fuente": "Nissan OEM D4M60-9N00B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-juke-brake-pad-set.html",
+   "aplicabilidad": "Pastillas traseras Juke 2011-2017 1.6L MR16DDT versiones Base/S/SV/SL/Nismo (EE.UU.).",
+   "motorVersion": "1.6T MR16DDT"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "juke",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "D4060-JA00J",
+   "referencias": [],
+   "fuente": "Nissan OEM D4060-JA00J",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-juke-brake-pad-set.html",
+   "aplicabilidad": "Pastillas traseras Juke 2013-2017 1.6L MR16DDT, solo Nismo / Nismo RS (EE.UU.).",
+   "motorVersion": "1.6T MR16DDT"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "kicks",
+   "categoria": "Bomba Agua",
+   "años": [
+    2018,
+    2024
+   ],
+   "codigo": "21010-5RB0A",
+   "referencias": [],
+   "fuente": "Nissan OEM 21010-5RB0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-kicks-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kicks 2018-2024 1.6L HR16DE (EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "kicks",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2018,
+    2019
+   ],
+   "codigo": "23731-3LM1A",
+   "referencias": [
+    "23731-3LM1C"
+   ],
+   "fuente": "Nissan OEM 23731-3LM1A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-kicks-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor de fase (árbol de levas) Kicks 2018-2019 1.6L HR16DE; reemplazado por 23731-3LM1C."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "kicks",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2020,
+    2024
+   ],
+   "codigo": "23731-3LM1B",
+   "referencias": [
+    "23731-3LM1C",
+    "23731-3LM1A",
+    "23731-EN215",
+    "23731-EN22A"
+   ],
+   "fuente": "Nissan OEM 23731-3LM1B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-kicks-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor árbol de levas Kicks 2020-2024 1.6L; reemplazado por 23731-3LM1C."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "kicks",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2021,
+    2024
+   ],
+   "codigo": "D4060-6CA2B",
+   "referencias": [
+    "D4060-6CA0A",
+    "D4060-6CA0B",
+    "D4060-6CA1A"
+   ],
+   "fuente": "Nissan OEM D4060-6CA2B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-kicks-brake_pad_set.html",
+   "aplicabilidad": "Pastillas de freno de disco (posición no indicada en la página; probablemente traseras) Kicks 2021-2024 SR/SV 1.6L (EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "kicks",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2021
+   ],
+   "codigo": "D1060-5RB0B",
+   "referencias": [
+    "D1060-5RB0A"
+   ],
+   "fuente": "Nissan OEM D1060-5RB0B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-kicks-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kicks 2018-2021 1.6L HR16DE (EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "21010-JA11A",
+   "referencias": [
+    "21010-JA10A"
+   ],
+   "fuente": "Nissan OEM 21010-JA11A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-murano-water_pump.html",
+   "aplicabilidad": "Bomba de agua Murano 2015-2024 3.5L VQ35DE (reemplaza 21010-JA10A; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "21200-9HP0A",
+   "referencias": [
+    "21200-JA10A"
+   ],
+   "fuente": "Nissan OEM 21200-9HP0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-murano-thermostat.html",
+   "aplicabilidad": "Termostato Murano 2008-2024 3.5L VQ35DE (reemplaza 21200-JA10A; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "23731-JA11B",
+   "referencias": [
+    "23731-JA11A"
+   ],
+   "fuente": "Nissan OEM 23731-JA11B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-murano-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor árbol de levas (F/CAM) Murano 2008-2024 3.5L VQ35DE (EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "D1060-3JA0A",
+   "referencias": [],
+   "fuente": "Nissan OEM D1060-3JA0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-murano-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Murano 2015-2020 3.5L VQ35DE (también 2.5 QR25DER híbrido; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2021,
+    2024
+   ],
+   "codigo": "D1060-9UH0A",
+   "referencias": [],
+   "fuente": "Nissan OEM D1060-9UH0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-murano-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Murano 2021-2024 6 cil. 3.5L (página no indica código de motor; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "D4M60-9N00B",
+   "referencias": [
+    "D4M60-9N00A"
+   ],
+   "fuente": "Nissan OEM D4M60-9N00B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-murano-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Murano 2013-2020 3.5L VQ35DE (EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2021,
+    2022
+   ],
+   "codigo": "D4060-9HU0A",
+   "referencias": [],
+   "fuente": "Nissan OEM D4060-9HU0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-murano-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Murano 2021-2022 6 cil. 3.5L (código de motor no indicado; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2022,
+    2024
+   ],
+   "codigo": "D4060-9UH0A",
+   "referencias": [],
+   "fuente": "Nissan OEM D4060-9UH0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-murano-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Murano 2022-2024 6 cil. 3.5L (código de motor no indicado; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "pathfinder",
+   "categoria": "Bomba Agua",
+   "años": [
+    2013,
+    2017
+   ],
+   "codigo": "21010-JA10A",
+   "referencias": [
+    "21010-JA11A"
+   ],
+   "fuente": "Nissan OEM 21010-JA10A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-pathfinder-water_pump.html",
+   "aplicabilidad": "Bomba de agua Pathfinder 2013-2017 3.5L VQ35DE (reemplazada por 21010-JA11A; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "pathfinder",
+   "categoria": "Termostato",
+   "años": [
+    2013,
+    2016
+   ],
+   "codigo": "21200-9HP0A",
+   "referencias": [
+    "21200-JA10A"
+   ],
+   "fuente": "Nissan OEM 21200-9HP0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-pathfinder-thermostat.html",
+   "aplicabilidad": "Termostato Pathfinder 2013-2020 3.5L VQ35DE/VQ35DD (reemplaza 21200-JA10A, listado 2013-2015 VQ35DE); años limitados al periodo VQ35DE.",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "pathfinder",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2013,
+    2016
+   ],
+   "codigo": "23731-JA11B",
+   "referencias": [
+    "23731-JA11A"
+   ],
+   "fuente": "Nissan OEM 23731-JA11B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-pathfinder-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor árbol de levas (F/CAM) Pathfinder 2013-2020 3.5L VQ35DE/VQ35DD; años limitados al periodo VQ35DE.",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "pathfinder",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2013,
+    2016
+   ],
+   "codigo": "D1060-3JA0A",
+   "referencias": [],
+   "fuente": "Nissan OEM D1060-3JA0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-pathfinder-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Pathfinder 2013-2020 (2.5 híbrido QR25DER, 3.5 VQ35DE/VQ35DD; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "pathfinder",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2013,
+    2016
+   ],
+   "codigo": "D4M60-9N00B",
+   "referencias": [
+    "D4M60-9N00A"
+   ],
+   "fuente": "Nissan OEM D4M60-9N00B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-pathfinder-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Pathfinder 2013-2020 (3.5 VQ35DE/VQ35DD; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "murano",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "40206-3JA0A",
+   "referencias": [],
+   "fuente": "Nissan OEM 40206-3JA0A",
+   "url": "https://nissanpartsdeal.com/oem-nissan-murano-brake_disc.html",
+   "aplicabilidad": "Disco delantero Murano 2015-2024 3.5L VQ35DE (también 2.5 QR25DER; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "pathfinder",
+   "categoria": "Disco Del.",
+   "años": [
+    2013,
+    2016
+   ],
+   "codigo": "40206-3JA0A",
+   "referencias": [],
+   "fuente": "Nissan OEM 40206-3JA0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-pathfinder-brake_disc.html",
+   "aplicabilidad": "Disco delantero Pathfinder 2013-2016 (2.5 QR25DER, 3.5 VQ35DE; EE.UU.).",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "pathfinder",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2016
+   ],
+   "codigo": "40206-3JA0C",
+   "referencias": [],
+   "fuente": "Nissan OEM 40206-3JA0C",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-pathfinder-brake_disc.html",
+   "aplicabilidad": "Disco delantero Pathfinder 2015-2020 3.5L VQ35DE/VQ35DD; años limitados al periodo VQ35DE.",
+   "motorVersion": "3.5L VQ35DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "kicks",
+   "categoria": "Disco Del.",
+   "años": [
+    2018,
+    2024
+   ],
+   "codigo": "40206-5RB0A",
+   "referencias": [],
+   "fuente": "Nissan OEM 40206-5RB0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-kicks-brake_disc.html",
+   "aplicabilidad": "Disco delantero Kicks 2018-2024 1.6L HR16DE (EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "kicks",
+   "categoria": "Disco Del.",
+   "años": [
+    2021,
+    2024
+   ],
+   "codigo": "40206-6LE0A",
+   "referencias": [],
+   "fuente": "Nissan OEM 40206-6LE0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-kicks-brake_disc.html",
+   "aplicabilidad": "Disco delantero Kicks 2021-2024 versiones SR/SV 1.6L (EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "40206-1HL0C",
+   "referencias": [
+    "40206-1HL0E",
+    "40206-1HL0B"
+   ],
+   "fuente": "Nissan OEM 40206-1HL0C",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-versa-brake_disc.html",
+   "aplicabilidad": "Disco delantero Versa 2014-2019 1.6L HR16DE (EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Disco Del.",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "40206-5RB0A",
+   "referencias": [],
+   "fuente": "Nissan OEM 40206-5RB0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-versa-brake_disc.html",
+   "aplicabilidad": "Disco delantero Versa 2020-2025 1.6L (código de motor no indicado; EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "B1010-3HC0A",
+   "referencias": [
+    "21010-00Q2D"
+   ],
+   "fuente": "Nissan OEM B1010-3HC0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-versa-water_pump.html",
+   "aplicabilidad": "Bomba de agua Versa 2012-2019 1.6L HR16DE (reemplazada por 21010-00Q2D; EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Bomba Agua",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "21010-5RB0A",
+   "referencias": [],
+   "fuente": "Nissan OEM 21010-5RB0A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-versa-water_pump.html",
+   "aplicabilidad": "Bomba de agua Versa 2020-2025 1.6L (código de motor no indicado; también Kicks 2018-2024 HR16DE; EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "23731-ED02C",
+   "referencias": [
+    "23731-ED03B"
+   ],
+   "fuente": "Nissan OEM 23731-ED02C",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-versa-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor árbol de levas Versa 2014-2019 1.6L HR16DE (reemplazado por 23731-ED03B; EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "versa",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "23731-3LM1C",
+   "referencias": [
+    "23731-3LM1A",
+    "23731-3LM1B",
+    "23731-EN215",
+    "23731-EN22A"
+   ],
+   "fuente": "Nissan OEM 23731-3LM1C",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-versa-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor árbol de levas Versa 2020-2025 1.6L (EE.UU.)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "tiida",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "23731-ED02A",
+   "referencias": [
+    "23731-ED03B"
+   ],
+   "fuente": "Nissan OEM 23731-ED02A",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-versa-camshaft_position_sensor.html",
+   "aplicabilidad": "Página lista Versa 2008-2015 1.6L HR16DE (Versa C11 de EE.UU. = Tiida C11); reemplazado por 23731-ED03B. Verificar por VIN."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "tiida",
+   "categoria": "Termostato",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "21200-ED00A",
+   "referencias": [
+    "21200-ED000"
+   ],
+   "fuente": "Nissan OEM 21200-ED00A",
+   "url": "https://www.nissanpartsdeal.com/parts/nissan-thermostat~21200-ed00a.html",
+   "aplicabilidad": "Página lista Versa 2008-2021 1.6L HR16DE (Versa C11 de EE.UU. = Tiida C11). Verificar por VIN."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "x-trail",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "21010-3TA0B",
+   "referencias": [],
+   "fuente": "Nissan OEM 21010-3TA0B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-rogue-water_pump.html",
+   "aplicabilidad": "Bomba de agua Rogue T32 2014-2020 2.5L QR25DE (EE.UU.; mismo vehículo que X-Trail T32, así lo rotula el catálogo Nissan México)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "x-trail",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "21200-EA000",
+   "referencias": [
+    "21200-6N210"
+   ],
+   "fuente": "Nissan OEM 21200-EA000",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-rogue-thermostat.html",
+   "aplicabilidad": "Termostato (apertura 82 °C) Rogue T32 2014-2020 2.5L QR25DE (EE.UU.; mismo vehículo que X-Trail T32, así lo rotula el catálogo Nissan México)."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "x-trail",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "23731-JA11B",
+   "referencias": [
+    "23731-JA11A",
+    "23731-JA11D"
+   ],
+   "fuente": "Nissan OEM 23731-JA11B",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-rogue-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor árbol de levas (F/CAM) Rogue T32 2014-2020 2.5L QR25DE (EE.UU.; mismo vehículo que X-Trail T32, así lo rotula el catálogo Nissan México). 23731-JA11D listado 2017-2021."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Termostato",
+   "años": [
+    1998,
+    2004
+   ],
+   "codigo": "21200-53J00",
+   "referencias": [
+    "21200-0C82A",
+    "21200-0C811"
+   ],
+   "fuente": "Nissan OEM 21200-53J00",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-frontier-thermostat.html",
+   "aplicabilidad": "Termostato Frontier D22 1998-2004 2.4L KA24DE (EE.UU.; el Frontier D22 es la camioneta Pick-Up D22). Reemplazado por 21200-0C82A.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Bomba Agua",
+   "años": [
+    1998,
+    2004
+   ],
+   "codigo": "21010-86G00",
+   "referencias": [],
+   "fuente": "Nissan OEM 21010-86G00",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-frontier-water_pump.html",
+   "aplicabilidad": "Bomba de agua Frontier D22 1998-2004 2.4L KA24DE (EE.UU.; el Frontier D22 es la camioneta Pick-Up D22).",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    1998,
+    2004
+   ],
+   "codigo": "23731-3S500",
+   "referencias": [],
+   "fuente": "Nissan OEM 23731-3S500",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-frontier-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor posición cigüeñal (Sensor Assembly-Magnet) Frontier D22 1998-2004 2.4L KA24DE (EE.UU.; el Frontier D22 es la camioneta Pick-Up D22). También VG33E.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Pastillas Del.",
+   "años": [
+    1998,
+    2004
+   ],
+   "codigo": "41060-3S590",
+   "referencias": [
+    "D1060-3S500"
+   ],
+   "fuente": "Nissan OEM 41060-3S590",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-frontier-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Frontier D22 1998-2004 2.4L KA24DE (EE.UU.; el Frontier D22 es la camioneta Pick-Up D22). Reemplazado por D1060-3S500.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Filtro Aire",
+   "años": [
+    1998,
+    2004
+   ],
+   "codigo": "16546-86G00",
+   "referencias": [],
+   "fuente": "Nissan OEM 16546-86G00",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-frontier-air_filter.html",
+   "aplicabilidad": "Filtro de aire Frontier D22 1998-2004 2.4L KA24DE (EE.UU.; el Frontier D22 es la camioneta Pick-Up D22).",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Disco Del.",
+   "años": [
+    2000,
+    2004
+   ],
+   "codigo": "40206-9Z000",
+   "referencias": [],
+   "fuente": "Nissan OEM 40206-9Z000",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-frontier-brake_disc.html",
+   "aplicabilidad": "Disco delantero Frontier D22 2000-2004 2.4L KA24DE / 3.3L VG33E (EE.UU.; tracción no indicada).",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Disco Del.",
+   "años": [
+    1998,
+    2001
+   ],
+   "codigo": "40206-3S600",
+   "referencias": [
+    "40206-VJ200"
+   ],
+   "fuente": "Nissan OEM 40206-3S600",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-frontier-brake_disc.html",
+   "aplicabilidad": "Disco delantero Frontier D22 1998-2001 2.4L KA24DE / 3.3L VG33E (EE.UU.; tracción no indicada). Reemplazado por 40206-VJ200.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "d21",
+   "categoria": "Disco Del.",
+   "años": [
+    1998,
+    2001
+   ],
+   "codigo": "40206-2S400",
+   "referencias": [
+    "40206-2S401"
+   ],
+   "fuente": "Nissan OEM 40206-2S400",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-frontier-brake_disc.html",
+   "aplicabilidad": "Disco delantero Frontier D22 1998-2001 2.4L KA24DE / 3.3L VG33E (EE.UU.; tracción no indicada). Reemplazado por 40206-2S401.",
+   "motorVersion": "2.4L KA24DE"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "v16",
+   "categoria": "Filtro Aire",
+   "años": [
+    1991,
+    2009
+   ],
+   "codigo": "AF54MF410PNW",
+   "referencias": [
+    "16546F4101"
+   ],
+   "fuente": "Nissan Value Advantage AF54MF410PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Filtro de aire Tsuru III (B13) 1991-2017, motores GA16DE / GA16DNE (Tsuru B13 = Sentra B13/V16). OE 16546F4101.",
+   "motorVersion": "1.6L (V16)"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "v16",
+   "categoria": "Pastillas Del.",
+   "años": [
+    1991,
+    2009
+   ],
+   "codigo": "DA06M50Y9PNW",
+   "referencias": [
+    "4106072Y25"
+   ],
+   "fuente": "Nissan Value Advantage DA06M50Y9PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras Tsuru III (B13) 1991-2017, todos los motores (Tsuru B13 = Sentra B13/V16). OE 4106072Y25.",
+   "motorVersion": "1.6L (V16)"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "v16",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2017
+   ],
+   "codigo": "AF54MF410PNW",
+   "referencias": [
+    "16546F4101"
+   ],
+   "fuente": "Nissan Value Advantage AF54MF410PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Filtro de aire Tsuru III (B13) 1991-2017, motores GA16DE / GA16DNE (Tsuru B13 = Sentra B13/V16). OE 16546F4101."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "v16",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2010,
+    2017
+   ],
+   "codigo": "DA06M50Y9PNW",
+   "referencias": [
+    "4106072Y25"
+   ],
+   "fuente": "Nissan Value Advantage DA06M50Y9PNW",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/duenos_nissan/value-advantage/catalogo/nissan-2024-catalogo-value_advantage.pdf",
+   "aplicabilidad": "Balatas delanteras Tsuru III (B13) 1991-2017, todos los motores (Tsuru B13 = Sentra B13/V16). OE 4106072Y25."
+  },
+  {
+   "marca": "nissan",
+   "modelo": "v16",
+   "categoria": "Termostato",
+   "años": [
+    1991,
+    1999
+   ],
+   "codigo": "21200-77A63",
+   "referencias": [
+    "21200-77A00"
+   ],
+   "fuente": "Nissan OEM 21200-77A63",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-sentra-thermostat.html",
+   "aplicabilidad": "Termostato Sentra 1991-1999 1.6L GA16DE (Sentra B13/B14 EE.UU. con motor GA16DE; el V16 es el Sentra B13 — en Chile V16 usa GA16DE/GA16DNE, verificar).",
+   "motorVersion": "1.6L (V16)"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "v16",
+   "categoria": "Bomba Agua",
+   "años": [
+    1991,
+    1994
+   ],
+   "codigo": "21010-53Y01",
+   "referencias": [
+    "21010-0M302"
+   ],
+   "fuente": "Nissan OEM 21010-53Y01",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-sentra-water_pump.html",
+   "aplicabilidad": "Bomba de agua Sentra 1991-1994 1.6L GA16DE (J/GA16DE, U/GA16DE), reemplazada por 21010-0M302 (Sentra B13/B14 EE.UU. con motor GA16DE; el V16 es el Sentra B13 — en Chile V16 usa GA16DE/GA16DNE, verificar).",
+   "motorVersion": "1.6L (V16)"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "v16",
+   "categoria": "Bujias",
+   "años": [
+    1991,
+    1999
+   ],
+   "codigo": "22401-50Y06",
+   "referencias": [
+    "22401-55Y16"
+   ],
+   "fuente": "Nissan OEM 22401-50Y06",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-sentra-spark_plug.html",
+   "aplicabilidad": "Bujía Sentra 1991-1999 1.6L GA16DE (Sentra B13/B14 EE.UU. con motor GA16DE; el V16 es el Sentra B13 — en Chile V16 usa GA16DE/GA16DNE, verificar).",
+   "motorVersion": "1.6L (V16)"
+  },
+  {
+   "marca": "nissan",
+   "modelo": "v16",
+   "categoria": "Bujias",
+   "años": [
+    1991,
+    1999
+   ],
+   "codigo": "22401-50Y05",
+   "referencias": [
+    "22401-55Y15"
+   ],
+   "fuente": "Nissan OEM 22401-50Y05",
+   "url": "https://www.nissanpartsdeal.com/oem-nissan-sentra-spark_plug.html",
+   "aplicabilidad": "Bujía (alternativa) Sentra 1991-1999 1.6L GA16DE (Sentra B13/B14 EE.UU. con motor GA16DE; el V16 es el Sentra B13 — en Chile V16 usa GA16DE/GA16DNE, verificar).",
+   "motorVersion": "1.6L (V16)"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "urvan",
+   "categoria": "Pastillas Del.",
+   "motivo": "Catálogo Nissan Value Advantage México lista Urvan E26 2012-2024 DA06M3XA0PNW (OE D10603XA0A) solo para motor QR25DE, que no está en la lista de motores (YS23/YD25DDTi); no se asignó."
+  },
+  {
+   "modelo": "urvan",
+   "categoria": "Zapatas/Pastillas Tras.",
+   "motivo": "Value Advantage México lista zapatas Urvan E26 2012-2024 DD06M7B42JNW (OE 44060VE426) sin indicar motor; no se puede asignar motorVersion."
+  },
+  {
+   "modelo": "tiida",
+   "categoria": "Pastillas Del.",
+   "motivo": "Value Advantage México lista Tiida C11 solo con MR18DE (DA06MAX08PNW básica / DA06MAC20PNW MID+HIGH); no confirmado para HR16DE."
+  },
+  {
+   "modelo": "v16",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Value Advantage México lista para Tsuru B13 solo tambor trasero D320650Y0JNW (OE 43206F4201), no zapatas; no se registró como pastilla."
+  },
+  {
+   "modelo": "v16",
+   "categoria": "Bobina",
+   "motivo": "nissanpartsdeal (Sentra) no lista bobina para GA16DE (encendido por distribuidor en B13); sin código verificado."
+  },
+  {
+   "modelo": "np300-navara",
+   "categoria": "Bomba Agua",
+   "motivo": "navarapart.com.au (vendedor de repuestos originales) muestra 2101000Q4J para Navara D23 NP300 YS23/M9T (VIN MNT, fabricación Tailandia) pero no indica años; no se registró como candidato. URL: https://navarapart.com.au/product/genuine-nissan-navara-d23-np300-m9t-ys23-23l-diesel-water-pump"
+  },
+  {
+   "modelo": "d21-np300",
+   "categoria": "Termostato",
+   "motivo": "Investigación previa en navegador (mahle-thermostats.json) registró MAHLE TX 114 82D para NP300 PICKUP (D22) 2.5 dCi YD25DDTi desde 04.2008, pero la página TecAlliance requiere JavaScript y no se pudo verificar con fetch; no incluido."
+  },
+  {
+   "modelo": "qashqai",
+   "categoria": "(todas)",
+   "motivo": "La lista de motores de entrada (QR25DE / VQ35DE) no corresponde al Qashqai (en catálogos aparece con MR20DD/HR16DE/HR13DDT); no se asignaron códigos. Revisar datos de entrada."
+  },
+  {
+   "modelo": "urvan",
+   "categoria": "Filtro Aire / Filtro Cabina",
+   "motivo": "No se encontró página de fabricante (WIX/MANN/Hengst/Filtron) para NV350 Urvan E26 con YD25DDTi o YS23."
+  },
+  {
+   "modelo": "d21",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "d21-np300",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "d21-np300",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "d21-np300",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "march",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "march",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "march",
+   "categoria": "Termostato",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "np300-navara",
+   "categoria": "Disco Del.",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "np300-navara",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "np300-navara",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "np300-navara",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "np300-navara",
+   "categoria": "Termostato",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "sentra",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "sentra",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "sentra",
+   "categoria": "Termostato",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "tiida",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "tiida",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "urvan",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "urvan",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "urvan",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "urvan",
+   "categoria": "Termostato",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "v16",
+   "categoria": "Disco Del.",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "v16",
+   "categoria": "Filtro Cabina",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "v16",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  },
+  {
+   "modelo": "v16",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin página pública de fabricante/OEM verificada en esta sesión (para diésel YD25/YS23 solo aparecieron tiendas; March/Sentra HR16DE y V16 no figuran en catálogos OEM de EE.UU. con ese motor)."
+  }
+ ]
+}

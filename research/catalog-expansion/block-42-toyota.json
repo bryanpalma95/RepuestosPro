@@ -1,0 +1,797 @@
+{
+ "metadata": {
+  "tema": "Toyota",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Aire",
+   "años": [
+    2005,
+    2013
+   ],
+   "codigo": "WA6733",
+   "referencias": [
+    "17801-54150"
+   ],
+   "fuente": "WIX WA6733",
+   "url": "https://www.wixfilters.com/en-au/catalog/results/product.html/wa6733_wix.html",
+   "aplicabilidad": "Hilux 2.5 D-4D (KUN1, KUN2), motor 2KD-FTV, 88 kW (08/05 a 05/15) y 106 kW (12/07 a 05/15). Año final recortado al rango del modelo (2013).",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Aire",
+   "años": [
+    2001,
+    2005
+   ],
+   "codigo": "WA6733",
+   "referencias": [
+    "17801-54150"
+   ],
+   "fuente": "WIX WA6733",
+   "url": "https://www.wixfilters.com/en-au/catalog/results/product.html/wa6733_wix.html",
+   "aplicabilidad": "Hilux 2.5 D-4D (KDN1), motor 2KD-FTV, 65 kW, 10/01 a 07/05; también Hilux Mighty X 2.4D motor 2L, 08/97 a 07/05.",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "corolla",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "C 24 005",
+   "referencias": [
+    "17801-21050",
+    "17801-0T030",
+    "17801-0M020",
+    "17801-0D060"
+   ],
+   "fuente": "MANN-FILTER C 24 005",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c24005_mann-filter.html",
+   "aplicabilidad": "Corolla XI (E18) 1.8 VVT-i, motor 2ZR-FE, 06/13 a 12/18.",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "auris",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2018
+   ],
+   "codigo": "C 24 005",
+   "referencias": [
+    "17801-21050",
+    "17801-0T030",
+    "17801-0M020",
+    "17801-0D060"
+   ],
+   "fuente": "MANN-FILTER C 24 005",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c24005_mann-filter.html",
+   "aplicabilidad": "Auris II (E180) 1.8 (ZRE186), motor 2ZR-FAE, 08/16 a 12/18; también Auris I (E150) 1.8 16V 2ZR-FAE 02/09 a 12/18. Ojo: la página dice 2ZR-FAE (Valvematic), no 2ZR-FE.",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "yaris",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "C 24 005",
+   "referencias": [
+    "17801-21050",
+    "17801-0T030",
+    "17801-0M020",
+    "17801-0D060"
+   ],
+   "fuente": "MANN-FILTER C 24 005",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c24005_mann-filter.html",
+   "aplicabilidad": "Yaris II (XP9) 1.5, motor 1NZ-FE, 11/05 a 12/14 (solo 2014 dentro del rango del modelo).",
+   "motorVersion": "1.5L 1NZ-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "yaris-sport",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "C 24 005",
+   "referencias": [
+    "17801-21050",
+    "17801-0T030",
+    "17801-0M020",
+    "17801-0D060"
+   ],
+   "fuente": "MANN-FILTER C 24 005",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c24005_mann-filter.html",
+   "aplicabilidad": "Yaris II (XP9) 1.5, motor 1NZ-FE, 11/05 a 12/14 (solo 2014 dentro del rango del modelo).",
+   "motorVersion": "1.5L 1NZ-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Aire",
+   "años": [
+    1991,
+    1995
+   ],
+   "codigo": "C 16 136",
+   "referencias": [
+    "17801-31050",
+    "17801-54080",
+    "17801-54120"
+   ],
+   "fuente": "MANN-FILTER C 16 136",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c16136_mann-filter.html",
+   "aplicabilidad": "HiLux 2.4 D (LN5, LN6, LN8), motor 2L, 08/91 a 03/95.",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Aire",
+   "años": [
+    1995,
+    1998
+   ],
+   "codigo": "C 16 136",
+   "referencias": [
+    "17801-54080"
+   ],
+   "fuente": "MANN-FILTER C 16 136",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c16136_mann-filter.html",
+   "aplicabilidad": "HiLux 2.8 8V aspirado, motor 3L, 01/95 a 08/98 (OE 17801-54080).",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Aire",
+   "años": [
+    1998,
+    2002
+   ],
+   "codigo": "C 16 136",
+   "referencias": [
+    "17801-31050",
+    "17801-54080",
+    "17801-54120"
+   ],
+   "fuente": "MANN-FILTER C 16 136",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c16136_mann-filter.html",
+   "aplicabilidad": "HiLux 2.4 D (LN1) motor 2L 07/98 a 01/02; 2.4 TD 4WD (LN1) motor 2L-T 08/98 a 01/02.",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "land-cruiser",
+   "categoria": "Filtro Aire",
+   "años": [
+    1990,
+    1996
+   ],
+   "codigo": "C 16 136",
+   "referencias": [
+    "17801-31050",
+    "17801-54080",
+    "17801-54120"
+   ],
+   "fuente": "MANN-FILTER C 16 136",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c16136_mann-filter.html",
+   "aplicabilidad": "Land Cruiser 2.4 TD (LJ70 / LJ77), motor 2L-T, 01/90 a 05/96. Serie 70 (no la 80 con 1HZ).",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Aire",
+   "años": [
+    2005,
+    2013
+   ],
+   "codigo": "C 23 107",
+   "referencias": [],
+   "fuente": "MANN-FILTER Utes & LCV Guide (Australia)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/australia/download-hub/document/Mann_Filter_Utes_LCV_Guide.pdf",
+   "aplicabilidad": "HiLux 3.0 D-4D 4WD (KUN26), 2004/2005 en adelante (guía australiana, sin fecha final). Año final recortado al rango del modelo.",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2005,
+    2013
+   ],
+   "codigo": "CU 1919",
+   "referencias": [
+    "CUK 1919",
+    "FP 1919"
+   ],
+   "fuente": "MANN-FILTER Utes & LCV Guide (Australia)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/australia/download-hub/document/Mann_Filter_Utes_LCV_Guide.pdf",
+   "aplicabilidad": "HiLux 3.0 D-4D 4WD (KUN26), 2004/2005 en adelante (guía australiana). Año final recortado al rango del modelo.",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "C 33 017",
+   "referencias": [],
+   "fuente": "MANN-FILTER Utes & LCV Guide (Australia)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/australia/download-hub/document/Mann_Filter_Utes_LCV_Guide.pdf",
+   "aplicabilidad": "HiLux 2.8 D 4WD (GUN126), 2015 en adelante (guía australiana, motor 1GD-FTV por chasis GUN126).",
+   "motorVersion": "2.8D 1GD-FTV",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "CU 22 032",
+   "referencias": [
+    "CUK 22 032",
+    "FP 22 032"
+   ],
+   "fuente": "MANN-FILTER Utes & LCV Guide (Australia)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/australia/download-hub/document/Mann_Filter_Utes_LCV_Guide.pdf",
+   "aplicabilidad": "HiLux 2.8 D 4WD (GUN126), 2015 en adelante (guía australiana).",
+   "motorVersion": "2.8D 1GD-FTV",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hiace",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "CU 22 032",
+   "referencias": [
+    "CUK 22 032",
+    "FP 22 032"
+   ],
+   "fuente": "MANN-FILTER Utes & LCV Guide (Australia)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/australia/download-hub/document/Mann_Filter_Utes_LCV_Guide.pdf",
+   "aplicabilidad": "HiAce 2.8 (GDH300, GDH320), 2019 en adelante (guía australiana; chasis GDH = motor 1GD-FTV).",
+   "motorVersion": "2.8D 1GD-FTV",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2005,
+    2013
+   ],
+   "codigo": "CU 1919",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 1919",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu1919_mann-filter.html",
+   "aplicabilidad": "HiLux 2.5 D-4D (KUN1, KUN2) motor 2KD-FTV 08/05 a 05/15; 3.0 D 4WD (KUN26) motor 1KD-FTV 01/06 a 12/11; 3.0 D-4D (KUN1, KUN2) 1KD-FTV 03/07 a 09/15. Año final recortado al rango del modelo.",
+   "motorVersion": "2.4L-3.0D (Hilux viejo)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "CU 1919",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 1919",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu1919_mann-filter.html",
+   "aplicabilidad": "HiLux 2.4 D (GUN112, GUN122, GUN135), motor 2GD-FTV, desde 05/15 (sin fecha final). Ojo: la guía australiana de MANN da CU 22 032 para el 2.8 GUN126; confirmar medida antes de publicar.",
+   "motorVersion": "2.4D 2GD-FTV",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "4runner",
+   "categoria": "Termostato",
+   "años": [
+    2010,
+    2022
+   ],
+   "codigo": "THT-003",
+   "referencias": [],
+   "fuente": "AISIN THT-003",
+   "url": "https://www.finditparts.com/products/8064763/aisin-tht-003",
+   "aplicabilidad": "Termostato con carcasa Aisin; la página lo lista para Toyota 4Runner 2003-2022 (también FJ Cruiser, Tacoma, Tundra). En thewrenchmonkey.ca figura para 4Runner 2011/2015/2022 4.0L V6 1GR-FE, 82 °C, con empaquetadura. Fuente tienda (no catálogo Aisin).",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "4runner",
+   "categoria": "Bomba Agua",
+   "años": [
+    2010,
+    2024
+   ],
+   "codigo": "WPT-169",
+   "referencias": [],
+   "fuente": "AISIN WPT-169",
+   "url": "https://www.extremeterrain.com/aisin-4runner-engine-water-pump-assembly-wpt-169.html",
+   "aplicabilidad": "Bomba de agua Aisin para 4Runner 2010-2024 motor 4.0L (V6 1GR-FE). Fuente tienda (no catálogo Aisin); la WPT-136 en cambio es para 4Runner 2003-2009.",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "avanza",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "FR27048",
+   "referencias": [],
+   "fuente": "Dacomsa (Autopar) FR27048",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/AUTOPAR-DISC-AND-DRUM-BRAKES/ROTOR/p/FR27048",
+   "aplicabilidad": "Disco de freno delantero ventilado, Toyota Avanza 2016-2021 1.5 L 2NR-VE (Cargo/Premium/LE/XLE). 2013-2015 con motor 3SZ-VE también aplica, pero ese motor no está en la lista.",
+   "motorVersion": "1.5L 2NR-VE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "avanza",
+   "categoria": "Disco Del.",
+   "años": [
+    2022,
+    2025
+   ],
+   "codigo": "FR27080",
+   "referencias": [],
+   "fuente": "Dacomsa (Autopar) FR27080",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/AUTOPAR-DISC-AND-DRUM-BRAKES/ROTORS/p/FR27080",
+   "aplicabilidad": "Disco de freno delantero, Toyota Avanza 2022-2025 1.5 L 2NR-VE (LE/XLE).",
+   "motorVersion": "1.5L 2NR-VE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "avanza",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "M-8671-Z",
+   "referencias": [
+    "FMSI 8671-D1471"
+   ],
+   "fuente": "Dacomsa (Fritec) M-8671-Z",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/All-lines/FRITEC-DISC-BRAKE-PADS/DISC-BRAKE-PAD/p/M-8671-Z",
+   "aplicabilidad": "Pastillas delanteras semimetálicas, Toyota Avanza 2016-2021 1.5 L 2NR-VE. También 2007-2015 con 3SZ-VE (motor fuera de la lista).",
+   "motorVersion": "1.5L 2NR-VE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "avanza",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2022,
+    2024
+   ],
+   "codigo": "SPC-9707-Z",
+   "referencias": [
+    "FMSI 9707-D2479"
+   ],
+   "fuente": "Dacomsa (Fritec) SPC-9707-Z",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/All-lines/FRITEC-DISC-BRAKE-PADS/DISC-BRAKE-PAD/p/SPC-9707-Z",
+   "aplicabilidad": "Pastillas delanteras cerámicas, Toyota Avanza 2022-2024 1.5 L 2NR-VE (LE/XLE).",
+   "motorVersion": "1.5L 2NR-VE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "raize",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2022,
+    2022
+   ],
+   "codigo": "SPC-9707-Z",
+   "referencias": [
+    "FMSI 9707-D2479"
+   ],
+   "fuente": "Dacomsa (Fritec) SPC-9707-Z",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/All-lines/FRITEC-DISC-BRAKE-PADS/DISC-BRAKE-PAD/p/SPC-9707-Z",
+   "aplicabilidad": "Pastillas delanteras cerámicas, Toyota Raize 2022 XLE 1.0 L 1KR-VET (turbo).",
+   "motorVersion": "1.0T 1KR-VET",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2020
+   ],
+   "codigo": "SHD9236-Z",
+   "referencias": [
+    "FMSI 9236-D2006"
+   ],
+   "fuente": "Dacomsa (Fritec) SHD9236-Z",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/FRITEC-DISC-BRAKE-PADS/DISC-BRAKE-PAD/p/SHD9236-Z",
+   "aplicabilidad": "Pastillas delanteras cerámicas HD, Toyota Hilux Doble Cab 2018-2020 2.8 L 2755 cc (diésel, la página no muestra código de motor; 2755 cc corresponde al 1GD-FTV). También Hilux 2.7 2TR-FE 2016-2022.",
+   "motorVersion": "2.8D 1GD-FTV",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "corolla",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "SPC-8781-Z",
+   "referencias": [
+    "FMSI 8781-D1572"
+   ],
+   "fuente": "Dacomsa (Fritec) SPC-8781-Z",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/FRITEC-DISC-BRAKE-PADS/DISC-BRAKE-PAD/p/SPC-8781-Z",
+   "aplicabilidad": "Pastillas traseras cerámicas, Toyota Corolla 2014 (Base/C/S/S Plus) 1.8 L 2ZR-FE; también Corolla 2009-2013 2ZR-FE. Solo versiones con freno trasero de disco (catálogo México).",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "4runner",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2010,
+    2024
+   ],
+   "codigo": "90919-05060",
+   "referencias": [
+    "90919-T5005"
+   ],
+   "fuente": "Toyota OEM 90919-05060",
+   "url": "https://www.toyotapartsnow.com/oem/toyota~sensor-crank-position~90919-05060",
+   "aplicabilidad": "Sensor de posición de árbol de levas original Toyota (la página lo nombra 'Sensor, Crank Position; Sensor, Cam Position'), reemplazado por 90919-T5005. Toyota 4Runner 2004-2024 4.0L V6 1GR-FE (GRN280/GRN285). Fuente: tienda de repuestos originales (EE. UU.).",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "corolla",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "90919-05060",
+   "referencias": [
+    "90919-T5005"
+   ],
+   "fuente": "Toyota OEM 90919-05060",
+   "url": "https://www.toyotapartsnow.com/oem/toyota~sensor-crank-position~90919-05060",
+   "aplicabilidad": "Sensor de árbol de levas original Toyota, reemplazado por 90919-T5005. Corolla 2009-2024 1.8L 2ZR-FE/2ZR-FAE (ZRE142, ZRE172, ZRE212) según la página (mercado EE. UU.).",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "corolla",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2019,
+    2024
+   ],
+   "codigo": "90919-05060",
+   "referencias": [
+    "90919-T5005"
+   ],
+   "fuente": "Toyota OEM 90919-05060",
+   "url": "https://www.toyotapartsnow.com/oem/toyota~sensor-crank-position~90919-05060",
+   "aplicabilidad": "Sensor de árbol de levas original Toyota, reemplazado por 90919-T5005. La página incluye Corolla 2.0L M20A-FKS (MZEA12, MZEA18) dentro de 2009-2024. Ojo: toyotapartsdeal también lista 90919-05096 para Corolla 2019-2024 1.8/2.0; confirmar cuál corresponde a levas.",
+   "motorVersion": "2.0L M20A-FKS",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "yaris",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "90919-05024",
+   "referencias": [
+    "19300-BZ020"
+   ],
+   "fuente": "Toyota OEM 90919-05024",
+   "url": "https://toyotapartsdeal.com/oem-toyota-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas original Toyota (reemplaza 19300-BZ020). Yaris 2006-2018 1.5L (1NZ-FE), también Echo, Prius y Prius C 1.5L. Mercado EE. UU.",
+   "motorVersion": "1.5L 1NZ-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "yaris-sport",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "90919-05024",
+   "referencias": [
+    "19300-BZ020"
+   ],
+   "fuente": "Toyota OEM 90919-05024",
+   "url": "https://toyotapartsdeal.com/oem-toyota-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas original Toyota (reemplaza 19300-BZ020). Yaris 2006-2018 1.5L (1NZ-FE) RS/STD. Mercado EE. UU.",
+   "motorVersion": "1.5L 1NZ-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "corolla",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "WPT-195",
+   "referencias": [
+    "16100-09620",
+    "16100-39565"
+   ],
+   "fuente": "AISIN WPT-195",
+   "url": "https://newparts.com/aisin-wpt-195-engine-water-pump",
+   "aplicabilidad": "Bomba de agua Aisin, OE 16100-09620 / 16100-39565. Corolla 2014-2022 1.8 L4 (la página indica motor 2ZR-FAE en 2014-2016; mercado EE. UU.). Fuente tienda.",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "4runner",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2010,
+    2024
+   ],
+   "codigo": "90919-A5003",
+   "referencias": [
+    "90919-05057"
+   ],
+   "fuente": "Toyota OEM 90919-A5003",
+   "url": "https://toyotapartsdeal.com/oem-toyota-crankshaft_position_sensor.html",
+   "aplicabilidad": "Sensor de posición de cigüeñal original Toyota (reemplaza 90919-05057). 4Runner 2003-2024 (2.7L, 4.0L, 4.7L), también FJ Cruiser 4.0L. Ojo: la misma página lista 90919-05059 para 4Runner 2010-2012 (2.7L/4.0L); confirmar por VIN. Mercado EE. UU.",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "corolla",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "90919-A5004",
+   "referencias": [
+    "90919-05070"
+   ],
+   "fuente": "Toyota OEM 90919-A5004",
+   "url": "https://toyotapartsdeal.com/oem-toyota-crankshaft_position_sensor.html",
+   "aplicabilidad": "Sensor de posición de cigüeñal original Toyota (reemplaza 90919-05070). Corolla 2009-2024 1.8L/2.0L/2.4L, Corolla iM 1.8L, Matrix. Mercado EE. UU.",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "prius",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "90919-A5004",
+   "referencias": [
+    "90919-05070"
+   ],
+   "fuente": "Toyota OEM 90919-A5004",
+   "url": "https://toyotapartsdeal.com/oem-toyota-crankshaft_position_sensor.html",
+   "aplicabilidad": "Sensor de posición de cigüeñal original Toyota (reemplaza 90919-05070). Prius 2010-2022 1.8L (híbrido 2ZR-FXE), Prius Prime 2017-2022, Prius AWD-e 2019-2022. Mercado EE. UU.",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "corolla",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "90916-A3003",
+   "referencias": [
+    "90916-03129",
+    "90916-03084"
+   ],
+   "fuente": "Toyota OEM 90916-A3003",
+   "url": "https://toyotapartsdeal.com/oem-toyota-thermostat.html",
+   "aplicabilidad": "Termostato original Toyota (reemplaza 90916-03129 y 90916-03084). Corolla 2014-2019 4 cil. 1.8L (también 2003-2009). Ojo: la misma página lista 90916-03144 para Corolla 2009-2019 1.8L/2.4L; confirmar por VIN. Mercado EE. UU.",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "yaris",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "90916-03093",
+   "referencias": [],
+   "fuente": "Toyota OEM 90916-03093",
+   "url": "https://toyotapartsdeal.com/oem-toyota-thermostat.html",
+   "aplicabilidad": "Termostato original Toyota (cera 82-95 °C). Yaris 2006-2018 1.5L (RS, STD), también Echo y Prius 1.5L. Mercado EE. UU.",
+   "motorVersion": "1.5L 1NZ-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "yaris-sport",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "90916-03093",
+   "referencias": [],
+   "fuente": "Toyota OEM 90916-03093",
+   "url": "https://toyotapartsdeal.com/oem-toyota-thermostat.html",
+   "aplicabilidad": "Termostato original Toyota (cera 82-95 °C). Yaris 2006-2018 1.5L (RS, STD). Mercado EE. UU.",
+   "motorVersion": "1.5L 1NZ-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "tercel",
+   "categoria": "Termostato",
+   "años": [
+    1990,
+    1999
+   ],
+   "codigo": "90916-03046",
+   "referencias": [
+    "90916-03069"
+   ],
+   "fuente": "Toyota OEM 90916-03046",
+   "url": "https://toyotapartsdeal.com/oem-toyota-thermostat.html",
+   "aplicabilidad": "Termostato original Toyota (reemplaza 90916-03069). Tercel 1980-1999 4 cil. 1.5L; también Corolla 1982-1997 y Paseo. Mercado EE. UU. (solo 1.5L; no confirma 1.3L).",
+   "motorVersion": "1.3L/1.5L (Tercel)",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "4runner",
+   "categoria": "Bomba Agua",
+   "años": [
+    2010,
+    2024
+   ],
+   "codigo": "16100-39545",
+   "referencias": [],
+   "fuente": "Toyota OEM 16100-39545",
+   "url": "https://toyotapartsdeal.com/oem-toyota-water_pump.html",
+   "aplicabilidad": "Bomba de agua original Toyota. 4Runner 2010-2024 2.7L / 4.0L, también FJ Cruiser 2009-2014 4.0L y Tundra 2010-2015. Ojo: la misma página lista 16100-79445 para 4Runner 2010-2012 (2.7L/4.0L). Mercado EE. UU.",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "corolla",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "16100-39466",
+   "referencias": [],
+   "fuente": "Toyota OEM 16100-39466",
+   "url": "https://toyotapartsdeal.com/oem-toyota-water_pump.html",
+   "aplicabilidad": "Bomba de agua original Toyota (nota (J)). Corolla 2009-2019 4 cil. 1.8L/2.4L, Matrix 2009-2014. Mercado EE. UU.",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "prius",
+   "categoria": "Bomba Agua",
+   "años": [
+    2016,
+    2022
+   ],
+   "codigo": "161A0-39035",
+   "referencias": [],
+   "fuente": "Toyota OEM 161A0-39035",
+   "url": "https://toyotapartsdeal.com/oem-toyota-water_pump.html",
+   "aplicabilidad": "Bomba de agua eléctrica original Toyota. Prius 2016-2022 1.8L (híbrido 2ZR-FXE), Prius Prime 2017-2022, Prius AWD-e 2019-2022; también Corolla 2020-2024 (híbrido). Mercado EE. UU.",
+   "motorVersion": "1.8L 2ZR-FE",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hiace",
+   "categoria": "Filtro Aire",
+   "años": [
+    2019,
+    2019
+   ],
+   "codigo": "33-3166",
+   "referencias": [],
+   "fuente": "K&N 33-3166",
+   "url": "https://www.knfilters.com/air-filters/toyota/hiace/2.8l-l4-diesel/2019",
+   "aplicabilidad": "Filtro de aire de reemplazo K&N (lavable) para Toyota Hiace 2019 2.8L L4 diésel, todos los modelos. Página de 2024 (knfilters.com/cr) muestra el mismo código. Es filtro de alto flujo, no equivalente OE de papel.",
+   "motorVersion": "2.8D 1GD-FTV",
+   "marca": "toyota"
+  },
+  {
+   "modelo": "hiace",
+   "categoria": "Filtro Aire",
+   "años": [
+    2024,
+    2024
+   ],
+   "codigo": "33-3166",
+   "referencias": [],
+   "fuente": "K&N 33-3166",
+   "url": "https://knfilters.com/cr/air-filters/toyota/hiace/2.8l-l4-motor-diesel/2024",
+   "aplicabilidad": "Filtro de aire de reemplazo K&N para Toyota Hiace 2024 2.8L L4 diésel. Años intermedios 2020-2023 no revisados.",
+   "motorVersion": "2.8D 1GD-FTV",
+   "marca": "toyota"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "land-cruiser",
+   "categoria": "Filtro Cabina",
+   "motivo": "MANN CU 1919 lista Land Cruiser 2.4 TD (LJ70/LJ77, 2L-T) 1990-1996, pero la serie 70 de esa época normalmente no trae filtro de cabina; no lo agregué por dudoso."
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Filtro Cabina",
+   "motivo": "Para 1990-2004 MANN CU 1919 lista HiLux 2.4 D (LN5/LN6/LN8, LN1) con filtro de cabina, pero esos modelos normalmente no lo traen; solo se agregó 2005-2013."
+  },
+  {
+   "modelo": "c-hr",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Toyota OEM 90919-05060 y Aisin WPT-195 listan C-HR 2.0L, pero en EE. UU. ese motor es 3ZR-FAE, no M20A-FKS ni 2ZR-FE; no se asignó."
+  },
+  {
+   "modelo": "c-hr",
+   "categoria": "Bomba Agua",
+   "motivo": "Aisin WPT-195 lista C-HR 2018-2022 2.0 L4 (mercado EE. UU., motor 3ZR-FAE); no calza con las versiones 1.8L 2ZR-FE / 2.0L M20A-FKS."
+  },
+  {
+   "modelo": "rav4",
+   "categoria": "Termostato",
+   "motivo": "Toyota OEM 90916-A3003 lista RAV4 2008-2018 2.0/2.4/2.5L; no indica motor 2ZR-FE ni M20A-FKS."
+  },
+  {
+   "modelo": "yaris",
+   "categoria": "Filtro Aire",
+   "motivo": "Para 2015+ MANN C 24 005 solo lista Yaris III (XP13) 1.5 con 2NR-FKE (no 2NR-FE); solo se agregó 2014 con 1NZ-FE."
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Bomba Agua",
+   "motivo": "Se encontró fitment de bomba para Hilux GUN 1GD/2GD 2015-2026 (alliedautoonline.com.au) pero la página no muestra número de parte."
+  },
+  {
+   "modelo": "land-cruiser",
+   "categoria": "Termostato",
+   "motivo": "Toyota OEM 90916-03117 es para Land Cruiser 1992-1997 4.0/4.5L bencina; no calza con las versiones listadas (Tercel / Hilux viejo). La lista de motores de land-cruiser parece copiada de Hilux/Tercel; conviene revisarla."
+  },
+  {
+   "modelo": "hiace",
+   "categoria": "Disco Del.",
+   "motivo": "Dacomsa FR27078 (delantero) y FR27079 (trasero) son para Hiace 2020-2023 3.5 V6 2GR-FKS bencina, no para los diésel 2GD/1GD."
+  },
+  {
+   "modelo": "hilux",
+   "categoria": "Pastillas Del.",
+   "motivo": "Dacomsa M-8776-Z cubre Hilux 2005-2013 solo con 2.7 2TR-FE bencina; no se asignó a la versión diésel."
+  }
+ ]
+}
