@@ -138,3 +138,23 @@ html[data-resolved-theme="dark"] .intro{background:var(--surface)}
   .appearance-controls{display:flex!important;flex:0 0 auto!important;width:auto!important;margin:0!important;gap:.3rem!important}
   .palette-button,.theme-toggle{width:31px!important;height:29px!important;min-height:29px!important}
 }
+
+/* Celular: guía de inicio compacta y búsqueda por patente con texto visible */
+.onboarding-step[data-next="true"]{border-color:var(--red)!important;box-shadow:0 8px 22px color-mix(in srgb,var(--red) 18%,transparent)}
+@media(max-width:700px){
+ .onboarding-panel{padding:1rem!important}
+ .onboarding-header{flex-direction:column;gap:.7rem}
+ .onboarding-header h2{font-size:1.35rem!important}
+ .onboarding-header p{font-size:.85rem}
+ .onboarding-progress{grid-template-columns:1fr!important;gap:.5rem!important;margin:1rem 0 .8rem!important}
+ .onboarding-steps{grid-template-columns:1fr!important;gap:.45rem!important}
+ .onboarding-step{min-height:0!important;display:grid!important;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;column-gap:.7rem;row-gap:.35rem;padding:.7rem .8rem!important}
+ .onboarding-step h3{margin:0!important;font-size:.95rem!important}
+ .onboarding-step p,.onboarding-step .step-status{display:none}
+ .onboarding-step[data-next="true"] p{display:block;grid-column:2/-1;margin:0!important}
+ .onboarding-step .button{width:auto!important;padding:.5rem .75rem!important;font-size:.75rem!important;grid-column:3;grid-row:1}
+ .onboarding-step[data-next="true"] .button{grid-column:2/-1;grid-row:auto;width:100%!important;padding:.7rem!important;font-size:.85rem!important}
+ .onboarding-note{font-size:.75rem!important;padding:.7rem .8rem!important}
+ .compact-plate-search .button{font-size:.78rem!important;padding:.65rem .9rem!important}
+ .compact-plate-search .button:after{content:none!important}
+}
