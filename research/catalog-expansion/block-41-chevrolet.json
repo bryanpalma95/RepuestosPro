@@ -1,0 +1,2570 @@
+{
+ "metadata": {
+  "tema": "Chevrolet",
+  "fecha": "2027-01-01",
+  "notas": [
+   "Códigos GM (gmpartsgiant.com) son del catálogo EE.UU.; motores 1.8L/1.4L de EE.UU. asimilados a F18D4/LUJ y 1.2L LL0 a B12D1; Trax = Tracker.",
+   "Tabla MANN Brasil 2025 (PDF) usa motores brasileños; Corsa 1.4 y Cruze 1.4 no coinciden exactamente con los códigos de motor del input.",
+   "Años finales con fecha abierta en la página ('→') se acotaron al fin del modelo; se indica en 'aplicabilidad'."
+  ],
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "modelo": "captiva",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2011,
+    2018
+   ],
+   "codigo": "CU 2622",
+   "referencias": [
+    "GM 96440878",
+    "Opel 96800069",
+    "95599725",
+    "4803918",
+    "4803883",
+    "CUK 2622 (carbón activado)"
+   ],
+   "fuente": "MANN-FILTER CU 2622",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu2622_mann-filter.html",
+   "aplicabilidad": "Captiva II 2.4 (motor LES/LE5) 2384 cc 123 kW desde 03/11 (fecha abierta; año final 2018 = fin del Captiva C140).",
+   "motorVersion": "2.4L LE5",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2011,
+    2018
+   ],
+   "codigo": "CU 2622",
+   "referencias": [
+    "GM 96440878",
+    "Opel 96800069",
+    "95599725",
+    "4803918",
+    "4803883"
+   ],
+   "fuente": "MANN-FILTER CU 2622",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu2622_mann-filter.html",
+   "aplicabilidad": "Captiva II 2.2 CDTi (A22DMH, Z22D1) 2231 cc 135 kW desde 03/11 (fecha abierta; año final 2018 inferido).",
+   "motorVersion": "2.2D Z22D1",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Filtro Aire",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "C 24 028",
+   "referencias": [
+    "GM 96950990"
+   ],
+   "fuente": "MANN-FILTER C 24 028",
+   "url": "https://www.mann-filter.com/mea-en/catalogue/search-results/product.html/c24028_mann-filter.html",
+   "aplicabilidad": "Chevrolet Captiva 1.5 'DVVT' 1451 cc 105 kW/143 HP desde 11/18 (la página no da código de motor; se asume el 1.5T).",
+   "motorVersion": "1.5T L3T",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2014
+   ],
+   "codigo": "C 26 106",
+   "referencias": [
+    "GM 13272717",
+    "Opel 835056"
+   ],
+   "fuente": "MANN-FILTER C 26 106",
+   "url": "https://www.mann-filter.com/my-en/catalog/search-results/product.html/c26106_mann-filter.html",
+   "aplicabilidad": "Cruze 1.8 16V F18D4 desde 05/09; Cruze 1.8 LS/LT 01/10-12/14; Cruze J300 1.8 F18D4 104 kW desde 03/09.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2016
+   ],
+   "codigo": "CU 2442",
+   "referencias": [
+    "GM 52425938",
+    "GM 13271190",
+    "CUK 2442 (carbón activado)"
+   ],
+   "fuente": "MANN-FILTER CU 2442",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu2442_mann-filter.html",
+   "aplicabilidad": "Cruze J300/J305/J308 1.8 (2H0, F18D4) 104 kW desde 03/09 (fecha abierta; J300 hasta 2016).",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "CU 2442",
+   "referencias": [
+    "GM 52425938",
+    "GM 13271190"
+   ],
+   "fuente": "MANN-FILTER CU 2442",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu2442_mann-filter.html",
+   "aplicabilidad": "Cruze J300/J305/J308 1.4 Turbo LUJ 103 kW desde 08/12 (fecha abierta; J300 hasta 2016).",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "CU 2442",
+   "referencias": [
+    "GM 52425938",
+    "GM 13271190"
+   ],
+   "fuente": "MANN-FILTER CU 2442",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu2442_mann-filter.html",
+   "aplicabilidad": "Trax 1.8 (2H0) 103 kW desde 05/13 (Trax = Tracker).",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "CU 2442",
+   "referencias": [
+    "GM 52425938",
+    "GM 13271190"
+   ],
+   "fuente": "MANN-FILTER CU 2442",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu2442_mann-filter.html",
+   "aplicabilidad": "Trax 1.4 Turbo LUJ 103 kW desde 05/13 (Trax = Tracker).",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "spark-gt",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "CU 2442",
+   "referencias": [
+    "GM 52425938",
+    "GM 13271190"
+   ],
+   "fuente": "MANN-FILTER CU 2442",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/cu2442_mann-filter.html",
+   "aplicabilidad": "Chevrolet Europe Spark 1.2 1206 cc 60 kW desde 03/10 (Spark M300 = Spark GT).",
+   "motorVersion": "1.2L B12D1",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "onix",
+   "categoria": "Filtro Aire",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "C 23 023",
+   "referencias": [],
+   "fuente": "MANN-FILTER C 23 023",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM Onix 1.0 12V Turbo desde 09/19 (tabla MANN Brasil 2025).",
+   "motorVersion": "1.0T Ecotec",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "onix",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "CU 24 003/3",
+   "referencias": [
+    "CUK 24 003 (carbón activado)"
+   ],
+   "fuente": "MANN-FILTER CU 24 003/3",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM Onix 1.0 12V Turbo desde 09/19 (tabla MANN Brasil 2025).",
+   "motorVersion": "1.0T Ecotec",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Filtro Aire",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "C 23 023",
+   "referencias": [],
+   "fuente": "MANN-FILTER C 23 023",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM Tracker 1.0 12V Turbo Flex desde 01/20 (tabla MANN Brasil 2025).",
+   "motorVersion": "1.0T Ecotec",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Filtro Aire",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "C 23 023",
+   "referencias": [],
+   "fuente": "MANN-FILTER C 23 023",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM Tracker 1.2 12V Turbo Flex desde 01/20 (tabla MANN Brasil 2025).",
+   "motorVersion": "1.2T Ecotec",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "CU 24 003/3",
+   "referencias": [
+    "CUK 24 003 (carbón activado)"
+   ],
+   "fuente": "MANN-FILTER CU 24 003/3",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM Tracker 1.0 12V Turbo desde 01/20 (tabla MANN Brasil 2025; también en catálogo Leve 2022: Tracker 1.0 12V Turbo 02.2020->).",
+   "motorVersion": "1.0T Ecotec",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "CU 24 003/3",
+   "referencias": [
+    "CUK 24 003 (carbón activado)"
+   ],
+   "fuente": "MANN-FILTER CU 24 003/3",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM Tracker 1.2 12V Turbo Flex desde 01/20 (tabla MANN Brasil 2025).",
+   "motorVersion": "1.2T Ecotec",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2020
+   ],
+   "codigo": "C 16 012",
+   "referencias": [],
+   "fuente": "MANN-FILTER C 16 012",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM Cruze (2a gen.) 1.4 16V Flex Ecotec turbo desde 05/16 (tabla MANN Brasil). Ojo: el motor brasileño no se identifica como LUJ.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2020
+   ],
+   "codigo": "CU 24 003/3",
+   "referencias": [
+    "CUK 24 003"
+   ],
+   "fuente": "MANN-FILTER CU 24 003/3",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM Cruze (2a gen.) 1.4 16V Flex Ecotec desde 05/16 (tabla MANN Brasil; catálogo Leve 2022: Cruze 1.4 16V Flex Ecotec 06.2016->).",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Filtro Aire",
+   "años": [
+    2008,
+    2013
+   ],
+   "codigo": "C 2214",
+   "referencias": [
+    "GM 96591485",
+    "GM 42390022"
+   ],
+   "fuente": "MANN-FILTER C 2214",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c2214_mann-filter.html",
+   "aplicabilidad": "Matiz (Spark) 0.8 F8CV 796 cc 38 kW 06/05-12/13.",
+   "motorVersion": "0.8L F8CV",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Filtro Aire",
+   "años": [
+    2008,
+    2011
+   ],
+   "codigo": "C 2214",
+   "referencias": [
+    "GM 96591485",
+    "GM 42390022"
+   ],
+   "fuente": "MANN-FILTER C 2214",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c2214_mann-filter.html",
+   "aplicabilidad": "Matiz (Spark) 1.0 B10S 995 cc 49 kW 06/05-03/11.",
+   "motorVersion": "1.0L B10S1",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2008,
+    2013
+   ],
+   "codigo": "CU 2012",
+   "referencias": [
+    "GM 96425700"
+   ],
+   "fuente": "MANN-FILTER CU 2012",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu2012_mann-filter.html",
+   "aplicabilidad": "Matiz (Spark) 0.8 F8CV con aire acondicionado 06/05-12/13.",
+   "motorVersion": "0.8L F8CV",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2008,
+    2011
+   ],
+   "codigo": "CU 2012",
+   "referencias": [
+    "GM 96425700"
+   ],
+   "fuente": "MANN-FILTER CU 2012",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu2012_mann-filter.html",
+   "aplicabilidad": "Matiz (Spark) 1.0 B10S con aire acondicionado 06/05-03/11.",
+   "motorVersion": "1.0L B10S1",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Filtro Aire",
+   "años": [
+    2004,
+    2011
+   ],
+   "codigo": "C 3028",
+   "referencias": [
+    "GM 96553450",
+    "GM 42390442"
+   ],
+   "fuente": "MANN-FILTER C 3028",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c3028_mann-filter.html",
+   "aplicabilidad": "Chevrolet Optra 1.6 16V (KLAN) F16D3 80 kW 07/03-12/11.",
+   "motorVersion": "1.6L F16D3",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Filtro Aire",
+   "años": [
+    2004,
+    2009
+   ],
+   "codigo": "C 3028",
+   "referencias": [
+    "GM 96553450",
+    "GM 42390442"
+   ],
+   "fuente": "MANN-FILTER C 3028",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c3028_mann-filter.html",
+   "aplicabilidad": "Chevrolet Optra 1.8 16V (KLAN) T18SED 90 kW 07/03-12/09.",
+   "motorVersion": "1.8L T18SED",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2004,
+    2011
+   ],
+   "codigo": "CU 1719",
+   "referencias": [
+    "GM 96554421",
+    "GM 96800837",
+    "GM 96554378"
+   ],
+   "fuente": "MANN-FILTER CU 1719",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu1719_mann-filter.html",
+   "aplicabilidad": "Chevrolet Optra 1.6 16V (KLAN) F16D3 07/03-12/11.",
+   "motorVersion": "1.6L F16D3",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2004,
+    2012
+   ],
+   "codigo": "CU 1719",
+   "referencias": [
+    "GM 96554421",
+    "GM 96800837",
+    "GM 96554378"
+   ],
+   "fuente": "MANN-FILTER CU 1719",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu1719_mann-filter.html",
+   "aplicabilidad": "Lacetti (mismo auto que Optra) 1.8 16V T18SED con A/C 03/04-03/13.",
+   "motorVersion": "1.8L T18SED",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "CU 2141",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "Isuzu D-MAX 2.5 CRDi 4JK1-TCY 2499 cc 120 kW desde 07/12 (fecha abierta; D-Max RT hasta ~2020).",
+   "motorVersion": "2.5D 4JK1-TC",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2020
+   ],
+   "codigo": "CU 2141",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/au-en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "Isuzu D-MAX 3.0 CRDi 4JJ1-TC desde 06/12 (fecha abierta; D-Max RT hasta ~2020).",
+   "motorVersion": "3.0D 4JJ1-TC",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 2141/2",
+   "referencias": [
+    "CU 2141 (Holden Colorado RG 2.8 LWH desde 06/12, Trailblazer 2.8 LWH desde 08/12)"
+   ],
+   "fuente": "MANN-FILTER CU 2141/2",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM S10 (= Colorado) 2.8 16V Duramax / CTDI desde 09/13 (tabla MANN Brasil 2025).",
+   "motorVersion": "2.8D Duramax",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Filtro Aire",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "C 16 010/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER C 16 010/1",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/SAIDA___tabela_linha_leve_PaginaCorrida_2025%20(4).pdf",
+   "aplicabilidad": "GM S10 (= Colorado) 2.8 16V Duramax / CTDI desde 09/13 (tabla MANN Brasil 2025).",
+   "motorVersion": "2.8D Duramax",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "MA 1003",
+   "referencias": [],
+   "fuente": "MANN-FILTER MA 1003",
+   "url": "https://www.mann-filter.com/us-en/catalog/search-results/product.html/ma1003_mann-filter.html",
+   "aplicabilidad": "Silverado 1500 V8 5.3L (LMG) 2014-2015 (catálogo MANN EE.UU., último año listado 2015).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "MA 1003",
+   "referencias": [],
+   "fuente": "MANN-FILTER MA 1003",
+   "url": "https://www.mann-filter.com/us-en/catalog/search-results/product.html/ma1003_mann-filter.html",
+   "aplicabilidad": "Silverado 1500 V8 6.2L (L86) 2014-2015 (catálogo MANN EE.UU.).",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "MA 1003",
+   "referencias": [],
+   "fuente": "MANN-FILTER MA 1003",
+   "url": "https://www.mann-filter.com/us-en/catalog/search-results/product.html/ma1003_mann-filter.html",
+   "aplicabilidad": "Tahoe V8 5.3L (LMG 2014; L83 2015) (catálogo MANN EE.UU.).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "MA 1003",
+   "referencias": [],
+   "fuente": "MANN-FILTER MA 1003",
+   "url": "https://www.mann-filter.com/us-en/catalog/search-results/product.html/ma1003_mann-filter.html",
+   "aplicabilidad": "Suburban V8 5.3L (LMG/LC9 2014; L83 2015) (catálogo MANN EE.UU.).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Bobina",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "12708496",
+   "referencias": [
+    "GM 12726023 (reemplazo)"
+   ],
+   "fuente": "GM 12708496",
+   "url": "https://gmpartsgiant.com/parts/chevrolet-coil-asm-ign~12708496.html",
+   "aplicabilidad": "Silverado 2014-2024 V8 5.3L (también 4.3L, 6.2L, 6.6L) según tabla de fitment; reemplazado por 12726023.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Bobina",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "12708496",
+   "referencias": [
+    "GM 12726023 (reemplazo)"
+   ],
+   "fuente": "GM 12708496",
+   "url": "https://gmpartsgiant.com/parts/chevrolet-coil-asm-ign~12708496.html",
+   "aplicabilidad": "Silverado 2014-2024 V8 6.2L según tabla de fitment; reemplazado por 12726023.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Bobina",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "12708496",
+   "referencias": [
+    "GM 12726023 (reemplazo)"
+   ],
+   "fuente": "GM 12708496",
+   "url": "https://gmpartsgiant.com/parts/chevrolet-coil-asm-ign~12708496.html",
+   "aplicabilidad": "Tahoe 1500 2015-2024 V8 5.3L; reemplazado por 12726023.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Bobina",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "12708496",
+   "referencias": [
+    "GM 12726023 (reemplazo)"
+   ],
+   "fuente": "GM 12708496",
+   "url": "https://gmpartsgiant.com/parts/chevrolet-coil-asm-ign~12708496.html",
+   "aplicabilidad": "Tahoe 1500 2015-2024 V8 6.2L; reemplazado por 12726023.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Bobina",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "12708496",
+   "referencias": [
+    "GM 12726023 (reemplazo)"
+   ],
+   "fuente": "GM 12708496",
+   "url": "https://gmpartsgiant.com/parts/chevrolet-coil-asm-ign~12708496.html",
+   "aplicabilidad": "Suburban 1500 2015-2024 V8 5.3L; reemplazado por 12726023.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Bobina",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "12708496",
+   "referencias": [
+    "GM 12726023 (reemplazo)"
+   ],
+   "fuente": "GM 12708496",
+   "url": "https://gmpartsgiant.com/parts/chevrolet-coil-asm-ign~12708496.html",
+   "aplicabilidad": "Suburban 1500 2015-2024 V8 6.2L; reemplazado por 12726023.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "12692045",
+   "referencias": [
+    "GM 19543000 (reemplazo)",
+    "GM 12683012 (anterior)"
+   ],
+   "fuente": "GM 12692045",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-kit-wat-12692045.html",
+   "aplicabilidad": "Kit bomba de agua GM; Silverado 2014-2019 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "12674639",
+   "referencias": [
+    "GM 19474058 (reemplazo)",
+    "GM 12666569",
+    "GM 12671393",
+    "GM 12657137"
+   ],
+   "fuente": "GM 12674639",
+   "url": "https://www.gmpartsgiant.com/parts/gm-outlet-asm-w-pmp-w-therm-12674639.html",
+   "aplicabilidad": "Salida de agua con termostato integrado (Outlet asm w/ thermostat); Silverado 2014-2019 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "12692045",
+   "referencias": [
+    "GM 19543000 (reemplazo)",
+    "GM 12683012 (anterior)"
+   ],
+   "fuente": "GM 12692045",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-kit-wat-12692045.html",
+   "aplicabilidad": "Kit bomba de agua GM; Silverado 2014-2019 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "12674639",
+   "referencias": [
+    "GM 19474058 (reemplazo)",
+    "GM 12666569",
+    "GM 12671393",
+    "GM 12657137"
+   ],
+   "fuente": "GM 12674639",
+   "url": "https://www.gmpartsgiant.com/parts/gm-outlet-asm-w-pmp-w-therm-12674639.html",
+   "aplicabilidad": "Salida de agua con termostato integrado (Outlet asm w/ thermostat); Silverado 2014-2019 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "12692045",
+   "referencias": [
+    "GM 19543000 (reemplazo)",
+    "GM 12683012 (anterior)"
+   ],
+   "fuente": "GM 12692045",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-kit-wat-12692045.html",
+   "aplicabilidad": "Kit bomba de agua GM; Tahoe 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "12674639",
+   "referencias": [
+    "GM 19474058 (reemplazo)",
+    "GM 12666569",
+    "GM 12671393",
+    "GM 12657137"
+   ],
+   "fuente": "GM 12674639",
+   "url": "https://www.gmpartsgiant.com/parts/gm-outlet-asm-w-pmp-w-therm-12674639.html",
+   "aplicabilidad": "Salida de agua con termostato integrado (Outlet asm w/ thermostat); Tahoe 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "12692045",
+   "referencias": [
+    "GM 19543000 (reemplazo)",
+    "GM 12683012 (anterior)"
+   ],
+   "fuente": "GM 12692045",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-kit-wat-12692045.html",
+   "aplicabilidad": "Kit bomba de agua GM; Tahoe 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "12674639",
+   "referencias": [
+    "GM 19474058 (reemplazo)",
+    "GM 12666569",
+    "GM 12671393",
+    "GM 12657137"
+   ],
+   "fuente": "GM 12674639",
+   "url": "https://www.gmpartsgiant.com/parts/gm-outlet-asm-w-pmp-w-therm-12674639.html",
+   "aplicabilidad": "Salida de agua con termostato integrado (Outlet asm w/ thermostat); Tahoe 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "12692045",
+   "referencias": [
+    "GM 19543000 (reemplazo)",
+    "GM 12683012 (anterior)"
+   ],
+   "fuente": "GM 12692045",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-kit-wat-12692045.html",
+   "aplicabilidad": "Kit bomba de agua GM; Suburban 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "12674639",
+   "referencias": [
+    "GM 19474058 (reemplazo)",
+    "GM 12666569",
+    "GM 12671393",
+    "GM 12657137"
+   ],
+   "fuente": "GM 12674639",
+   "url": "https://www.gmpartsgiant.com/parts/gm-outlet-asm-w-pmp-w-therm-12674639.html",
+   "aplicabilidad": "Salida de agua con termostato integrado (Outlet asm w/ thermostat); Suburban 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "12692045",
+   "referencias": [
+    "GM 19543000 (reemplazo)",
+    "GM 12683012 (anterior)"
+   ],
+   "fuente": "GM 12692045",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-kit-wat-12692045.html",
+   "aplicabilidad": "Kit bomba de agua GM; Suburban 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "12674639",
+   "referencias": [
+    "GM 19474058 (reemplazo)",
+    "GM 12666569",
+    "GM 12671393",
+    "GM 12657137"
+   ],
+   "fuente": "GM 12674639",
+   "url": "https://www.gmpartsgiant.com/parts/gm-outlet-asm-w-pmp-w-therm-12674639.html",
+   "aplicabilidad": "Salida de agua con termostato integrado (Outlet asm w/ thermostat); Suburban 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "84320501",
+   "referencias": [
+    "GM 23135915 (anterior)",
+    "GM 84218390 (anterior)"
+   ],
+   "fuente": "GM 84320501",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-frt-disc-brk-84320501.html",
+   "aplicabilidad": "Kit pastillas freno delanteras GM; Silverado 1500 2014-2019 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "12623093",
+   "referencias": [],
+   "fuente": "GM 12623093",
+   "url": "https://www.gmpartsgiant.com/parts/gm-sensor-12623093.html",
+   "aplicabilidad": "Sensor posición árbol de levas GM; Silverado 2014-2024 8 Cyl 5.3L (el ajuste depende de opciones del vehículo).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "84320501",
+   "referencias": [
+    "GM 23135915 (anterior)",
+    "GM 84218390 (anterior)"
+   ],
+   "fuente": "GM 84320501",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-frt-disc-brk-84320501.html",
+   "aplicabilidad": "Kit pastillas freno delanteras GM; Silverado 1500 2014-2019 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "12623093",
+   "referencias": [],
+   "fuente": "GM 12623093",
+   "url": "https://www.gmpartsgiant.com/parts/gm-sensor-12623093.html",
+   "aplicabilidad": "Sensor posición árbol de levas GM; Silverado 2014-2024 8 Cyl 6.2L (el ajuste depende de opciones del vehículo).",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84320501",
+   "referencias": [
+    "GM 23135915 (anterior)",
+    "GM 84218390 (anterior)"
+   ],
+   "fuente": "GM 84320501",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-frt-disc-brk-84320501.html",
+   "aplicabilidad": "Kit pastillas freno delanteras GM; Tahoe 1500 4 puertas 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "12623093",
+   "referencias": [],
+   "fuente": "GM 12623093",
+   "url": "https://www.gmpartsgiant.com/parts/gm-sensor-12623093.html",
+   "aplicabilidad": "Sensor posición árbol de levas GM; Tahoe 2015-2024 8 Cyl 5.3L (el ajuste depende de opciones del vehículo).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84320501",
+   "referencias": [
+    "GM 23135915 (anterior)",
+    "GM 84218390 (anterior)"
+   ],
+   "fuente": "GM 84320501",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-frt-disc-brk-84320501.html",
+   "aplicabilidad": "Kit pastillas freno delanteras GM; Tahoe 1500 4 puertas 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "12623093",
+   "referencias": [],
+   "fuente": "GM 12623093",
+   "url": "https://www.gmpartsgiant.com/parts/gm-sensor-12623093.html",
+   "aplicabilidad": "Sensor posición árbol de levas GM; Tahoe 2015-2024 8 Cyl 6.2L (el ajuste depende de opciones del vehículo).",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84320501",
+   "referencias": [
+    "GM 23135915 (anterior)",
+    "GM 84218390 (anterior)"
+   ],
+   "fuente": "GM 84320501",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-frt-disc-brk-84320501.html",
+   "aplicabilidad": "Kit pastillas freno delanteras GM; Suburban 1500 4 puertas 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "12623093",
+   "referencias": [],
+   "fuente": "GM 12623093",
+   "url": "https://www.gmpartsgiant.com/parts/gm-sensor-12623093.html",
+   "aplicabilidad": "Sensor posición árbol de levas GM; Suburban 2015-2024 8 Cyl 5.3L (el ajuste depende de opciones del vehículo).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84320501",
+   "referencias": [
+    "GM 23135915 (anterior)",
+    "GM 84218390 (anterior)"
+   ],
+   "fuente": "GM 84320501",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-frt-disc-brk-84320501.html",
+   "aplicabilidad": "Kit pastillas freno delanteras GM; Suburban 1500 4 puertas 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2015,
+    2024
+   ],
+   "codigo": "12623093",
+   "referencias": [],
+   "fuente": "GM 12623093",
+   "url": "https://www.gmpartsgiant.com/parts/gm-sensor-12623093.html",
+   "aplicabilidad": "Sensor posición árbol de levas GM; Suburban 2015-2024 8 Cyl 6.2L (el ajuste depende de opciones del vehículo).",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "84176464",
+   "referencias": [
+    "GM 85601646 (reemplazo)"
+   ],
+   "fuente": "GM 84176464",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-rr-disc-brk-84176464.html",
+   "aplicabilidad": "Kit pastillas freno traseras GM; Silverado 1500 2014-2019 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "23144340",
+   "referencias": [],
+   "fuente": "GM 23144340",
+   "url": "https://www.gmpartsgiant.com/parts/gm-rotor-23144340.html",
+   "aplicabilidad": "Disco freno delantero GM; Silverado 1500 2014-2019 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "84176464",
+   "referencias": [
+    "GM 85601646 (reemplazo)"
+   ],
+   "fuente": "GM 84176464",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-rr-disc-brk-84176464.html",
+   "aplicabilidad": "Kit pastillas freno traseras GM; Silverado 1500 2014-2019 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2019
+   ],
+   "codigo": "23144340",
+   "referencias": [],
+   "fuente": "GM 23144340",
+   "url": "https://www.gmpartsgiant.com/parts/gm-rotor-23144340.html",
+   "aplicabilidad": "Disco freno delantero GM; Silverado 1500 2014-2019 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84176464",
+   "referencias": [
+    "GM 85601646 (reemplazo)"
+   ],
+   "fuente": "GM 84176464",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-rr-disc-brk-84176464.html",
+   "aplicabilidad": "Kit pastillas freno traseras GM; Tahoe 1500 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "23144340",
+   "referencias": [
+    "GM 84263238 (versión Brembo 5JL, Suburban 2019)"
+   ],
+   "fuente": "GM 23144340",
+   "url": "https://www.gmpartsgiant.com/parts/gm-rotor-23144340.html",
+   "aplicabilidad": "Disco freno delantero GM; Tahoe 1500 2015-2020 8 Cyl 5.3L. Con paquete Brembo opcional (5JL, disco 410 mm) usa 84263238 según Q&A de la página.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84176464",
+   "referencias": [
+    "GM 85601646 (reemplazo)"
+   ],
+   "fuente": "GM 84176464",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-rr-disc-brk-84176464.html",
+   "aplicabilidad": "Kit pastillas freno traseras GM; Tahoe 1500 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "23144340",
+   "referencias": [
+    "GM 84263238 (versión Brembo 5JL, Suburban 2019)"
+   ],
+   "fuente": "GM 23144340",
+   "url": "https://www.gmpartsgiant.com/parts/gm-rotor-23144340.html",
+   "aplicabilidad": "Disco freno delantero GM; Tahoe 1500 2015-2020 8 Cyl 6.2L. Con paquete Brembo opcional (5JL, disco 410 mm) usa 84263238 según Q&A de la página.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84176464",
+   "referencias": [
+    "GM 85601646 (reemplazo)"
+   ],
+   "fuente": "GM 84176464",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-rr-disc-brk-84176464.html",
+   "aplicabilidad": "Kit pastillas freno traseras GM; Suburban 1500 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "23144340",
+   "referencias": [
+    "GM 84263238 (versión Brembo 5JL, Suburban 2019)"
+   ],
+   "fuente": "GM 23144340",
+   "url": "https://www.gmpartsgiant.com/parts/gm-rotor-23144340.html",
+   "aplicabilidad": "Disco freno delantero GM; Suburban 1500 2015-2020 8 Cyl 5.3L. Con paquete Brembo opcional (5JL, disco 410 mm) usa 84263238 según Q&A de la página.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84176464",
+   "referencias": [
+    "GM 85601646 (reemplazo)"
+   ],
+   "fuente": "GM 84176464",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pad-kit-rr-disc-brk-84176464.html",
+   "aplicabilidad": "Kit pastillas freno traseras GM; Suburban 1500 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "23144340",
+   "referencias": [
+    "GM 84263238 (versión Brembo 5JL, Suburban 2019)"
+   ],
+   "fuente": "GM 23144340",
+   "url": "https://www.gmpartsgiant.com/parts/gm-rotor-23144340.html",
+   "aplicabilidad": "Disco freno delantero GM; Suburban 1500 2015-2020 8 Cyl 6.2L. Con paquete Brembo opcional (5JL, disco 410 mm) usa 84263238 según Q&A de la página.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "84977005",
+   "referencias": [],
+   "fuente": "GM 84977005",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-kit-pass-compt-air-84977005.html",
+   "aplicabilidad": "Filtro de cabina GM; Silverado 2015-2019 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "84977005",
+   "referencias": [],
+   "fuente": "GM 84977005",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-kit-pass-compt-air-84977005.html",
+   "aplicabilidad": "Filtro de cabina GM; Silverado 2015-2019 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84977005",
+   "referencias": [],
+   "fuente": "GM 84977005",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-kit-pass-compt-air-84977005.html",
+   "aplicabilidad": "Filtro de cabina GM; Tahoe 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84977005",
+   "referencias": [],
+   "fuente": "GM 84977005",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-kit-pass-compt-air-84977005.html",
+   "aplicabilidad": "Filtro de cabina GM; Tahoe 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84977005",
+   "referencias": [],
+   "fuente": "GM 84977005",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-kit-pass-compt-air-84977005.html",
+   "aplicabilidad": "Filtro de cabina GM; Suburban 2015-2020 8 Cyl 5.3L.",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "84977005",
+   "referencias": [],
+   "fuente": "GM 84977005",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-kit-pass-compt-air-84977005.html",
+   "aplicabilidad": "Filtro de cabina GM; Suburban 2015-2020 8 Cyl 6.2L.",
+   "motorVersion": "6.2L V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "silverado",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "23101674",
+   "referencias": [],
+   "fuente": "GM 23101674",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-23101674.html",
+   "aplicabilidad": "Filtro de cabina GM; Silverado 2007-2014 8 Cyl 5.3L (en rango del catálogo solo 2014).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tahoe",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "23101674",
+   "referencias": [],
+   "fuente": "GM 23101674",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-23101674.html",
+   "aplicabilidad": "Filtro de cabina GM; Tahoe 2007-2014 8 Cyl 5.3L (en rango del catálogo solo 2014).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "suburban",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2014
+   ],
+   "codigo": "23101674",
+   "referencias": [],
+   "fuente": "GM 23101674",
+   "url": "https://www.gmpartsgiant.com/parts/gm-filter-23101674.html",
+   "aplicabilidad": "Filtro de cabina GM; Suburban 2007-2014 8 Cyl 5.3L (en rango del catálogo solo 2014).",
+   "motorVersion": "5.3L EcoTec3 V8",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Bobina",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "25186687",
+   "referencias": [
+    "GM 12735943 (reemplazo)",
+    "GM 96476983",
+    "GM 55561655"
+   ],
+   "fuente": "GM 25186687",
+   "url": "https://www.gmpartsgiant.com/parts/gm-coil-25186687.html",
+   "aplicabilidad": "Bobina GM; Cruze 2011-2016 4 Cyl 1.8L (catálogo EE.UU.). Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Bobina",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "25198623",
+   "referencias": [
+    "GM 55579072",
+    "GM 25195107"
+   ],
+   "fuente": "GM 25198623",
+   "url": "https://www.gmpartsgiant.com/parts/gm-coil-asm-ign-25198623.html",
+   "aplicabilidad": "Bobina GM; Cruze 2011-2016 4 Cyl 1.4L (turbo). Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Bobina",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "25186687",
+   "referencias": [
+    "GM 12735943 (reemplazo)"
+   ],
+   "fuente": "GM 25186687",
+   "url": "https://www.gmpartsgiant.com/parts/gm-coil-25186687.html",
+   "aplicabilidad": "Bobina GM; Trax (=Tracker) 2015-2020 4 Cyl 1.8L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Bobina",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "25198623",
+   "referencias": [
+    "GM 55579072",
+    "GM 25195107"
+   ],
+   "fuente": "GM 25198623",
+   "url": "https://www.gmpartsgiant.com/parts/gm-coil-asm-ign-25198623.html",
+   "aplicabilidad": "Bobina GM; Trax (=Tracker) 2015-2021 4 Cyl 1.4L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Bomba Agua",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "25195119",
+   "referencias": [
+    "GM 24405895 (anterior)"
+   ],
+   "fuente": "GM 25195119",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-asm-wat-25195119.html",
+   "aplicabilidad": "Bomba de agua GM; Cruze 2011-2016 4 Cyl 1.8L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Bomba Agua",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "55486342",
+   "referencias": [
+    "GM 25192709",
+    "GM 55599494",
+    "GM 55595610",
+    "GM 55587345",
+    "GM 55486344",
+    "GM 55561623",
+    "GM 55579016"
+   ],
+   "fuente": "GM 55486342",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-kit-55486342.html",
+   "aplicabilidad": "Kit bomba de agua GM; Cruze 2011-2016 4 Cyl 1.4L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "25195119",
+   "referencias": [
+    "GM 24405895 (anterior)"
+   ],
+   "fuente": "GM 25195119",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-asm-wat-25195119.html",
+   "aplicabilidad": "Bomba de agua GM; Trax (=Tracker) 2015-2020 4 Cyl 1.8L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "55486342",
+   "referencias": [
+    "GM 25192709",
+    "GM 55599494"
+   ],
+   "fuente": "GM 55486342",
+   "url": "https://www.gmpartsgiant.com/parts/gm-pump-kit-55486342.html",
+   "aplicabilidad": "Kit bomba de agua GM; Trax (=Tracker) 2015-2021 4 Cyl 1.4L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Termostato",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "25199828",
+   "referencias": [
+    "GM 55597008",
+    "GM 96984104",
+    "GM 96980318",
+    "GM 55564891",
+    "GM 55578419",
+    "Carcasa 25199824"
+   ],
+   "fuente": "GM 25199828",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-thermostat.html",
+   "aplicabilidad": "Termostato GM; Cruze 2011-2016 4 Cyl 1.8L (carcasa aparte 25199824; conjunto 25199829). Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Termostato",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "25200455",
+   "referencias": [
+    "GM 28290034 (reemplazo)"
+   ],
+   "fuente": "GM 25200455",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-thermostat.html",
+   "aplicabilidad": "Conjunto termostato GM; Cruze 2011-2016 4 Cyl 1.4L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "42570931",
+   "referencias": [
+    "GM 19436350 (reemplazo)",
+    "GM 13412807",
+    "GM 13356286"
+   ],
+   "fuente": "GM 42570931",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_pad.html",
+   "aplicabilidad": "Pastillas delanteras GM; Cruze 2011-2016 sedán 4 Cyl 1.4L/1.8L/2.0D (otra opción 2014-2015 LT/LTZ: 39126138). Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "42570931",
+   "referencias": [
+    "GM 19436350 (reemplazo)",
+    "GM 13412807",
+    "GM 13356286"
+   ],
+   "fuente": "GM 42570931",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_pad.html",
+   "aplicabilidad": "Pastillas delanteras GM; Cruze 2011-2016 sedán 4 Cyl 1.4L/1.8L/2.0D. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "42793332",
+   "referencias": [
+    "GM 42673336 (anterior)"
+   ],
+   "fuente": "GM 42793332",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_pad.html",
+   "aplicabilidad": "Pastillas delanteras GM; Cruze (2a gen.) 2016-2019 4 Cyl 1.4L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "13408579",
+   "referencias": [
+    "GM 13300868 (anterior)"
+   ],
+   "fuente": "GM 13408579",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_pad.html",
+   "aplicabilidad": "Kit pastillas freno de disco trasero GM; Cruze 2011-2016 LT/LTZ sedán 4 Cyl 1.4L/1.8L (solo versiones con disco trasero). Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "13408579",
+   "referencias": [
+    "GM 13300868 (anterior)"
+   ],
+   "fuente": "GM 13408579",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_pad.html",
+   "aplicabilidad": "Kit pastillas freno de disco trasero GM; Cruze 2011-2016 LT/LTZ sedán 4 Cyl 1.4L/1.8L (solo versiones con disco trasero). Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "42787643",
+   "referencias": [
+    "GM 42676498",
+    "GM 39021615"
+   ],
+   "fuente": "GM 42787643",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_pad.html",
+   "aplicabilidad": "Pastillas traseras GM; Cruze (2a gen.) 2016-2019 4 Cyl 1.4L. Motor 1.8L/1.4L de EE.UU. (LUW/LWE, LUJ/LUV) asimilado a la versión chilena.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2017
+   ],
+   "codigo": "13412810",
+   "referencias": [
+    "GM 22799077 (alternativa 2015-2017)"
+   ],
+   "fuente": "GM 13412810",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-brake_pad.html",
+   "aplicabilidad": "Pastillas delanteras GM; Trax (=Tracker) 2015-2017 LS/LT/LTZ 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2019
+   ],
+   "codigo": "42672635",
+   "referencias": [
+    "GM 42566748 (anterior)",
+    "GM 42566753 (alternativa)"
+   ],
+   "fuente": "GM 42672635",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-brake_pad.html",
+   "aplicabilidad": "Pastillas delanteras GM; Trax (=Tracker) 2018-2020 LS/LT/LTZ 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2017
+   ],
+   "codigo": "13408579",
+   "referencias": [
+    "GM 13300868 (anterior)"
+   ],
+   "fuente": "GM 13408579",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-brake_pad.html",
+   "aplicabilidad": "Pastillas traseras GM; Trax (=Tracker) 2015-2017 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2018,
+    2019
+   ],
+   "codigo": "42788828",
+   "referencias": [
+    "GM 42676740",
+    "GM 42539413"
+   ],
+   "fuente": "GM 42788828",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-brake_pad.html",
+   "aplicabilidad": "Pastillas traseras GM; Trax (=Tracker) 2018-2022 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Disco Del.",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "23118274",
+   "referencias": [
+    "GM 13502050 (anterior)",
+    "GM 23118275 (2014-2015 LT/LTZ)"
+   ],
+   "fuente": "GM 23118274",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_disc.html",
+   "aplicabilidad": "Disco delantero GM; Cruze 2011-2016 sedán 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2017
+   ],
+   "codigo": "13412810",
+   "referencias": [
+    "GM 22799077 (alternativa 2015-2017)"
+   ],
+   "fuente": "GM 13412810",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-brake_pad.html",
+   "aplicabilidad": "Pastillas delanteras GM; Trax (=Tracker) 2015-2017 LS/LT/LTZ 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2019
+   ],
+   "codigo": "42672635",
+   "referencias": [
+    "GM 42566748 (anterior)",
+    "GM 42566753 (alternativa)"
+   ],
+   "fuente": "GM 42672635",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-brake_pad.html",
+   "aplicabilidad": "Pastillas delanteras GM; Trax (=Tracker) 2018-2020 LS/LT/LTZ 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2017
+   ],
+   "codigo": "13408579",
+   "referencias": [
+    "GM 13300868 (anterior)"
+   ],
+   "fuente": "GM 13408579",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-brake_pad.html",
+   "aplicabilidad": "Pastillas traseras GM; Trax (=Tracker) 2015-2017 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2018,
+    2019
+   ],
+   "codigo": "42788828",
+   "referencias": [
+    "GM 42676740",
+    "GM 42539413"
+   ],
+   "fuente": "GM 42788828",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-brake_pad.html",
+   "aplicabilidad": "Pastillas traseras GM; Trax (=Tracker) 2018-2022 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Disco Del.",
+   "años": [
+    2011,
+    2016
+   ],
+   "codigo": "23118274",
+   "referencias": [
+    "GM 13502050 (anterior)",
+    "GM 23118275 (2014-2015 LT/LTZ)"
+   ],
+   "fuente": "GM 23118274",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_disc.html",
+   "aplicabilidad": "Disco delantero GM; Cruze 2011-2016 sedán 4 Cyl 1.4L/1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "25199828",
+   "referencias": [
+    "Carcasa 25199824",
+    "Conjunto 25199829"
+   ],
+   "fuente": "GM 25199828",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-thermostat.html",
+   "aplicabilidad": "Termostato con empaquetadura GM; Trax (=Tracker) 2015-2020 4 Cyl 1.8L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "25200455",
+   "referencias": [
+    "GM 28290034 (reemplazo)"
+   ],
+   "fuente": "GM 25200455",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-trax-thermostat.html",
+   "aplicabilidad": "Conjunto termostato GM; Trax (=Tracker) 2015-2021 4 Cyl 1.4L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "cruze",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2019
+   ],
+   "codigo": "13515905",
+   "referencias": [
+    "GM 13597459 (anterior)"
+   ],
+   "fuente": "GM 13515905",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-cruze-brake_disc.html",
+   "aplicabilidad": "Disco delantero GM; Cruze (2a gen.) 2016-2019 4 Cyl 1.4L. Catálogo GM EE.UU.; tamaño de rueda/freno no indicado.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "spark-gt",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "95194917",
+   "referencias": [],
+   "fuente": "GM 95194917",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-spark-brake_pad.html",
+   "aplicabilidad": "Pastillas delanteras GM; Spark (M300, =Spark GT) 2013-2015 4 Cyl 1.2L, hatchback 4 puertas (catálogo EE.UU., motor LL0 asimilado a B12D1).",
+   "motorVersion": "1.2L B12D1",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "spark-gt",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "96471275",
+   "referencias": [
+    "GM 96534660 (anterior)"
+   ],
+   "fuente": "GM 96471275",
+   "url": "https://www.gmpartsgiant.com/oem-chevrolet-spark-brake_disc.html",
+   "aplicabilidad": "Disco delantero GM; Spark (M300, =Spark GT) 2013-2015 4 Cyl 1.2L (catálogo EE.UU.).",
+   "motorVersion": "1.2L B12D1",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "13502060",
+   "referencias": [],
+   "fuente": "GM 13502060",
+   "url": "https://www.gmpartsgiant.com/parts/gm-rotor-13502060.html",
+   "aplicabilidad": "Disco delantero GM; Trax (=Tracker) 2015-2022 LS/LT/LTZ 4 Cyl 1.8L.",
+   "motorVersion": "1.8L F18D4",
+   "marca": "chevrolet"
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2019
+   ],
+   "codigo": "13502060",
+   "referencias": [],
+   "fuente": "GM 13502060",
+   "url": "https://www.gmpartsgiant.com/parts/gm-rotor-13502060.html",
+   "aplicabilidad": "Disco delantero GM; Trax (=Tracker) 2015-2022 LS/LT/LTZ 4 Cyl 1.4L.",
+   "motorVersion": "1.4T LUJ",
+   "marca": "chevrolet"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "captiva",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Filtro Aire",
+   "motivo": "MANN C 29 008 aparece solo para Captiva 2.4 Z24SED (09/06-03/11), no para LE5/Z22D1; no se registró. Sí hay C 24 028 para el 1.5."
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "captiva",
+   "categoria": "Termostato",
+   "motivo": "El archivo mahle-2.json (investigación anterior) trae MAHLE TX 122 82 para Captiva 2.4 LE5 desde 03.2011, pero el catálogo Mahle (TecAlliance) no carga sin navegador y no se pudo verificar aquí."
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "colorado",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "corsa",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "corsa",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "corsa",
+   "categoria": "Bujias",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "corsa",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "corsa",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "corsa",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "corsa",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "DS 1866 aparece para Corsa 1.4 8V Flex 2009-2012 (mercado Brasil), motor distinto de C14NZ; no se registró."
+  },
+  {
+   "modelo": "corsa",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "d-max",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Bujias",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Filtro Aire",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Filtro Cabina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "groove",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Filtro Aire",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Filtro Cabina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "luv",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "montana",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "montana",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "montana",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "montana",
+   "categoria": "Filtro Aire",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "montana",
+   "categoria": "Filtro Cabina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "montana",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "montana",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "montana",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Bujias",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Filtro Aire",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Filtro Cabina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "n400-max",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "onix",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "onix",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "onix",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "onix",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "onix",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "onix",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "optra",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Bujias",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Filtro Aire",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Filtro Cabina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "sail",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Bujias",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark-gt",
+   "categoria": "Bobina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark-gt",
+   "categoria": "Filtro Aire",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark-gt",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "spark-gt",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "tracker",
+   "categoria": "Bobina",
+   "motivo": "Cubierto solo para Tracker 2014-2019 (1.8/1.4T); falta Tracker 2020+ 1.0T/1.2T."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Bomba Agua",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Disco Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Filtro Aire",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Filtro Cabina",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Pastillas Del.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "trooper",
+   "categoria": "Termostato",
+   "motivo": "No encontrado en las fuentes públicas consultadas (MANN-FILTER, DS, gmpartsgiant.com/GM) en el tiempo disponible; Brembo y algunas páginas Dacomsa no cargaron."
+  },
+  {
+   "modelo": "(varios)",
+   "categoria": "Alternador / Sensor MAP",
+   "motivo": "No buscados (prioridad baja según instrucciones)."
+  }
+ ]
+}

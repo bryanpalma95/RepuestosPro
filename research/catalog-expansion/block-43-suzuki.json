@@ -1,0 +1,1141 @@
+{
+ "metadata": {
+  "tema": "Suzuki",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "marca": "suzuki",
+   "modelo": "apv",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2010,
+    2017
+   ],
+   "codigo": "DB1460",
+   "referencias": [
+    "DB1460GCT"
+   ],
+   "fuente": "Bendix DB1460 (listado eBay Australia)",
+   "url": "https://www.ebay.com.au/itm/141016855767",
+   "aplicabilidad": "Suzuki APV Van 1.6 16V G16A (GC, GD), 2005-2017, delanteras"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "alto",
+   "categoria": "Bomba Agua",
+   "años": [
+    2012,
+    2019
+   ],
+   "codigo": "17400M53M02",
+   "referencias": [],
+   "fuente": "Maruti Suzuki Genuine Parts 17400M53M02 (OEM)",
+   "url": "https://www.marutisuzuki.com/genuine-parts/pump-assy-water/17400m53m02",
+   "aplicabilidad": "Alto 800 (motor 0.8 F8D), 2012-2019 según la página (variantes LX/LXI/VXI/CNG); lista parcial",
+   "motorVersion": "0.8L F8D"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "apv",
+   "categoria": "Filtro Aire",
+   "años": [
+    2010,
+    2024
+   ],
+   "codigo": "A-1429",
+   "referencias": [
+    "13780-61J00"
+   ],
+   "fuente": "Sakura A-1429",
+   "url": "https://www.sakurafilter.com/products/sak001-a-1429/export?type=pdf",
+   "aplicabilidad": "Suzuki APV / APV Arena, gasolina; la ficha indica años 2004 y 2005 (año de inicio, sin año final). OE Suzuki 13780-61J00"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "jimny",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2018
+   ],
+   "codigo": "VF2020",
+   "referencias": [],
+   "fuente": "K&N VF2020",
+   "url": "https://www.knfilters.com/mx/cabin-air-filters/suzuki/jimny",
+   "aplicabilidad": "Suzuki Jimny 1.3L L4 gasolina, 1998-2018 (generación anterior, motor 1.3)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "carry",
+   "categoria": "Filtro Aire",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "A-14630",
+   "referencias": [
+    "13780-52S00",
+    "13780-52S00-000"
+   ],
+   "fuente": "Sakura A-14630",
+   "url": "https://www.sakurafilter.com/products/sak001-a-14630/export?type=pdf",
+   "aplicabilidad": "Suzuki Carry, gasolina; la ficha indica años 2018 y 2019 (año de inicio, sin año final ni motor). OE Suzuki 13780-52S00"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "25258.145.1",
+   "referencias": [
+    "55800-68L00",
+    "55800-61M00",
+    "55800-52R00",
+    "GDB3529",
+    "P 79 029",
+    "ADK84238"
+   ],
+   "fuente": "Zimmermann 25258.145.1",
+   "url": "https://www.zimmermann-bremsentechnik.eu/zimmermann-brake-pads-for-suzuki-vitara-ly-rear.html",
+   "aplicabilidad": "Suzuki Vitara (LY) 1.6 M16A 88 kW (y 1.4T K14C), desde 02/2015, eje trasero"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "s-cross",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "25258.145.1",
+   "referencias": [
+    "55800-68L00",
+    "55800-61M00",
+    "55800-52R00"
+   ],
+   "fuente": "Zimmermann 25258.145.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-25258-145-1-zimmermann/p844722.html",
+   "aplicabilidad": "Suzuki SX4 S-Cross (JY) 1.0T K10C, 1.4T K14C, 1.6 M16A, 08/2013-06/2022; S-Cross 1.4 Hybrid K14D desde 01/2022; eje trasero"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "baleno",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "25258.145.1",
+   "referencias": [
+    "55800-68L00",
+    "55800-61M00",
+    "55800-52R00"
+   ],
+   "fuente": "Zimmermann 25258.145.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-25258-145-1-zimmermann/p844722.html",
+   "aplicabilidad": "Suzuki Baleno (FW, EW) 1.2 K12C / 1.0T K10C, desde 02/2016, eje trasero (solo versiones con freno de disco trasero)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "swift",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "25258.145.1",
+   "referencias": [
+    "55800-68L00",
+    "55800-61M00",
+    "55800-52R00"
+   ],
+   "fuente": "Zimmermann 25258.145.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-25258-145-1-zimmermann/p844722.html",
+   "aplicabilidad": "Suzuki Swift (FZ/NZ) 1.2 K12B y 1.6 M16A desde 10/2010; Swift V (AZ) 1.2 K12C, 1.0T, 1.4 Sport K14C desde 01/2017; eje trasero (solo versiones con freno de disco trasero)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "alto",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2009,
+    2024
+   ],
+   "codigo": "23507.150.1",
+   "referencias": [
+    "5581080G01",
+    "5581080G10",
+    "5581084M00",
+    "5581076A01"
+   ],
+   "fuente": "Zimmermann 23507.150.1",
+   "url": "https://www.zimmermann-bremsentechnik.eu/zimmermann-brake-pads-for-suzuki-alto-gf-front.html",
+   "aplicabilidad": "Suzuki Alto (GF) 1.0 AMF310, 996 cc 50 kW, desde 01/2009, eje delantero (Alto europeo/A-Star; verificar que sea el mismo Alto K10 vendido en Chile)",
+   "motorVersion": "1.0L K10B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "25979.170.1",
+   "referencias": [
+    "55810-61M00",
+    "55810-61M01",
+    "55810-61M02",
+    "55810-61M50"
+   ],
+   "fuente": "Zimmermann 25979.170.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-25979-170-1-zimmermann/p844661.html",
+   "aplicabilidad": "Suzuki Vitara (LY) 1.6 M16A, 1.4T K14C, desde 02/2015, eje delantero"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "s-cross",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "25979.170.1",
+   "referencias": [
+    "55810-61M00",
+    "55810-61M01",
+    "55810-61M02",
+    "55810-61M50"
+   ],
+   "fuente": "Zimmermann 25979.170.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-25979-170-1-zimmermann/p844661.html",
+   "aplicabilidad": "Suzuki SX4 S-Cross (JY) 1.0T/1.4T/1.6 M16A 08/2013-06/2022 y S-Cross 1.4 Smart Hybrid K14D desde 01/2022, eje delantero"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-vitara",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "24346.170.1",
+   "referencias": [
+    "55200-65J00",
+    "55200-65J01",
+    "55200-65J10",
+    "55200-67D11"
+   ],
+   "fuente": "Zimmermann 24346.170.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-24346-170-1-zimmermann/p844913.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD) 2.4 J24B, 04/2005-02/2015, eje delantero",
+   "motorVersion": "2.4L J24B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-vitara",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "24346.170.1",
+   "referencias": [
+    "55200-65J00",
+    "55200-65J01",
+    "55200-65J10",
+    "55200-67D11"
+   ],
+   "fuente": "Zimmermann 24346.170.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-24346-170-1-zimmermann/p844913.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD) 1.6 M16A (JB416), 04/2005-02/2015, eje delantero",
+   "motorVersion": "1.6L M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-nomade",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "24346.170.1",
+   "referencias": [
+    "55200-65J00",
+    "55200-65J01",
+    "55200-65J10",
+    "55200-67D11"
+   ],
+   "fuente": "Zimmermann 24346.170.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-24346-170-1-zimmermann/p844913.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD; Grand Nomade en Chile) 2.4 J24B, 04/2005-02/2015, eje delantero",
+   "motorVersion": "2.4L J24B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-nomade",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "24346.170.1",
+   "referencias": [
+    "55200-65J00",
+    "55200-65J01",
+    "55200-65J10",
+    "55200-67D11"
+   ],
+   "fuente": "Zimmermann 24346.170.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-24346-170-1-zimmermann/p844913.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD; Grand Nomade en Chile) 1.6 M16A, 04/2005-02/2015, eje delantero",
+   "motorVersion": "1.6L M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "ignis",
+   "categoria": "Disco Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "540.5314.20",
+   "referencias": [
+    "55311-62R00"
+   ],
+   "fuente": "Zimmermann 540.5314.20 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-540-5314-20-zimmermann/p848060.html",
+   "aplicabilidad": "Suzuki Ignis III (MF, FF) 1.2 K12C (incl. Hybrid/AllGrip), desde 02/2016, eje delantero, 231 x 20 mm ventilado"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "baleno",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "540.5312.20",
+   "referencias": [
+    "55311-M69P10",
+    "55311-52R50"
+   ],
+   "fuente": "Zimmermann 540.5312.20 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-540-5312-20-zimmermann/p848058.html",
+   "aplicabilidad": "Suzuki Baleno (FW, EW) 1.2 K12C / 1.0T K10C, desde 02/2016, eje delantero, 252 x 20 mm ventilado"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "swift",
+   "categoria": "Disco Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "540.5312.20",
+   "referencias": [
+    "55311-M69P10",
+    "55311-52R50"
+   ],
+   "fuente": "Zimmermann 540.5312.20 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-540-5312-20-zimmermann/p848058.html",
+   "aplicabilidad": "Suzuki Swift V (AZ) 1.2 K12C/K12CS y 1.0T, desde 01/2017, eje delantero, 252 x 20 mm ventilado"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "swift",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "540.5300.20",
+   "referencias": [
+    "55311-68L00"
+   ],
+   "fuente": "Zimmermann 540.5300.20 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-540-5300-20-zimmermann/p848046.html",
+   "aplicabilidad": "Suzuki Swift (FZ, NZ) 1.2 K12B y 1.6 M16A, desde 10/2010, eje delantero, 256 x 22 mm (existe también versión 272 mm: 540.5301.20 / 540.5305.20; verificar diámetro)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "swift",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "540.5301.20",
+   "referencias": [
+    "55311-68L50"
+   ],
+   "fuente": "Zimmermann 540.5301.20 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-540-5301-20-zimmermann/p848047.html",
+   "aplicabilidad": "Suzuki Swift (FZ, NZ) 1.2 K12B, 10/2010-04/2017, eje delantero, 272 x 22 mm (alternativa a 256 mm; verificar diámetro)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "swift",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "24283.175.1",
+   "referencias": [
+    "55810-68L00",
+    "55810-68L50",
+    "55810-71L51",
+    "55810-M60M00"
+   ],
+   "fuente": "Zimmermann 24283.175.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-24283-175-1-zimmermann/p844932.html",
+   "aplicabilidad": "Suzuki Swift (FZ, NZ) 1.2 K12B, 10/2010-04/2017, eje delantero"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "swift",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "26710.150.2",
+   "referencias": [
+    "55810-52R00"
+   ],
+   "fuente": "Zimmermann 26710.150.2 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-26710-150-2-zimmermann/p2137183.html",
+   "aplicabilidad": "Suzuki Swift V (AZ) 1.2 K12C/K12CS/K12D Hybrid y 1.0T, desde 01/2017, eje delantero"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "ignis",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2024
+   ],
+   "codigo": "22824.150.1",
+   "referencias": [
+    "55810-62R00"
+   ],
+   "fuente": "Zimmermann 22824.150.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-22824-150-1-zimmermann/p1348357.html",
+   "aplicabilidad": "Suzuki Ignis III (MF, FF) 1.2 K12C / K12D Hybrid, 02/2016-08/2024, eje delantero"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "jimny",
+   "categoria": "Disco Del.",
+   "años": [
+    2010,
+    2026
+   ],
+   "codigo": "540.5307.20",
+   "referencias": [
+    "55211-76J02"
+   ],
+   "fuente": "Zimmermann 540.5307.20 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-540-5307-20-zimmermann/p848053.html",
+   "aplicabilidad": "Suzuki Jimny (SN, JB43) 1.3 M13A desde 09/1998 y Jimny (JB74) 1.5 K15B desde 07/2018, eje delantero, 290 x 10 mm sólido"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "jimny",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "21568.150.1",
+   "referencias": [
+    "55810-78R00"
+   ],
+   "fuente": "Zimmermann 21568.150.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-21568-150-1-zimmermann/p1439278.html",
+   "aplicabilidad": "Suzuki Jimny (A6G, JB74) 1.5 K15B AllGrip, desde 07/2018, eje delantero"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Pastillas Del.",
+   "años": [
+    1990,
+    2002
+   ],
+   "codigo": "23314.145.1",
+   "referencias": [
+    "55200-65D10",
+    "55200-65D11",
+    "55200-65D31",
+    "55200-65D50",
+    "55200-77E00"
+   ],
+   "fuente": "Zimmermann 23314.145.1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-23314-145-1-zimmermann/p845229.html",
+   "aplicabilidad": "Suzuki Vitara / Escudo (ET, TA) 1.6 G16A 8V (SE416, TA01), 07/1988-12/2002, eje delantero; también Grand Vitara I 2.0 J20A 1998-2005",
+   "motorVersion": "1.3L/1.6L (Vitara 90-14)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-vitara",
+   "categoria": "Bomba Agua",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "30701",
+   "referencias": [
+    "17400-69G00",
+    "17400-69G01",
+    "17400-69G02",
+    "17400-69G04"
+   ],
+   "fuente": "febi bilstein 30701 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-30701-febi/p122369.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD) 1.6 M16A AWD, 04/2005-02/2015",
+   "motorVersion": "1.6L M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-nomade",
+   "categoria": "Bomba Agua",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "30701",
+   "referencias": [
+    "17400-69G00",
+    "17400-69G01",
+    "17400-69G02",
+    "17400-69G04"
+   ],
+   "fuente": "febi bilstein 30701 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-30701-febi/p122369.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD; Grand Nomade) 1.6 M16A AWD, 04/2005-02/2015",
+   "motorVersion": "1.6L M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "jimny",
+   "categoria": "Bomba Agua",
+   "años": [
+    2010,
+    2018
+   ],
+   "codigo": "30701",
+   "referencias": [
+    "17400-69G00",
+    "17400-69G01",
+    "17400-69G02",
+    "17400-69G04"
+   ],
+   "fuente": "febi bilstein 30701 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-30701-febi/p122369.html",
+   "aplicabilidad": "Suzuki Jimny (SN, JB43) 1.3 16V M13A, desde 09/1998 (no cubre Jimny JB74 1.5 K15B)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "s-cross",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "30701",
+   "referencias": [
+    "17400-69G00",
+    "17400-69G01",
+    "17400-69G02",
+    "17400-69G04"
+   ],
+   "fuente": "febi bilstein 30701 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-30701-febi/p122369.html",
+   "aplicabilidad": "Suzuki SX4 S-Cross (JY) 1.6 M16A (AKK416), 08/2013-06/2022; solo motor 1.6 M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "30701",
+   "referencias": [
+    "17400-69G00",
+    "17400-69G01",
+    "17400-69G02",
+    "17400-69G04"
+   ],
+   "fuente": "febi bilstein 30701 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-30701-febi/p122369.html",
+   "aplicabilidad": "Suzuki Vitara (LY) 1.6 M16A (APK416), desde 02/2015; solo motor 1.6 M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Bomba Agua",
+   "años": [
+    1990,
+    2002
+   ],
+   "codigo": "VKPC 96402",
+   "referencias": [
+    "17400-60810",
+    "17400-60811",
+    "17400-60812",
+    "17400-60813",
+    "17400-60814",
+    "17400-60815"
+   ],
+   "fuente": "SKF VKPC 96402 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-vkpc-96402-skf/p462150.html",
+   "aplicabilidad": "Suzuki Vitara / Escudo (ET, TA) 1.6 G16A 8V y G16B 16V, 07/1988-12/2002",
+   "motorVersion": "1.3L/1.6L (Vitara 90-14)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "baleno",
+   "categoria": "Bomba Agua",
+   "años": [
+    1995,
+    2002
+   ],
+   "codigo": "VKPC 96402",
+   "referencias": [
+    "17400-60810",
+    "17400-60811",
+    "17400-60812",
+    "17400-60813",
+    "17400-60814",
+    "17400-60815"
+   ],
+   "fuente": "SKF VKPC 96402 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-vkpc-96402-skf/p462150.html",
+   "aplicabilidad": "Suzuki Baleno (EG) 1.6 i 16V G16B (SY416), 07/1995-05/2002; solo motor 1.6",
+   "motorVersion": "1.3L/1.6L (Vitara 90-14)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "alto",
+   "categoria": "Termostato",
+   "años": [
+    2009,
+    2024
+   ],
+   "codigo": "ADK89203",
+   "referencias": [
+    "17670-M83F00",
+    "17670-50G10",
+    "17670M50G10",
+    "17600-82850"
+   ],
+   "fuente": "Blue Print ADK89203 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89203-blue-print/p320235.html",
+   "aplicabilidad": "Suzuki Alto VII (GF) 1.0 K10B desde 01/2009 y Alto K10 1.0 K10B 10/2012-11/2014; 88 °C",
+   "motorVersion": "1.0L K10B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "celerio",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "ADK89203",
+   "referencias": [
+    "17670-M83F00",
+    "17670-50G10",
+    "17670M50G10"
+   ],
+   "fuente": "Blue Print ADK89203 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89203-blue-print/p320235.html",
+   "aplicabilidad": "Suzuki Celerio (LF) 1.0 K10B/K10C (AVK310), desde 03/2014; 88 °C",
+   "motorVersion": "1.0L K10B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "ignis",
+   "categoria": "Termostato",
+   "años": [
+    2017,
+    2024
+   ],
+   "codigo": "ADK89203",
+   "referencias": [
+    "17670-M83F00",
+    "17670-50G10",
+    "17670M50G10"
+   ],
+   "fuente": "Blue Print ADK89203 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89203-blue-print/p320235.html",
+   "aplicabilidad": "Suzuki Ignis III (MF, FF) 1.2 K12C (incl. Hybrid/AllGrip), 02/2016-08/2024; 88 °C"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "swift",
+   "categoria": "Termostato",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "ADK89203",
+   "referencias": [
+    "17670-M83F00",
+    "17670-50G10",
+    "17670M50G10"
+   ],
+   "fuente": "Blue Print ADK89203 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89203-blue-print/p320235.html",
+   "aplicabilidad": "Suzuki Swift V (AZ) 1.2 K12C / K12CS SHVS, desde 01/2017; 88 °C"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "s-cross",
+   "categoria": "Termostato",
+   "años": [
+    2022,
+    2026
+   ],
+   "codigo": "ADK89203",
+   "referencias": [
+    "17670-M83F00",
+    "17670-50G10",
+    "17670M50G10"
+   ],
+   "fuente": "Blue Print ADK89203 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89203-blue-print/p320235.html",
+   "aplicabilidad": "Suzuki S-Cross 1.5 Hybrid K15C (AKK415), desde 01/2022; solo motor K15C; 88 °C"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "baleno",
+   "categoria": "Termostato",
+   "años": [
+    1995,
+    2002
+   ],
+   "codigo": "ADK89203",
+   "referencias": [
+    "17670-M83F00",
+    "17670-50G10",
+    "17600-82850"
+   ],
+   "fuente": "Blue Print ADK89203 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89203-blue-print/p320235.html",
+   "aplicabilidad": "Suzuki Baleno (EG) 1.3 G13BA/G13BB y 1.6 G16B, 07/1995-05/2002; 88 °C",
+   "motorVersion": "1.3L/1.6L (Vitara 90-14)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Termostato",
+   "años": [
+    1990,
+    2002
+   ],
+   "codigo": "ADK89204",
+   "referencias": [
+    "17670-85C00",
+    "17670-60A00",
+    "17600-60810",
+    "17600-60812"
+   ],
+   "fuente": "Blue Print ADK89204 (aplicaciones vía tienda winparts)",
+   "url": "https://winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89204-blue-print/p320236.html",
+   "aplicabilidad": "Suzuki Vitara / Escudo (ET, TA) 1.6 G16A 8V y G16B 16V, 07/1988-12/2002; 82 °C",
+   "motorVersion": "1.3L/1.6L (Vitara 90-14)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "samurai",
+   "categoria": "Termostato",
+   "años": [
+    1990,
+    1999
+   ],
+   "codigo": "ADK89204",
+   "referencias": [
+    "17670-85C00",
+    "17670-60A00",
+    "17600-60810",
+    "17600-60812"
+   ],
+   "fuente": "Blue Print ADK89204 (aplicaciones vía tienda winparts)",
+   "url": "https://winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89204-blue-print/p320236.html",
+   "aplicabilidad": "Suzuki Samurai (SJ) 1.0 F10A y 1.3 G13BA (SJ413), 09/1984-12/2004; 82 °C",
+   "motorVersion": "1.0L/1.3L (Samurai)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "jimny",
+   "categoria": "Termostato",
+   "años": [
+    2010,
+    2018
+   ],
+   "codigo": "ADK89212C",
+   "referencias": [
+    "17670-50G10",
+    "17670-M83F00",
+    "17670-77G10",
+    "17670-76G10"
+   ],
+   "fuente": "Blue Print ADK89212C (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-adk89212c-blue-print/p320241.html",
+   "aplicabilidad": "Suzuki Jimny (SN, JB43) 1.3 16V M13A, desde 09/1998 (con junta); 88 °C; no cubre JB74 K15B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "ADK84346",
+   "referencias": [
+    "55311-61M00",
+    "55311-61M10",
+    "55311-61M11"
+   ],
+   "fuente": "Blue Print ADK84346 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-adk84346-blue-print/p507922.html",
+   "aplicabilidad": "Suzuki Vitara (LY) 1.6 M16A, 1.4T K14C, 1.4 Hybrid K14D, 1.0T, desde 02/2015, eje delantero, 280 x 22 mm ventilado"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "s-cross",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "ADK84346",
+   "referencias": [
+    "55311-61M00",
+    "55311-61M10",
+    "55311-61M11"
+   ],
+   "fuente": "Blue Print ADK84346 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-adk84346-blue-print/p507922.html",
+   "aplicabilidad": "Suzuki SX4 S-Cross (JY) 1.6 M16A / 1.4T / 1.0T 08/2013-06/2022 y S-Cross 1.4 Smart Hybrid K14D / 1.5 Hybrid K15C desde 01/2022, eje delantero, 280 x 22 mm"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "celerio",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "540.5311.20",
+   "referencias": [
+    "55311-84M00"
+   ],
+   "fuente": "Zimmermann 540.5311.20 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-540-5311-20-zimmermann/p848057.html",
+   "aplicabilidad": "Suzuki Celerio (LF) 1.0 K10B/K10C (AVK310), desde 03/2014, eje delantero, 231 x 20 mm ventilado",
+   "motorVersion": "1.0L K10B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "celerio",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "BD2935",
+   "referencias": [
+    "55311-84M00"
+   ],
+   "fuente": "Bosch BD2935 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-bd2935-bosch/p1494870.html",
+   "aplicabilidad": "Suzuki Celerio (LF) 1.0 K10B/K10C (AVK310), desde 03/2014, eje delantero, 231 x 20 mm ventilado",
+   "motorVersion": "1.0L K10B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "alto",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2014
+   ],
+   "codigo": "ADK84229",
+   "referencias": [
+    "55810M79F10",
+    "55810-76G01-000",
+    "55810M76G10",
+    "55810M67P10"
+   ],
+   "fuente": "Blue Print ADK84229 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-adk84229-blue-print/p313602.html",
+   "aplicabilidad": "Suzuki Alto K10 1.0 K10B, 10/2012-11/2014, eje delantero",
+   "motorVersion": "1.0L K10B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Pastillas Del.",
+   "años": [
+    1990,
+    2002
+   ],
+   "codigo": "ADK84219",
+   "referencias": [
+    "55200-65D00-000",
+    "55200-65D01-000",
+    "55200-67D00",
+    "55200-84A00"
+   ],
+   "fuente": "Blue Print ADK84219 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-adk84219-blue-print/p313592.html",
+   "aplicabilidad": "Suzuki Vitara / Escudo (ET, TA) 1.6 G16A 8V y 1.6i 16V G16B, 07/1988-12/2002, eje delantero (alternativa a Zimmermann 23314.145.1; verificar forma de pastilla)",
+   "motorVersion": "1.3L/1.6L (Vitara 90-14)"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "alto",
+   "categoria": "Bobina",
+   "años": [
+    2009,
+    2024
+   ],
+   "codigo": "GN10615-12B1",
+   "referencias": [
+    "33400-51K40",
+    "33400-51K60",
+    "33400-M68K20",
+    "33400M67L00"
+   ],
+   "fuente": "Delphi GN10615-12B1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-gn10615-12b1-delphi/p1184844.html",
+   "aplicabilidad": "Suzuki Alto VII (GF) 1.0 K10B desde 01/2009 y Alto K10 1.0 K10B 10/2012-11/2014",
+   "motorVersion": "1.0L K10B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-vitara",
+   "categoria": "Bobina",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "GN10615-12B1",
+   "referencias": [
+    "33400-51K40",
+    "33400-51K60",
+    "33400-M68K20"
+   ],
+   "fuente": "Delphi GN10615-12B1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-gn10615-12b1-delphi/p1184844.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD) 2.4 J24B AWD, 04/2005-02/2015",
+   "motorVersion": "2.4L J24B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-nomade",
+   "categoria": "Bobina",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "GN10615-12B1",
+   "referencias": [
+    "33400-51K40",
+    "33400-51K60",
+    "33400-M68K20"
+   ],
+   "fuente": "Delphi GN10615-12B1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-gn10615-12b1-delphi/p1184844.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD; Grand Nomade) 2.4 J24B AWD, 04/2005-02/2015",
+   "motorVersion": "2.4L J24B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-vitara",
+   "categoria": "Bobina",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "U4008",
+   "referencias": [
+    "33400-65G00",
+    "33400-65G01",
+    "33400-65G02",
+    "33400-62J00",
+    "33400-M78L00"
+   ],
+   "fuente": "NGK U4008 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-u4008-ngk/p575800.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD) 1.6 M16A AWD (JB416), 04/2005-02/2015",
+   "motorVersion": "1.6L M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-nomade",
+   "categoria": "Bobina",
+   "años": [
+    2008,
+    2015
+   ],
+   "codigo": "U4008",
+   "referencias": [
+    "33400-65G00",
+    "33400-65G01",
+    "33400-65G02",
+    "33400-62J00",
+    "33400-M78L00"
+   ],
+   "fuente": "NGK U4008 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-u4008-ngk/p575800.html",
+   "aplicabilidad": "Suzuki Grand Vitara II (JT/TE/TD; Grand Nomade) 1.6 M16A AWD (JB416), 04/2005-02/2015",
+   "motorVersion": "1.6L M16A"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "vitara",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "TH47188G1",
+   "referencias": [
+    "1767066D00",
+    "1767066D01",
+    "1767066M00"
+   ],
+   "fuente": "Gates TH47188G1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-th47188g1-gates/p489122.html",
+   "aplicabilidad": "Suzuki Vitara (LY) 1.6 M16A (APK416), 02/2015-07/2020; solo motor 1.6 M16A; 88 °C"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "s-cross",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "TH47188G1",
+   "referencias": [
+    "1767066D00",
+    "1767066D01",
+    "1767066M00"
+   ],
+   "fuente": "Gates TH47188G1 (aplicaciones vía tienda winparts)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-th47188g1-gates/p489122.html",
+   "aplicabilidad": "Suzuki SX4 S-Cross (JY) 1.6 M16A (AKK416), 08/2013-06/2022; solo motor 1.6 M16A; 88 °C"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "apv",
+   "categoria": "Bujias",
+   "motivo": "Solo se halló un juego Autolite SP4480-B en tienda sin años ni código de bujía individual; no registrado"
+  },
+  {
+   "modelo": "apv",
+   "categoria": "Filtro Cabina",
+   "motivo": "No se encontró ficha de fabricante con aplicación APV"
+  },
+  {
+   "modelo": "apv",
+   "categoria": "Bobina",
+   "motivo": "APV no figura en catálogos europeos consultados (winparts/TecDoc); sin fuente pública"
+  },
+  {
+   "modelo": "apv",
+   "categoria": "Termostato",
+   "motivo": "Sin fuente pública con aplicación APV"
+  },
+  {
+   "modelo": "apv",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin fuente pública con aplicación APV"
+  },
+  {
+   "modelo": "apv",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "No investigado por tiempo"
+  },
+  {
+   "modelo": "apv",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No investigado por tiempo"
+  },
+  {
+   "modelo": "ertiga",
+   "categoria": "Pastillas Del.",
+   "motivo": "marutisuzuki.com muestra 55810M60M00 solo para Ertiga 2012-2018 (generación anterior); sin fuente para 2018+"
+  },
+  {
+   "modelo": "ertiga",
+   "categoria": "Bomba Agua",
+   "motivo": "Páginas de bombas en marutisuzuki.com no muestran modelos compatibles o dan 404"
+  },
+  {
+   "modelo": "dzire",
+   "categoria": "Pastillas Del.",
+   "motivo": "Modelo de mercado indio; no está en catálogos europeos y marutisuzuki.com no mostró compatibilidad"
+  },
+  {
+   "modelo": "xl7",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin fuente pública encontrada"
+  },
+  {
+   "modelo": "fronx",
+   "categoria": "Filtro Cabina",
+   "motivo": "Sin ficha de fabricante con aplicación Fronx"
+  },
+  {
+   "modelo": "grand-vitara",
+   "categoria": "Disco Del.",
+   "motivo": "Bosch BD1402 (294x25) en winparts no mostró la lista de aplicación; Brembo no cargó"
+  },
+  {
+   "modelo": "grand-vitara",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Brembo P 79 018 sin eje indicado; no se encontró ficha trasera clara"
+  },
+  {
+   "modelo": "grand-vitara",
+   "categoria": "Bomba Agua",
+   "motivo": "Se halló bomba para 1.6 M16A (febi 30701); para 2.4 J24B no se encontró ficha de fabricante"
+  },
+  {
+   "modelo": "celerio",
+   "categoria": "Pastillas Del.",
+   "motivo": "Brembo lista solo referencias WVA 23507/24423 sin código; la ficha Zimmermann 23507.150.1 no mostró Celerio en la parte leída"
+  },
+  {
+   "modelo": "carry",
+   "categoria": "Distribuidor/Bobina",
+   "motivo": "NGK U4008 lista Carry 1.3 G13BB 2000-2006, pero no se puede asignar a una etiqueta de motor de la lista sin ambigüedad; no registrado"
+  },
+  {
+   "modelo": "samurai",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado por tiempo"
+  },
+  {
+   "modelo": "maruti",
+   "categoria": "Pastillas Del.",
+   "motivo": "No investigado por tiempo"
+  }
+ ]
+}

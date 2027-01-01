@@ -1,0 +1,1342 @@
+{
+ "metadata": {
+  "tema": "Fiat",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., Europa, México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Argo 1.0 6V Flex desde 05/2017 (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Argo 1.3 8V Flex desde 05/2017 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Argo 1.8 16V e-Torq Flex desde 05/2017 (mercado Brasil)",
+   "motorVersion": "1.8L E.torQ"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "cronos",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Cronos 1.3 8V Flex desde 02/2018 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "cronos",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Cronos 1.8 16V Flex desde 08/2018 (mercado Brasil)",
+   "motorVersion": "1.8L E.torQ"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "mobi",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Mobi 1.0 6V Drive Flex (Firefly) desde 01/2017 (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Strada (nueva) 1.3 8V Flex desde 06/2020 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Uno 1.0 12V Firefly 3 cil. (Attractive/Way) desde 09/2016 (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "CU 20 006/1",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 20 006/1 (folleto línea leve Brasil, feb 2022)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/folheto_linha_leve_592x210mm_fev22_WEB.pdf",
+   "aplicabilidad": "Uno 1.3 8V Firefly 4 cil. (Way/Sporting) desde 09/2016 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "CU 2629",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2629 (guía filtros de cabina Brasil, 2016)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/2016.01%20af_job_6116_brief19_web%20-%20Eletronico.pdf",
+   "aplicabilidad": "Strada 1.4 8V Flex 01/2010-06/2012 y Strada 1.4 8V Fire Flex (CD Working 3 puertas) desde 02/2013 (mercado Brasil; guía de 2016)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "palio",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2016
+   ],
+   "codigo": "CU 2629",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2629 (guía filtros de cabina Brasil, 2016)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/2016.01%20af_job_6116_brief19_web%20-%20Eletronico.pdf",
+   "aplicabilidad": "Palio 1.4 8V Flex (Attractive) desde 05/2009 (Palio anterior, mercado Brasil; el Novo Palio 1.0 EVO desde 11/2011 usa CUK 20 011)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2011
+   ],
+   "codigo": "CUK 20 011",
+   "referencias": [],
+   "fuente": "MANN-FILTER CUK 20 011 (guía filtros de cabina Brasil, 2016)",
+   "url": "https://www.mann-filter.com/content/dam/website/mann-filter/mann-filter-com/br-pt/documents/2016.01%20af_job_6116_brief19_web%20-%20Eletronico.pdf",
+   "aplicabilidad": "Novo Uno 1.4 EVO 8V Fire Flex (Way/Attractive) desde 05/2010 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Bujias",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "ILMAR8C9D",
+   "referencias": [],
+   "fuente": "NGK ILMAR8C9D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Argo 1.0 6v Firefly (72/77cv) desde 2017, separación 0,9 mm (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Bujias",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "ILMAR8C9D",
+   "referencias": [],
+   "fuente": "NGK ILMAR8C9D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Argo 1.3 8v Firefly (101/109cv) desde 2017, separación 0,9 mm (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Bujias",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "IZKR8C10D",
+   "referencias": [],
+   "fuente": "NGK IZKR8C10D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Argo 1.8 16v E.torQ (135/139cv) desde 2017, separación 1,0 mm (mercado Brasil)",
+   "motorVersion": "1.8L E.torQ"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Bobina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "U5443",
+   "referencias": [],
+   "fuente": "NGK U5443 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Argo 1.0 6v Firefly (72/77cv) desde 2017 (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Bobina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "U5443",
+   "referencias": [],
+   "fuente": "NGK U5443 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Argo 1.3 8v Firefly (101/109cv) desde 2017 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "cronos",
+   "categoria": "Bujias",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "ILMAR8C9D",
+   "referencias": [],
+   "fuente": "NGK ILMAR8C9D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Cronos 1.3 8v Firefly (101/109cv) desde 2018, separación 0,9 mm (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "cronos",
+   "categoria": "Bujias",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "IZKR8C10D",
+   "referencias": [],
+   "fuente": "NGK IZKR8C10D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Cronos 1.8 16v E.torQ (135/139cv) desde 2018, separación 1,0 mm (mercado Brasil)",
+   "motorVersion": "1.8L E.torQ"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "cronos",
+   "categoria": "Bobina",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "U5443",
+   "referencias": [],
+   "fuente": "NGK U5443 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Cronos 1.3 8v Firefly (101/109cv) desde 2018 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "mobi",
+   "categoria": "Bujias",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "ILMAR8C9D",
+   "referencias": [],
+   "fuente": "NGK ILMAR8C9D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Mobi 1.0 6v Firefly (72/77cv) desde 2016, separación 0,9 mm (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "mobi",
+   "categoria": "Bobina",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "U5443",
+   "referencias": [],
+   "fuente": "NGK U5443 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Mobi 1.0 6v Firefly (72/77cv) desde 2016 (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Bujias",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "ILMAR8C9D",
+   "referencias": [],
+   "fuente": "NGK ILMAR8C9D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Strada 1.3 8v Firefly (109cv) desde 2020, separación 0,9 mm (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Bobina",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "U5443",
+   "referencias": [],
+   "fuente": "NGK U5443 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Strada 1.3 8v Firefly (109cv) desde 2020 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Bujias",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "BKR6E-D",
+   "referencias": [
+    "BKR6EGP",
+    "BKR6EIX"
+   ],
+   "fuente": "NGK BKR6E-D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Strada 1.4 8v Flex (85/86cv) desde 2007, separación 0,8 mm (mercado Brasil); alternativas BKR6EGP/BKR6EIX en la misma línea"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Bobina",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "U2079",
+   "referencias": [],
+   "fuente": "NGK U2079 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Strada 1.4 8v Fire Flex (80/81cv) desde 2006 y 1.4 8v Flex (85/86cv) desde 2007 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Bujias",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "ILMAR8C9D",
+   "referencias": [],
+   "fuente": "NGK ILMAR8C9D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Uno 1.0 6v Firefly (72/77cv) desde 2016, separación 0,9 mm (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Bujias",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "ILMAR8C9D",
+   "referencias": [],
+   "fuente": "NGK ILMAR8C9D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Uno 1.3 8v Firefly (101/109cv) desde 2016, separación 0,9 mm (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Bobina",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "U5443",
+   "referencias": [],
+   "fuente": "NGK U5443 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Uno 1.0 6v Firefly (72/77cv) desde 2016 (mercado Brasil)",
+   "motorVersion": "1.0L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Bobina",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "U5443",
+   "referencias": [],
+   "fuente": "NGK U5443 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Uno 1.3 8v Firefly (101/109cv) desde 2016 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Bujias",
+   "años": [
+    2010,
+    2011
+   ],
+   "codigo": "ZKR8B-10",
+   "referencias": [],
+   "fuente": "NGK ZKR8B-10 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Uno 1.4 Fire EVO (85/88cv) 2010 a 2016, separación 1,0 mm (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Bobina",
+   "años": [
+    2010,
+    2011
+   ],
+   "codigo": "U6061",
+   "referencias": [],
+   "fuente": "NGK U6061 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Uno 1.4 Fire EVO (85/88cv) 2010 a 2016 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "palio",
+   "categoria": "Bujias",
+   "años": [
+    2010,
+    2012
+   ],
+   "codigo": "BKR6E-D",
+   "referencias": [
+    "BKR6EGP",
+    "BKR6EIX"
+   ],
+   "fuente": "NGK BKR6E-D (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Palio 1.4 8v Flex (85/86cv) 2008 a 2012, separación 0,8 mm (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "palio",
+   "categoria": "Bobina",
+   "años": [
+    2010,
+    2012
+   ],
+   "codigo": "U2079",
+   "referencias": [],
+   "fuente": "NGK U2079 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Palio 1.4 8v Flex (85/86cv) 2008 a 2012 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "palio",
+   "categoria": "Bujias",
+   "años": [
+    2011,
+    2017
+   ],
+   "codigo": "ZKR8B-10",
+   "referencias": [],
+   "fuente": "NGK ZKR8B-10 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Palio 1.4 8v Fire EVO (85/88cv) 2011 a 2017, separación 1,0 mm (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "palio",
+   "categoria": "Bobina",
+   "años": [
+    2011,
+    2017
+   ],
+   "codigo": "U6061",
+   "referencias": [],
+   "fuente": "NGK U6061 (catálogo NGK/NTK 4R Brasil, 04/2024)",
+   "url": "https://automotivo.ngkntk.com.br/wp-content/uploads/2021/12/CatalogoNGKNTK_4R_01042024_SITE.pdf?country=br&lang=pt",
+   "aplicabilidad": "Palio 1.4 8v Fire EVO (85/88cv) 2011 a 2017 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "pulse",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2022,
+    2026
+   ],
+   "codigo": "N-2104",
+   "referencias": [],
+   "fuente": "Cobreq N-2104 (ficha de lanzamiento)",
+   "url": "https://cobreq.com.br/wp-content/uploads/2023/03/Ficha-de-Lancamento-N-2104.pdf",
+   "aplicabilidad": "Pulse Drive 1.3, eje delantero, 2022 en adelante; 140,8 x 49,5 x 16,7 mm, antirruido (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "cronos",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2022,
+    2026
+   ],
+   "codigo": "N-2104",
+   "referencias": [],
+   "fuente": "Cobreq N-2104 (ficha de lanzamiento)",
+   "url": "https://cobreq.com.br/wp-content/uploads/2023/03/Ficha-de-Lancamento-N-2104.pdf",
+   "aplicabilidad": "Cronos Drive 1.3, eje delantero, 2022 en adelante; 140,8 x 49,5 x 16,7 mm, antirruido (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2022,
+    2026
+   ],
+   "codigo": "N-2104",
+   "referencias": [],
+   "fuente": "Cobreq N-2104 (ficha de lanzamiento)",
+   "url": "https://cobreq.com.br/wp-content/uploads/2023/03/Ficha-de-Lancamento-N-2104.pdf",
+   "aplicabilidad": "Argo Trekking 1.3, eje delantero, 2022 en adelante; 140,8 x 49,5 x 16,7 mm, antirruido (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2020,
+    2026
+   ],
+   "codigo": "N-772",
+   "referencias": [
+    "N-2129"
+   ],
+   "fuente": "Cobreq N-772 (boletín técnico 03/2022)",
+   "url": "https://cobreq.com.br/wp-content/uploads/2022/04/Dica-Troca-de-pastilha-N-772-FIAT-STRADA.pdf",
+   "aplicabilidad": "Nueva Strada (2ª generación, lanzada 2020), todas las cabinas y motorizaciones, freno delantero pistón 54 mm (mercado Brasil). N-2129 es la versión sin aislador antirruido según cobreq.com.br",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "fiorino",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "HQJ-3012PA",
+   "referencias": [],
+   "fuente": "Jurid HQJ-3012PA (tienda Disk Peças, lista de aplicación en la ficha)",
+   "url": "https://www.diskpecas.com.br/jogo-de-pastilhas-de-freio-dianteira-argo-cronos-mobi-17-doblo-09-fiorino-e-strada-partner-22-jurid-hqj-3012pa/p/60348",
+   "aplicabilidad": "Pastilla delantera; Fiorino Novo 1.4 desde 2014 (mercado Brasil; dato de tienda)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "argo",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "HQJ-3012PA",
+   "referencias": [],
+   "fuente": "Jurid HQJ-3012PA (tienda Disk Peças, lista de aplicación en la ficha)",
+   "url": "https://www.diskpecas.com.br/jogo-de-pastilhas-de-freio-dianteira-argo-cronos-mobi-17-doblo-09-fiorino-e-strada-partner-22-jurid-hqj-3012pa/p/60348",
+   "aplicabilidad": "Pastilla delantera; Argo 1.3 desde 2017 (mercado Brasil; dato de tienda)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "cronos",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2018,
+    2026
+   ],
+   "codigo": "HQJ-3012PA",
+   "referencias": [],
+   "fuente": "Jurid HQJ-3012PA (tienda Disk Peças, lista de aplicación en la ficha)",
+   "url": "https://www.diskpecas.com.br/jogo-de-pastilhas-de-freio-dianteira-argo-cronos-mobi-17-doblo-09-fiorino-e-strada-partner-22-jurid-hqj-3012pa/p/60348",
+   "aplicabilidad": "Pastilla delantera; Cronos 1.3 desde 2017 (mercado Brasil; dato de tienda)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "mobi",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "HQJ-3012PA",
+   "referencias": [],
+   "fuente": "Jurid HQJ-3012PA (tienda Disk Peças, lista de aplicación en la ficha)",
+   "url": "https://www.diskpecas.com.br/jogo-de-pastilhas-de-freio-dianteira-argo-cronos-mobi-17-doblo-09-fiorino-e-strada-partner-22-jurid-hqj-3012pa/p/60348",
+   "aplicabilidad": "Pastilla delantera; Mobi desde 2017, sin motor indicado (mercado Brasil; dato de tienda)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "ducato",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "1862",
+   "referencias": [
+    "FIAT 55187973",
+    "FIAT 504048261",
+    "FIAT 46798369",
+    "FIAT 46798367",
+    "FIAT 55187979",
+    "FIAT 112685",
+    "Bosch 0232103052",
+    "MTE 70421"
+   ],
+   "fuente": "DS 1862 (sensor de fase CMP, catálogo DS Indústria)",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/1862",
+   "aplicabilidad": "Ducato 2.3 4 cil. 16v diésel, 2012 a 2017 (mercado Brasil); la página también lista Ducato 2.8 JTD 2005-2009"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "palio",
+   "categoria": "Disco Del.",
+   "años": [
+    2011,
+    2018
+   ],
+   "codigo": "BD8929",
+   "referencias": [
+    "FIAT 46788929",
+    "Hipper Freios HF31C",
+    "MDS D43B",
+    "TRW RCDI08340",
+    "Brembo 09861611",
+    "Textar 92118003",
+    "Zimmermann 230236720"
+   ],
+   "fuente": "Fremax BD8929 (catálogo Auto Experts, grupo Randon)",
+   "url": "https://www.autoexperts.parts/en/br/fremax/product/dcb15a06-50a1-92314cc6-2fb6-8b3c148d-74f9",
+   "aplicabilidad": "Disco delantero ventilado 240,2 mm, espesor 20 mm (mín. 18,2), 4 agujeros; Palio EVO Attractive Fire EVO 1.4 8V 2011-2017 y Attractive Best Seller Fire EVO 1.4 2014-2018 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Disco Del.",
+   "años": [
+    2016,
+    2021
+   ],
+   "codigo": "BD8929",
+   "referencias": [
+    "FIAT 46788929",
+    "Hipper Freios HF31C",
+    "MDS D43B",
+    "TRW RCDI08340",
+    "Brembo 09861611",
+    "Textar 92118003",
+    "Zimmermann 230236720"
+   ],
+   "fuente": "Fremax BD8929 (catálogo Auto Experts, grupo Randon)",
+   "url": "https://www.autoexperts.parts/en/br/fremax/product/dcb15a06-50a1-92314cc6-2fb6-8b3c148d-74f9",
+   "aplicabilidad": "Disco delantero ventilado 240,2 mm; Uno Way 1.3 Firefly 8V 2016-2023 y Sporting 1.3 Firefly 2016-2019 (mercado Brasil)",
+   "motorVersion": "1.3L Firefly"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2018,
+    2020
+   ],
+   "codigo": "1865",
+   "referencias": [
+    "FIAT 55248263",
+    "FIAT 55223464"
+   ],
+   "fuente": "DS 1865 (sensor de rotación PMS-CKP, catálogo DS Indústria)",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1865",
+   "aplicabilidad": "Strada 1.8 4 cil. 16v Flex E.TorQ, 2010 a 2020 (mercado Brasil; Strada generación anterior)",
+   "motorVersion": "1.8L E.torQ"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "fiorino",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "1809",
+   "referencias": [
+    "FIAT 46754539",
+    "FIAT 46754538",
+    "FIAT 46474583",
+    "FIAT 55187332",
+    "FIAT 55236455"
+   ],
+   "fuente": "DS 1809 (sensor de rotación PMS-CKP, catálogo DS Indústria)",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1809",
+   "aplicabilidad": "Fiorino 1.4 4 cil. 8v Flex MPI, 2014 a 2021 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "palio",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2010,
+    2017
+   ],
+   "codigo": "1809",
+   "referencias": [
+    "FIAT 46754539",
+    "FIAT 46754538",
+    "FIAT 46474583",
+    "FIAT 55187332",
+    "FIAT 55236455"
+   ],
+   "fuente": "DS 1809 (sensor de rotación PMS-CKP, catálogo DS Indústria)",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1809",
+   "aplicabilidad": "Palio 1.4 4 cil. 8v Flex MPI, 2006 a 2017 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "strada",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "1809",
+   "referencias": [
+    "FIAT 46754539",
+    "FIAT 46754538",
+    "FIAT 46474583",
+    "FIAT 55187332",
+    "FIAT 55236455"
+   ],
+   "fuente": "DS 1809 (sensor de rotación PMS-CKP, catálogo DS Indústria)",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1809",
+   "aplicabilidad": "Strada 1.4 4 cil. 8v Flex, 2006 a 2020 (mercado Brasil)"
+  },
+  {
+   "marca": "fiat",
+   "modelo": "uno",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2011,
+    2011
+   ],
+   "codigo": "1809",
+   "referencias": [
+    "FIAT 46754539",
+    "FIAT 46754538",
+    "FIAT 46474583",
+    "FIAT 55187332",
+    "FIAT 55236455"
+   ],
+   "fuente": "DS 1809 (sensor de rotación PMS-CKP, catálogo DS Indústria)",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1809",
+   "aplicabilidad": "Uno 1.4 4 cil. 8v Flex, 2011 a 2021 (mercado Brasil); dentro del rango de este registro solo cae 2011"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "147l",
+   "categoria": "Bobina",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): Catálogo NGK Brasil 2024 no lista bobina para este modelo/motor"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Bujias",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): NGK Brasil lista el 147 solo con motores 1050/1300, no 1.4L"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Filtro Aire",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): No se encontró tabla pública del fabricante (MANN/Bosch) con este modelo y motor; el PDF de Bosch 2019 venía truncado"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Filtro Cabina",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): Sin tabla pública del fabricante para este modelo/motor"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): Sin página de fabricante con este modelo/motor (catálogo Cobreq completo requiere formulario)"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): Catálogo DS: no se encontró código para este motor en las fichas revisadas (1801,1802,1804,1809,1865,1894)"
+  },
+  {
+   "modelo": "147l",
+   "categoria": "Termostato",
+   "motivo": "Rango 1990-1997 (1.4L (Uno legacy, 147L)): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "argo",
+   "categoria": "Bobina",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.8L E.torQ"
+  },
+  {
+   "modelo": "argo",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "argo",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "argo",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "argo",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "argo",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "argo",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Catálogo DS: no se encontró código para este motor en las fichas revisadas (1801,1802,1804,1809,1865,1894)"
+  },
+  {
+   "modelo": "argo",
+   "categoria": "Termostato",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Bobina",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Bujias",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Filtro Cabina",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Catálogo DS: no se encontró código para este motor en las fichas revisadas (1801,1802,1804,1809,1865,1894)"
+  },
+  {
+   "modelo": "cronos",
+   "categoria": "Termostato",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "ducato",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2014-2026 (2.3D F1A MultiJet): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "ducato",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2014-2026 (2.3D F1A MultiJet): No se buscó en fuentes europeas por límite de consultas"
+  },
+  {
+   "modelo": "ducato",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2014-2026 (2.3D F1A MultiJet): Sin página de fabricante con este modelo/motor (catálogo Cobreq completo requiere formulario)"
+  },
+  {
+   "modelo": "ducato",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2014-2026 (2.3D F1A MultiJet): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "ducato",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Rango 2014-2026 (2.3D F1A MultiJet): Catálogo DS: no se encontró código para este motor en las fichas revisadas (1801,1802,1804,1809,1865,1894)"
+  },
+  {
+   "modelo": "ducato",
+   "categoria": "Termostato",
+   "motivo": "Rango 2014-2026 (2.3D F1A MultiJet): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Bobina",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): NGK Brasil lista Fiorino solo con 1.3 Fire, no 1.4"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Bujias",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): NGK Brasil lista Fiorino solo con 1.3 Fire, no 1.4"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Filtro Aire",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): K&N 33-2931 aparece para 'Fiorino 1.4' pero corresponde a la Fiorino europea (Grande Punto), no a la versión latinoamericana; descartado"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Filtro Cabina",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): Sin tabla pública del fabricante para este modelo/motor"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "fiorino",
+   "categoria": "Termostato",
+   "motivo": "Rango 2010-2026 (1.4L Fire / Fire EVO): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Bobina",
+   "motivo": "Rango 2017-2026: sin código verificado para 1.3L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2017-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Bujias",
+   "motivo": "Rango 2017-2026: sin código verificado para 1.3L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2017-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Filtro Cabina",
+   "motivo": "Rango 2017-2026: sin código verificado para 1.3L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2017-2026: sin código verificado para 1.0L Firefly, 1.3L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2017-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2017-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Rango 2017-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Catálogo DS: no se encontró código para este motor en las fichas revisadas (1801,1802,1804,1809,1865,1894)"
+  },
+  {
+   "modelo": "mobi",
+   "categoria": "Termostato",
+   "motivo": "Rango 2017-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "palio",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2010-2018 (1.4L Fire / Fire EVO): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "palio",
+   "categoria": "Filtro Aire",
+   "motivo": "Rango 2010-2018 (1.4L Fire / Fire EVO): No se encontró tabla pública del fabricante (MANN/Bosch) con este modelo y motor; el PDF de Bosch 2019 venía truncado"
+  },
+  {
+   "modelo": "palio",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2010-2018 (1.4L Fire / Fire EVO): Sin página de fabricante con este modelo/motor (catálogo Cobreq completo requiere formulario)"
+  },
+  {
+   "modelo": "palio",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2010-2018 (1.4L Fire / Fire EVO): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "palio",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2010-2018 (1.4L Fire / Fire EVO): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "palio",
+   "categoria": "Termostato",
+   "motivo": "Rango 2010-2018 (1.4L Fire / Fire EVO): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Bobina",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Catálogo NGK Brasil 2024 no incluye el Pulse"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Bujias",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Catálogo NGK Brasil 2024 no incluye el Pulse"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Filtro Cabina",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): El folleto MANN Brasil 2022 no incluye el Pulse"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2022-2026: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Catálogo DS: no se encontró código para este motor en las fichas revisadas (1801,1802,1804,1809,1865,1894)"
+  },
+  {
+   "modelo": "pulse",
+   "categoria": "Termostato",
+   "motivo": "Rango 2022-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Bobina",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Bujias",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Filtro Cabina",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Rango 2018-2026: sin código verificado para 1.0L Firefly, 1.3L Firefly"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Termostato",
+   "motivo": "Rango 2018-2026 (1.0L/1.3L Firefly / 1.8L E.torQ): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2012-2017 (1.4L Fire / Fire EVO): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2012-2017 (1.4L Fire / Fire EVO): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2012-2017 (1.4L Fire / Fire EVO): Sin página de fabricante con este modelo/motor (catálogo Cobreq completo requiere formulario)"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2012-2017 (1.4L Fire / Fire EVO): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2012-2017 (1.4L Fire / Fire EVO): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "strada",
+   "categoria": "Termostato",
+   "motivo": "Rango 2012-2017 (1.4L Fire / Fire EVO): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Bobina",
+   "motivo": "Rango 2012-2021: sin código verificado para 1.8L E.torQ"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 2012-2021 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Bujias",
+   "motivo": "Rango 2012-2021: sin código verificado para 1.8L E.torQ"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 2012-2021: sin código verificado para 1.0L Firefly, 1.8L E.torQ"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Filtro Cabina",
+   "motivo": "Rango 2012-2021: sin código verificado para 1.8L E.torQ"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 2012-2021 (1.0L/1.3L Firefly / 1.8L E.torQ): Sin página de fabricante con este modelo/motor (catálogo Cobreq completo requiere formulario)"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 2012-2021 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 2012-2021 (1.0L/1.3L Firefly / 1.8L E.torQ): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Rango 2012-2021 (1.0L/1.3L Firefly / 1.8L E.torQ): Catálogo DS: no se encontró código para este motor en las fichas revisadas (1801,1802,1804,1809,1865,1894)"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Termostato",
+   "motivo": "Rango 2012-2021 (1.0L/1.3L Firefly / 1.8L E.torQ): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Bomba Agua",
+   "motivo": "Rango 1990-2011 (1.4L Fire / Fire EVO): No se encontró catálogo público de fabricante con este modelo/motor"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Disco Del.",
+   "motivo": "Rango 1990-2011 (1.4L Fire / Fire EVO): Sin página de fabricante (Fremax/Auto Experts) encontrada para este modelo/motor"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Pastillas Del.",
+   "motivo": "Rango 1990-2011 (1.4L Fire / Fire EVO): Sin página de fabricante con este modelo/motor (catálogo Cobreq completo requiere formulario)"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Rango 1990-2011 (1.4L Fire / Fire EVO): No se encontró pastilla trasera en páginas de fabricante; en la gama brasileña Cobreq lista zapatas (freno de tambor) para Mobi/Strada/Fiorino, no se verificó por versión"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Rango 1990-2011 (1.4L Fire / Fire EVO): No se encontró ficha de fabricante para este motor"
+  },
+  {
+   "modelo": "uno",
+   "categoria": "Termostato",
+   "motivo": "Rango 1990-2011 (1.4L Fire / Fire EVO): Búsquedas solo devolvieron marketplaces; sin catálogo público de fabricante (MTE/Wahler/Mahle) consultable sin TecDoc"
+  }
+ ]
+}

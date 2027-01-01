@@ -1,0 +1,510 @@
+{
+ "metadata": {
+  "tema": "Mitsubishi",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., Europa, México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "FR6EI",
+   "referencias": [],
+   "fuente": "NGK FR6EI (tienda Supercheap Auto reproduce aplicación NGK)",
+   "url": "https://www.supercheapauto.com.au/p/ngk-ngk-spark-plug---fr6ei/731258.html",
+   "aplicabilidad": "Mitsubishi ASX (XA, XB, XC, XD) motor 4B11, 2010 en adelante. Dato de mercado australiano.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "lancer",
+   "categoria": "Bujias",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "FR6EI",
+   "referencias": [
+    "MN163236",
+    "MN163807"
+   ],
+   "fuente": "NGK FR6EI (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-fr6ei-ngk/p238760.html",
+   "aplicabilidad": "Lancer VIII (CY_A/CZ_A) 2.0 motor 4B11, 03.2007–12.2015. Dato de mercado europeo.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Bujias",
+   "años": [
+    2012,
+    2022
+   ],
+   "codigo": "FR6EI",
+   "referencias": [
+    "MN163236",
+    "MN163807"
+   ],
+   "fuente": "NGK FR6EI (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-fr6ei-ngk/p238760.html",
+   "aplicabilidad": "Outlander III (GF_W) 2.0 y 2.0 4WD motor 4B11, 08.2012–12.2022. Dato de mercado europeo.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "mirage",
+   "categoria": "Bujias",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "LZKR6AI-10G",
+   "referencias": [],
+   "fuente": "NGK LZKR6AI-10G (tienda Autopro reproduce aplicación NGK)",
+   "url": "https://autopro.com.au/ab/Autopro-Category/Brands/Ngk/NGK-Iridium-Spark-Plug---LZKR6AI-10G/p/SP210159",
+   "aplicabilidad": "Mitsubishi Mirage 1.2 motor 3A92 (la página no indica años). Dato de mercado australiano."
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "DB2294GCT",
+   "referencias": [],
+   "fuente": "Bendix DB2294GCT (tienda Australian Online Car Parts reproduce tabla de aplicación)",
+   "url": "https://www.australianonlinecarparts.com.au/bendix-db2294-general-ct-disc-pad-set",
+   "aplicabilidad": "Pastillas de freno traseras Bendix General CT. Mitsubishi ASX XA/XB/XC/XD bencina 2.0L, 2010-2021 (otra tienda indica desde 08/2012; motor 4B11 confirmado en alliedautoonline.com.au/products/db2294c). Dato de mercado australiano.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2015
+   ],
+   "codigo": "C 24 011",
+   "referencias": [
+    "1500A098",
+    "X1500A098",
+    "1500A358"
+   ],
+   "fuente": "MANN-FILTER C 24 011",
+   "url": "https://www.mann-filter.com/en/catalog/international/search-results/product.html/c24011_mann-filter.html",
+   "aplicabilidad": "Pajero Sport II / Montero Sport II (KH0) 2.5 DI-D (KH4W) motor 4D56, 09/08 en adelante. Catálogo internacional MANN.",
+   "motorVersion": "2.5D 4D56"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Filtro Aire",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "1500A608",
+   "referencias": [],
+   "fuente": "Mitsubishi OEM 1500A608 (catálogo Partsouq de repuestos originales)",
+   "url": "https://partsouq.com/shop/product/1500A608-mitsubishi-element-air-cleaner/17006170",
+   "aplicabilidad": "Elemento filtro de aire original Mitsubishi. Pajero/Montero Sport KS1W (exportación general) desde 10.2015, diésel 2.4 4N15 4WD; también L200/Triton 4N15.",
+   "motorVersion": "2.4D 4N15"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2016,
+    2026
+   ],
+   "codigo": "CAC-10150",
+   "referencias": [],
+   "fuente": "Sakura CAC-10150 (tienda CJ Motor reproduce aplicación)",
+   "url": "https://www.cj-motor.com/sakura-cac-10150-interior-cabin-air-filter-cac-101",
+   "aplicabilidad": "Filtro de cabina Sakura. Pajero Sport 2.4 DI-D 4x4 (KS1W) QE/QF desde 08/15; también Triton MQ/MR 2.4. Dato de mercado australiano.",
+   "motorVersion": "2.4D 4N15"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2010,
+    2026
+   ],
+   "codigo": "CU 2141",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2141",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/cu2141_mann-filter.html",
+   "aplicabilidad": "Filtro de cabina. Outlander II 2.0 MIVEC (CW4W) motor 4B11 01/10–11/12 y Outlander III 2.0 MIVEC (GF2W) motor 4B11 desde 07/12. Catálogo MANN internacional.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "lancer",
+   "categoria": "Termostato",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "1305A802",
+   "referencias": [],
+   "fuente": "Mitsubishi OEM 1305A802 (tienda Auto Parts Market reproduce ficha original)",
+   "url": "https://autopartsmarket.ae/store/product/mitsubishi-mitsubishi-lancer-2008-2015-outlander-2008-10-thermostat-with-gasket-1305a802-2221387",
+   "aplicabilidad": "Kit termostato con empaquetadura original Mitsubishi. Lancer 2008-2015 con motores 4B10 y 4B11 (Outlander 2008-10 con 4B12). Tienda de Emiratos Árabes.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Termostato",
+   "años": [
+    2010,
+    2022
+   ],
+   "codigo": "TH47087G1",
+   "referencias": [
+    "1305A283"
+   ],
+   "fuente": "Gates TH47087G1 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-th47087g1-gates/p489121.html",
+   "aplicabilidad": "Termostato 87 °C sin carcasa. Outlander II 2.0 (CW4W) motor 4B11 11.2006–11.2012 y Outlander III 2.0 (GF2W) motor 4B11 08.2012–12.2022. Dato de mercado europeo.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "mirage",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "1305A280",
+   "referencias": [],
+   "fuente": "Mitsubishi OEM 1305A280 (sitio de repuestos de concesionario)",
+   "url": "https://www.mitsubishifactoryparts.com/oem-parts/mitsubishi-thermostat-1305a280",
+   "aplicabilidad": "Kit termostato 87 °C original Mitsubishi, Mirage 2014-2024 (sin detalle de motor en la página; el Mirage de EE.UU. usa el 1.2 3A92). Confirmado como 'Mirage' en parts.mitsubishicars.com. Dato de mercado estadounidense."
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "mirage",
+   "categoria": "Disco Del.",
+   "años": [
+    2017,
+    2024
+   ],
+   "codigo": "4615A129",
+   "referencias": [
+    "Pronto BR901710",
+    "Dynamic Friction 600-72069"
+   ],
+   "fuente": "Mitsubishi OEM 4615A129 (sitio de repuestos de concesionario)",
+   "url": "https://www.factorymitsubishiparts.com/oem-parts/mitsubishi-rotor-4615a129",
+   "aplicabilidad": "Disco de freno delantero (izq./der.) Mirage y Mirage G4 2017-2024. Go-Parts indica aprox. 251 mm. Dato de mercado estadounidense; en Chile verificar diámetro según versión."
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "mirage",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "4615A105",
+   "referencias": [
+    "Dynamic Friction 604-72045",
+    "Pronto BR901452"
+   ],
+   "fuente": "Mitsubishi OEM 4615A105 (tienda Go-Parts con lista de aplicación)",
+   "url": "https://www.go-parts.com/garage/ps-2014-2024-mitsubishi-mirage-disc-brake-rotor",
+   "aplicabilidad": "Disco de freno delantero Mirage 2014-2015, aprox. 229 mm (Pronto BR901452 figura 2014-2016). Dato de mercado estadounidense."
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "ECA-5512",
+   "referencias": [
+    "1865A066"
+   ],
+   "fuente": "Kavo Parts ECA-5512 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/sensors-electronics/sensors/camshaft-sensor/c1657/sensor-camshaft-position-eca-5512-kavo-parts/p585912.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas. ASX (GA_W_) 2.0 MIVEC 2WD y 4WD motor 4B11, desde 02.2010 sin fecha de término indicada. OE Mitsubishi 1865A066. Dato de mercado europeo.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "lancer",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "ECA-5512",
+   "referencias": [
+    "1865A066"
+   ],
+   "fuente": "Kavo Parts ECA-5512 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/sensors-electronics/sensors/camshaft-sensor/c1657/sensor-camshaft-position-eca-5512-kavo-parts/p585912.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas. Lancer VIII (CY_A/CZ_A) 2.0 / 2.0 i motor 4B11, 03.2007–12.2015. OE Mitsubishi 1865A066. Dato de mercado europeo.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "outlander",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2010,
+    2022
+   ],
+   "codigo": "ECA-5512",
+   "referencias": [
+    "1865A066"
+   ],
+   "fuente": "Kavo Parts ECA-5512 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/sensors-electronics/sensors/camshaft-sensor/c1657/sensor-camshaft-position-eca-5512-kavo-parts/p585912.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas. Outlander II 2.0 (CW4W) motor 4B11 11.2006–11.2012 y Outlander III 2.0 (GF2W) motor 4B11 08.2012–12.2022. OE Mitsubishi 1865A066. Dato de mercado europeo.",
+   "motorVersion": "2.0L 4B11"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "asx",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "ECA-5509",
+   "referencias": [
+    "MR985041"
+   ],
+   "fuente": "Kavo Parts ECA-5509 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/sensors-electronics/sensors/camshaft-sensor/c1657/sensor-camshaft-position-eca-5509-kavo-parts/p624732.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas. ASX (GA_W_) 1.6 MIVEC (GA1W) motor 4A92, desde 02.2010 sin fecha de término indicada. OE Mitsubishi MR985041. Dato de mercado europeo.",
+   "motorVersion": "1.6L 4A92"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "lancer",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "ECA-5509",
+   "referencias": [
+    "MR985041"
+   ],
+   "fuente": "Kavo Parts ECA-5509 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/sensors-electronics/sensors/camshaft-sensor/c1657/sensor-camshaft-position-eca-5509-kavo-parts/p624732.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas. Lancer VIII (CY_A/CZ_A) 1.6 MIVEC motor 4A92, 03.2007–12.2015. OE Mitsubishi MR985041. Dato de mercado europeo.",
+   "motorVersion": "1.6L 4A92"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "mirage",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "ECA-5509",
+   "referencias": [
+    "MR985041"
+   ],
+   "fuente": "Kavo Parts ECA-5509 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/sensors-electronics/sensors/camshaft-sensor/c1657/sensor-camshaft-position-eca-5509-kavo-parts/p624732.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas. Mirage / Space Star VI Hatchback (A0_A) 1.2 (A03A) motor 3A92, desde 01.2012 sin fecha de término indicada. OE Mitsubishi MR985041. Dato de mercado europeo."
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "l200",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2015
+   ],
+   "codigo": "ECA-5509",
+   "referencias": [
+    "MR985041"
+   ],
+   "fuente": "Kavo Parts ECA-5509 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/sensors-electronics/sensors/camshaft-sensor/c1657/sensor-camshaft-position-eca-5509-kavo-parts/p624732.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas. L200 / Triton (KA_T, KB_T) 2.5 DI-D motor 4D56, 05.2005–12.2015. OE Mitsubishi MR985041. Dato de mercado europeo.",
+   "motorVersion": "2.5D 4D56"
+  },
+  {
+   "marca": "mitsubishi",
+   "modelo": "montero-sport",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2012,
+    2015
+   ],
+   "codigo": "ECA-5509",
+   "referencias": [
+    "MR985041"
+   ],
+   "fuente": "Kavo Parts ECA-5509 (tienda Winparts reproduce lista de aplicación)",
+   "url": "https://www.winparts.co.uk/sensors-electronics/sensors/camshaft-sensor/c1657/sensor-camshaft-position-eca-5509-kavo-parts/p624732.html",
+   "aplicabilidad": "Sensor de posición de árbol de levas. Pajero Sport II (KH_) 2.5 DI-D 4WD (KH4W) motor 4D56, desde 07.2008 sin fecha de término indicada. OE Mitsubishi MR985041. Dato de mercado europeo.",
+   "motorVersion": "2.5D 4D56"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "mirage",
+   "categoria": "Pastillas Tras.",
+   "motivo": "El Mirage 2014-2024 usa freno trasero de tambor (balatas/zapatas), no pastillas; ver p.ej. Power Stop B1059 'Rear Brake Shoes' 2014-2015 en walmart.com/ip/seort/217444323. No corresponde código de pastilla trasera."
+  },
+  {
+   "modelo": "eclipse-cross",
+   "categoria": "Bujias",
+   "motivo": "El catálogo MANN (CU 2141) solo muestra el Eclipse Cross con 1.5 T-MIVEC 4B40, 2.2 DI-D 4N14 y 2.4 PHEV 4B12, no con 4A92/4B11 como dice el texto de motor. Revisar el motor de entrada antes de buscar códigos."
+  },
+  {
+   "modelo": "eclipse-cross",
+   "categoria": "Disco Del.",
+   "motivo": "Mismo problema de motor que en Bujias: las fuentes no muestran Eclipse Cross con 4A92/4B11."
+  },
+  {
+   "modelo": "eclipse-cross",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Mismo problema de motor que en Bujias: las fuentes no muestran Eclipse Cross con 4A92/4B11."
+  },
+  {
+   "modelo": "eclipse-cross",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Mismo problema de motor que en Bujias: las fuentes no muestran Eclipse Cross con 4A92/4B11."
+  },
+  {
+   "modelo": "outlander",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Bendix DB2294GCT calza con Outlander ZJ/ZL 2.0, pero en Australia ese 2.0 es motor 4J11 (alliedautoonline.com.au/products/db2294c), no 4B11. Se excluyó por diferencia de motor."
+  },
+  {
+   "modelo": "outlander",
+   "categoria": "Disco Del.",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "lancer",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente. Pista sin verificar: la búsqueda mostró Bendix DB1686TP para Lancer (australianonlinecarparts.com.au) y el catálogo Brembo por vehículo (bremboparts.com), que no cargó."
+  },
+  {
+   "modelo": "asx",
+   "categoria": "Bujias",
+   "motivo": "Solo se cubrió la versión 2.0L 4B11 (NGK FR6EI). Falta la 1.6L 4A92: Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "asx",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Solo se cubrió la versión 2.0L 4B11 (Bendix DB2294GCT). Falta la 1.6L 4A92: Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "lancer",
+   "categoria": "Bujias",
+   "motivo": "Solo se cubrió la versión 2.0L 4B11 (NGK FR6EI). Falta la 1.6L 4A92: Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l200",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l200",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l200",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente. Pista sin verificar: Kavo ECR-5508 en winparts.co.uk (no se pudo abrir)."
+  },
+  {
+   "modelo": "l200",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Solo se cubrió la 2.5D 4D56 (Kavo ECA-5509). Falta la 2.4D 4N15: Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "montero-sport",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Solo se cubrió la 2.5D 4D56 (Kavo ECA-5509). Falta la 2.4D 4N15: Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "montero-sport",
+   "categoria": "Filtro Cabina",
+   "motivo": "Solo se cubrió la 2.4D 4N15 (Sakura CAC-10150). Falta la 2.5D 4D56 (KH): Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "montero-sport",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "montero-sport",
+   "categoria": "Termostato",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "montero-sport",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l300",
+   "categoria": "Filtro Aire",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l300",
+   "categoria": "Filtro Cabina",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l300",
+   "categoria": "Termostato",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l300",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l300",
+   "categoria": "Pastillas Del.",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l300",
+   "categoria": "Disco Del.",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l300",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  },
+  {
+   "modelo": "l300",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin código verificado: se agotó el cupo compartido de consultas web antes de revisar una fuente."
+  }
+ ]
+}

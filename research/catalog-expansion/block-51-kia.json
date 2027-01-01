@@ -1,0 +1,1405 @@
+{
+ "metadata": {
+  "tema": "Kia",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., Europa, México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "modelo": "sorento",
+   "categoria": "Bomba Agua",
+   "años": [
+    2010,
+    2014
+   ],
+   "codigo": "25100-2G510",
+   "referencias": [
+    "25100-2G500"
+   ],
+   "fuente": "Kia OEM 25100-2G510 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://www.kiapartsnow.com/oem-kia-sorento-water_pump.html",
+   "aplicabilidad": "Bomba de agua (Pump Assembly-Coolant) Kia Sorento 2009-2014, motor 2.4L Theta 2 (reemplaza 25100-2G500). Datos mercado EE.UU.; la página no distingue G4KE/G4KJ.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Termostato",
+   "años": [
+    2010,
+    2014
+   ],
+   "codigo": "25500-23010",
+   "referencias": [
+    "25500-23001"
+   ],
+   "fuente": "Kia OEM 25500-23010 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://www.kiapartsnow.com/oem-kia-sorento-thermostat.html",
+   "aplicabilidad": "Termostato Kia Sorento 2009-2014, motor 2.4L Theta 2 (reemplaza 25500-23001). Datos mercado EE.UU.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "25500-2GGA0",
+   "referencias": [],
+   "fuente": "Kia OEM 25500-2GGA0 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://www.kiapartsnow.com/oem-kia-sorento-thermostat.html",
+   "aplicabilidad": "Termostato Kia Sorento 2015-2020, motor 2.4L Theta 2. Datos mercado EE.UU.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2010,
+    2012
+   ],
+   "codigo": "58101-1UA00",
+   "referencias": [
+    "58101-1UA10",
+    "58101-1UA11"
+   ],
+   "fuente": "Kia OEM 58101-1UA00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sorento-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Sorento 2009-2012, motores 2.4L Theta 2 y 3.5L Lambda 2. Datos mercado EE.UU.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2013,
+    2014
+   ],
+   "codigo": "58101-4ZA00",
+   "referencias": [
+    "58101-1UA50"
+   ],
+   "fuente": "Kia OEM 58101-4ZA00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sorento-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Sorento 2013-2014, motores 2.4L Theta 2 y 3.3L Lambda 2 (reemplaza 58101-1UA50). Datos mercado EE.UU.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "58101-C6A00",
+   "referencias": [],
+   "fuente": "Kia OEM 58101-C6A00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sorento-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Sorento 2015-2020, motores 2.0L R, 2.0L Theta 2, 2.4L Theta 2 y 3.3L Lambda 2. Datos mercado EE.UU.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2010,
+    2012
+   ],
+   "codigo": "58302-0WA00",
+   "referencias": [],
+   "fuente": "Kia OEM 58302-0WA00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sorento-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Sorento 2009-2012, motores 2.4L Theta 2 y 3.5L Lambda 2. Datos mercado EE.UU.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2013,
+    2014
+   ],
+   "codigo": "58302-2WA00",
+   "referencias": [
+    "58302-1UA50"
+   ],
+   "fuente": "Kia OEM 58302-2WA00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sorento-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Sorento 2013-2014, motores 2.4L Theta 2 y 3.3L Lambda 2 (la página lista también 58302-1UA50 para los mismos años). Datos mercado EE.UU.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "58302-C6A00",
+   "referencias": [],
+   "fuente": "Kia OEM 58302-C6A00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sorento-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Sorento 2015-2020, motores 2.0L R, 2.0L Theta 2, 2.4L Theta 2 y 3.3L Lambda 2. Datos mercado EE.UU.",
+   "motorVersion": "2.4L G4KJ",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "58101-A7A00",
+   "referencias": [
+    "58101-A7A20"
+   ],
+   "fuente": "Kia OEM 58101-A7A00 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Forte (Cerato) 2014-2016, motores 1.6L Gamma, 1.8L Nu y 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2018
+   ],
+   "codigo": "58101-A7A01",
+   "referencias": [
+    "58101-A7A21"
+   ],
+   "fuente": "Kia OEM 58101-A7A01 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Forte (Cerato) 2017-2018, motores 1.6L Gamma y 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2019,
+    2024
+   ],
+   "codigo": "58101-M7A00",
+   "referencias": [
+    "58101-M7A10"
+   ],
+   "fuente": "Kia OEM 58101-M7A00 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Forte (Cerato) 2019-2024, motores 1.6L Gamma y 2.0L Nu (la página lista también 58101-M7A10 para los mismos años). Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "58302-A7B30",
+   "referencias": [],
+   "fuente": "Kia OEM 58302-A7B30 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Forte (Cerato) 2014-2016, motores 1.6L Gamma, 1.8L Nu y 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2017,
+    2018
+   ],
+   "codigo": "58302-A7B31",
+   "referencias": [],
+   "fuente": "Kia OEM 58302-A7B31 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Forte (Cerato) 2017-2018, motores 1.6L Gamma y 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2019,
+    2024
+   ],
+   "codigo": "58302-M7A30",
+   "referencias": [
+    "58302-J3A40",
+    "58302-G3A50",
+    "58302-M6A60"
+   ],
+   "fuente": "Kia OEM 58302-M7A30 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Forte (Cerato) 2019-2024, motores 1.6L Gamma y 2.0L Nu; la página lista varias alternativas (J3A40 2019-2024; G3A50 y M6A60 2022-2024). Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "51712-A7000",
+   "referencias": [
+    "51712-1M500"
+   ],
+   "fuente": "Kia OEM 51712-A7000 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Forte (Cerato) 2014-2018, motores 1.6L Gamma, 1.8L Nu y 2.0L Nu (la página lista también 51712-1M500 para 2009-2018). Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Disco Del.",
+   "años": [
+    2019,
+    2024
+   ],
+   "codigo": "51712-M7000",
+   "referencias": [
+    "51712-M7100"
+   ],
+   "fuente": "Kia OEM 51712-M7000 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Forte (Cerato) 2019-2024, motores 1.6L Gamma y 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2018
+   ],
+   "codigo": "25100-2E020",
+   "referencias": [
+    "25100-2E005",
+    "25100-2E000"
+   ],
+   "fuente": "Kia OEM 25100-2E020 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kia Forte (Cerato) 2014-2018, motores 1.8L Nu y 2.0L Nu (reemplaza 25100-2E005 y 25100-2E000). Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Bomba Agua",
+   "años": [
+    2019,
+    2024
+   ],
+   "codigo": "25100-2E050",
+   "referencias": [],
+   "fuente": "Kia OEM 25100-2E050 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kia Forte (Cerato) 2019-2024, motor 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "cerato",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "25500-2E000",
+   "referencias": [],
+   "fuente": "Kia OEM 25500-2E000 (kiapartsnow, concesionario EE.UU., Kia Forte = Cerato)",
+   "url": "https://kiapartsnow.com/oem-kia-forte-thermostat.html",
+   "aplicabilidad": "Termostato Kia Forte (Cerato) 2014-2024, motores 1.8L Nu y 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "58101-J9A15",
+   "referencias": [],
+   "fuente": "Kia OEM 58101-J9A15 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Seltos 2021-2026, motores 1.6L Gamma, 1.6L Gamma-II y 2.0L Nu. Datos mercado EE.UU.; la página lista también 58101-J9A05 (solo 2.0L Nu).",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "58101-J9A15",
+   "referencias": [],
+   "fuente": "Kia OEM 58101-J9A15 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Seltos 2021-2026, motores 1.6L Gamma, 1.6L Gamma-II y 2.0L Nu. Datos mercado EE.UU.; la página lista también 58101-J9A05 (solo 2.0L Nu).",
+   "motorVersion": "1.6T G4FP",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "58302-J9A00",
+   "referencias": [
+    "58302-Q5A40"
+   ],
+   "fuente": "Kia OEM 58302-J9A00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Seltos 2021-2026, motores 1.6L Gamma, 1.6L Gamma-II y 2.0L Nu (58302-Q5A40 con la misma aplicación). Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "58302-J9A00",
+   "referencias": [
+    "58302-Q5A40"
+   ],
+   "fuente": "Kia OEM 58302-J9A00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Seltos 2021-2026, motores 1.6L Gamma, 1.6L Gamma-II y 2.0L Nu (58302-Q5A40 con la misma aplicación). Datos mercado EE.UU.",
+   "motorVersion": "1.6T G4FP",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Disco Del.",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "51712-C1000",
+   "referencias": [
+    "51712-3X000"
+   ],
+   "fuente": "Kia OEM 51712-C1000 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Seltos 2021-2026, motores 1.6L Gamma, 1.6L Gamma-II y 2.0L Nu (51712-3X000 con la misma aplicación). Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Disco Del.",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "51712-C1000",
+   "referencias": [
+    "51712-3X000"
+   ],
+   "fuente": "Kia OEM 51712-C1000 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Seltos 2021-2026, motores 1.6L Gamma, 1.6L Gamma-II y 2.0L Nu (51712-3X000 con la misma aplicación). Datos mercado EE.UU.",
+   "motorVersion": "1.6T G4FP",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Bomba Agua",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "25100-2E020",
+   "referencias": [
+    "25100-2E005",
+    "25100-2E000"
+   ],
+   "fuente": "Kia OEM 25100-2E020 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kia Seltos 2021-2026, motor 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Bomba Agua",
+   "años": [
+    2024,
+    2026
+   ],
+   "codigo": "25100-2M800",
+   "referencias": [
+    "25100-2M801"
+   ],
+   "fuente": "Kia OEM 25100-2M800 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kia Seltos 2024-2026, motor 1.6L Gamma-II (turbo en EE.UU.). Datos mercado EE.UU.",
+   "motorVersion": "1.6T G4FP",
+   "marca": "kia"
+  },
+  {
+   "modelo": "seltos",
+   "categoria": "Termostato",
+   "años": [
+    2021,
+    2026
+   ],
+   "codigo": "25500-2E000",
+   "referencias": [],
+   "fuente": "Kia OEM 25500-2E000 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-seltos-thermostat.html",
+   "aplicabilidad": "Termostato Kia Seltos 2021-2026, motor 2.0L Nu. Datos mercado EE.UU.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "58101-G2A00",
+   "referencias": [],
+   "fuente": "Kia OEM 58101-G2A00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Niro 2017-2022, motor 1.6L Kappa (híbrido). Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2023,
+    2026
+   ],
+   "codigo": "58101-ATA00",
+   "referencias": [],
+   "fuente": "Kia OEM 58101-ATA00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Niro 2023-2026, motor 1.6L Kappa PE (híbrido). Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "58302-F2A30",
+   "referencias": [
+    "58302-G2A50",
+    "58302-G2A70"
+   ],
+   "fuente": "Kia OEM 58302-F2A30 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Niro 2017-2022, motor 1.6L Kappa (reemplaza 58302-G2A50; la página lista también 58302-G2A70 para 2020-2022). Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2023,
+    2026
+   ],
+   "codigo": "58302-ATA00",
+   "referencias": [],
+   "fuente": "Kia OEM 58302-ATA00 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Niro 2023-2026, motor 1.6L Kappa PE. Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Disco Del.",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "51712-G2000",
+   "referencias": [],
+   "fuente": "Kia OEM 51712-G2000 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Niro 2017-2022, motor 1.6L Kappa. Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Disco Del.",
+   "años": [
+    2023,
+    2026
+   ],
+   "codigo": "51712-AA000",
+   "referencias": [],
+   "fuente": "Kia OEM 51712-AA000 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Niro 2023-2026, motor 1.6L Kappa PE. Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Bomba Agua",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "25100-03HB0",
+   "referencias": [],
+   "fuente": "Kia OEM 25100-03HB0 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-water_pump.html",
+   "aplicabilidad": "Bomba de agua (mecánica) Kia Niro 2017-2022, motor 1.6L Kappa. Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Bomba Agua",
+   "años": [
+    2023,
+    2026
+   ],
+   "codigo": "25100-08HA0",
+   "referencias": [
+    "25100-08HE5"
+   ],
+   "fuente": "Kia OEM 25100-08HA0 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kia Niro 2023-2026, motor 1.6L Kappa PE (reemplazada por 25100-08HE5). Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "niro",
+   "categoria": "Termostato",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "25500-03HB0",
+   "referencias": [],
+   "fuente": "Kia OEM 25500-03HB0 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-niro-thermostat.html",
+   "aplicabilidad": "Termostato Kia Niro 2017-2026, motores 1.6L Kappa y 1.6L Kappa PE. Datos mercado EE.UU.",
+   "motorVersion": "1.6L Kappa GDi Hybrid",
+   "marca": "kia"
+  },
+  {
+   "modelo": "carnival",
+   "categoria": "Filtro Aire",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "WA9936",
+   "referencias": [
+    "28113-A9200"
+   ],
+   "fuente": "WIX WA9936",
+   "url": "https://www.wixfilters.com/en-mea/catalog/results/product.html/wa9936_wix.html",
+   "aplicabilidad": "Filtro de aire Kia Carnival III (YP) 2.2 CRDi, motor D4HB, 149 kW, desde 06/14 (sin fecha de término; años cortados al fin de la generación YP, 2020). Catálogo WIX Medio Oriente/África. OE 28113-A9200.",
+   "motorVersion": "2.2D D4HB",
+   "marca": "kia"
+  },
+  {
+   "modelo": "carnival",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "WP2120",
+   "referencias": [
+    "97133-3SAA0",
+    "97133-2W000"
+   ],
+   "fuente": "WIX WP2120",
+   "url": "https://www.wixfilters.com/en-au/catalog/results/product.html/wp2120_wix.html",
+   "aplicabilidad": "Filtro de cabina Kia Carnival III (YP) 2.2, motor D4HB, 149 kW, desde 06/14 (sin fecha de término; años cortados al fin de la generación YP, 2020). Catálogo WIX Australia. OE 97133-3SAA0.",
+   "motorVersion": "2.2D D4HB",
+   "marca": "kia"
+  },
+  {
+   "modelo": "carnival",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2021,
+    2024
+   ],
+   "codigo": "VF2061",
+   "referencias": [
+    "VF2088"
+   ],
+   "fuente": "K&N VF2061",
+   "url": "https://www.knfilters.com/mx/cabin-air-filters/kia/carnival",
+   "aplicabilidad": "Filtro de cabina delantero (lavable) K&N para Kia Carnival 2.2L diésel 2021-2024, catálogo K&N México; la página lista además VF2088 como filtro de cabina trasero. La página por año indica que el ajuste no está confirmado.",
+   "motorVersion": "2.2D D4HB",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "WA9733",
+   "referencias": [
+    "28113-1Y100",
+    "28113-04000"
+   ],
+   "fuente": "WIX WA9733",
+   "url": "https://www.wixfilters.com/en-my/catalog/results/product.html/wa9733_wix.html",
+   "aplicabilidad": "Filtro de aire Kia Picanto II (TA) 1.0 G3LA (05/11 a 03/17) y 1.2 G4LA (09/11 a 02/17). Catálogo WIX Malasia (incluye también Picanto/HB20 de Brasil). OE 28113-1Y100.",
+   "motorVersion": "1.0L G3LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "WA9733",
+   "referencias": [
+    "28113-1Y100",
+    "28113-04000"
+   ],
+   "fuente": "WIX WA9733",
+   "url": "https://www.wixfilters.com/en-my/catalog/results/product.html/wa9733_wix.html",
+   "aplicabilidad": "Filtro de aire Kia Picanto II (TA) 1.0 G3LA (05/11 a 03/17) y 1.2 G4LA (09/11 a 02/17). Catálogo WIX Malasia (incluye también Picanto/HB20 de Brasil). OE 28113-1Y100.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Filtro Aire",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "WA11351",
+   "referencias": [
+    "28113-G6000"
+   ],
+   "fuente": "WIX WA11351",
+   "url": "https://www.wixfilters.com/en-sg/catalog/results/product.html/wa11351_wix.html",
+   "aplicabilidad": "Filtro de aire Kia Picanto III (JA) 1.0 G3LA desde 03/2017. Catálogo WIX Singapur. OE 28113-G6000.",
+   "motorVersion": "1.0L G3LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Filtro Aire",
+   "años": [
+    2019,
+    2026
+   ],
+   "codigo": "WA11351",
+   "referencias": [
+    "28113-G6000"
+   ],
+   "fuente": "WIX WA11351",
+   "url": "https://www.wixfilters.com/en-sg/catalog/results/product.html/wa11351_wix.html",
+   "aplicabilidad": "Filtro de aire Kia Picanto III (JA) 1.2 G4LA desde 03/2019. Catálogo WIX Singapur. OE 28113-G6000.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Pastillas Del.",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "0K2N13328ZA",
+   "referencias": [
+    "0K2N13328Z",
+    "0K2A33323ZB",
+    "0K2A33323ZA",
+    "0K2A43323Z"
+   ],
+   "fuente": "Kia OEM 0K2N13328ZA (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas (reemplaza 0K2N13328Z; la página lista otras tres referencias delanteras con la misma aplicación). Datos mercado EE.UU.",
+   "motorVersion": "1.5L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Pastillas Del.",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "0K2N13328ZA",
+   "referencias": [
+    "0K2N13328Z",
+    "0K2A33323ZB",
+    "0K2A33323ZA",
+    "0K2A43323Z"
+   ],
+   "fuente": "Kia OEM 0K2N13328ZA (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas (reemplaza 0K2N13328Z; la página lista otras tres referencias delanteras con la misma aplicación). Datos mercado EE.UU.",
+   "motorVersion": "1.8L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "0K9A02628Z",
+   "referencias": [],
+   "fuente": "Kia OEM 0K9A02628Z (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas (versiones con freno de disco trasero). Datos mercado EE.UU.",
+   "motorVersion": "1.5L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "0K9A02628Z",
+   "referencias": [],
+   "fuente": "Kia OEM 0K9A02628Z (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas (versiones con freno de disco trasero). Datos mercado EE.UU.",
+   "motorVersion": "1.8L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Bomba Agua",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "25100-2Y010",
+   "referencias": [
+    "25100-2Y000",
+    "0K24715010C",
+    "0K24715010B",
+    "0K24715010A"
+   ],
+   "fuente": "Kia OEM 25100-2Y010 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas. La página indica que 0K247-15-010A/B/C fueron reemplazadas por 25100-2Y000 y lista 25100-2Y010 con la misma aplicación. Datos mercado EE.UU.",
+   "motorVersion": "1.5L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Bomba Agua",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "25100-2Y010",
+   "referencias": [
+    "25100-2Y000",
+    "0K24715010C",
+    "0K24715010B",
+    "0K24715010A"
+   ],
+   "fuente": "Kia OEM 25100-2Y010 (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas. La página indica que 0K247-15-010A/B/C fueron reemplazadas por 25100-2Y000 y lista 25100-2Y010 con la misma aplicación. Datos mercado EE.UU.",
+   "motorVersion": "1.8L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Termostato",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "0K20115171A",
+   "referencias": [
+    "0K20115171",
+    "0K2471517Y"
+   ],
+   "fuente": "Kia OEM 0K20115171A (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-thermostat.html",
+   "aplicabilidad": "Termostato Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas (reemplaza 0K20115171). Datos mercado EE.UU.",
+   "motorVersion": "1.5L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Termostato",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "0K20115171A",
+   "referencias": [
+    "0K20115171",
+    "0K2471517Y"
+   ],
+   "fuente": "Kia OEM 0K20115171A (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-thermostat.html",
+   "aplicabilidad": "Termostato Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas (reemplaza 0K20115171). Datos mercado EE.UU.",
+   "motorVersion": "1.8L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Disco Del.",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "0K2N133251DS",
+   "referencias": [
+    "0K2N133251",
+    "0K2AA33251A",
+    "0K2AZ33251"
+   ],
+   "fuente": "Kia OEM 0K2N133251DS (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas (0K2N133251 reemplazado por 0K2N133251DS; la página lista también 0K2AA33251A, reemplazado por 0K2AZ33251). Datos mercado EE.UU.",
+   "motorVersion": "1.5L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sephia",
+   "categoria": "Disco Del.",
+   "años": [
+    1997,
+    2001
+   ],
+   "codigo": "0K2N133251DS",
+   "referencias": [
+    "0K2N133251",
+    "0K2AA33251A",
+    "0K2AZ33251"
+   ],
+   "fuente": "Kia OEM 0K2N133251DS (kiapartsnow, concesionario EE.UU.)",
+   "url": "https://kiapartsnow.com/oem-kia-sephia-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Sephia 1997-2001, motores 1.5L y 1.8L, sedán 4 puertas (0K2N133251 reemplazado por 0K2N133251DS; la página lista también 0K2AA33251A, reemplazado por 0K2AZ33251). Datos mercado EE.UU.",
+   "motorVersion": "1.8L",
+   "marca": "kia"
+  },
+  {
+   "modelo": "rio",
+   "categoria": "Bobina",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "U5310",
+   "referencias": [
+    "27301-03110",
+    "27301-03200"
+   ],
+   "fuente": "NGK U5310 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-u5310-ngk/p629300.html",
+   "aplicabilidad": "Bobina de encendido Kia Rio III (UB) 1.2/1.25 CVVT, motor G4LA, 09.2011-12.2017. Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "rio",
+   "categoria": "Bobina",
+   "años": [
+    2017,
+    2023
+   ],
+   "codigo": "U5310",
+   "referencias": [
+    "27301-03110",
+    "27301-03200"
+   ],
+   "fuente": "NGK U5310 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-u5310-ngk/p629300.html",
+   "aplicabilidad": "Bobina de encendido Kia Rio IV (YB/SC/FB) 1.25 G4LA y 1.4 G4LC, 01.2017-04.2023. Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "rio",
+   "categoria": "Bobina",
+   "años": [
+    2017,
+    2023
+   ],
+   "codigo": "U5310",
+   "referencias": [
+    "27301-03110",
+    "27301-03200"
+   ],
+   "fuente": "NGK U5310 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-u5310-ngk/p629300.html",
+   "aplicabilidad": "Bobina de encendido Kia Rio IV (YB/SC/FB) 1.25 G4LA y 1.4 G4LC, 01.2017-04.2023. Datos mercado europeo.",
+   "motorVersion": "1.4L G4LC",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Bobina",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "U5310",
+   "referencias": [
+    "27301-03110",
+    "27301-03200"
+   ],
+   "fuente": "NGK U5310 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-u5310-ngk/p629300.html",
+   "aplicabilidad": "Bobina de encendido Kia Picanto II (TA) 1.2, motor G4LA, 05.2011-03.2017. Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Bobina",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "U5310",
+   "referencias": [
+    "27301-03110",
+    "27301-03200"
+   ],
+   "fuente": "NGK U5310 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-u5310-ngk/p629300.html",
+   "aplicabilidad": "Bobina de encendido Kia Picanto III (JA) 1.2, motor G4LA, desde 03.2017 (sin fecha de término). Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Bobina",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "U5316",
+   "referencias": [
+    "27301-04000"
+   ],
+   "fuente": "NGK U5316 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/engine-parts-accessories/ignition/ignition-coil/c612/ignition-coil-u5316-ngk/p629305.html",
+   "aplicabilidad": "Bobina de encendido Kia Picanto II (TA) 1.0, motor G3LA, 05.2011-03.2017. Datos mercado europeo.",
+   "motorVersion": "1.0L G3LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Disco Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "320.3817.20",
+   "referencias": [
+    "51712-G6300"
+   ],
+   "fuente": "Zimmermann 320.3817.20 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-320-3817-20-zimmermann/p847540.html",
+   "aplicabilidad": "Disco de freno delantero 256 mm Kia Picanto III (JA) 1.0 (G3LA) y 1.2 (G4LA), desde 03.2017 (sin fecha de término). Datos mercado europeo; verificar diámetro del disco (puede haber versiones con disco de otro tamaño).",
+   "motorVersion": "1.0L G3LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Disco Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "320.3817.20",
+   "referencias": [
+    "51712-G6300"
+   ],
+   "fuente": "Zimmermann 320.3817.20 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-coat-z-320-3817-20-zimmermann/p847540.html",
+   "aplicabilidad": "Disco de freno delantero 256 mm Kia Picanto III (JA) 1.0 (G3LA) y 1.2 (G4LA), desde 03.2017 (sin fecha de término). Datos mercado europeo; verificar diámetro del disco (puede haber versiones con disco de otro tamaño).",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "22904.175.2",
+   "referencias": [
+    "58101-G6A30",
+    "58101-G6A40"
+   ],
+   "fuente": "Zimmermann 22904.175.2 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-22904-175-2-zimmermann/p1385479.html",
+   "aplicabilidad": "Pastillas delanteras Kia Picanto III (JA) 1.0 (G3LA) y 1.2 (G4LA), desde 03.2017 (sin fecha de término). Datos mercado europeo.",
+   "motorVersion": "1.0L G3LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "22904.175.2",
+   "referencias": [
+    "58101-G6A30",
+    "58101-G6A40"
+   ],
+   "fuente": "Zimmermann 22904.175.2 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/brake-system/brake-pads/c633/brake-pad-set-disc-brake-22904-175-2-zimmermann/p1385479.html",
+   "aplicabilidad": "Pastillas delanteras Kia Picanto III (JA) 1.0 (G3LA) y 1.2 (G4LA), desde 03.2017 (sin fecha de término). Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "rio",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "103672",
+   "referencias": [
+    "25100-03011",
+    "25100-03010"
+   ],
+   "fuente": "Febi 103672 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-103672-febi/p760483.html",
+   "aplicabilidad": "Bomba de agua Kia Rio III (UB) 1.2/1.25, motor G4LA, 09.2011-12.2017. Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "rio",
+   "categoria": "Bomba Agua",
+   "años": [
+    2017,
+    2023
+   ],
+   "codigo": "103672",
+   "referencias": [
+    "25100-03011",
+    "25100-03010"
+   ],
+   "fuente": "Febi 103672 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-103672-febi/p760483.html",
+   "aplicabilidad": "Bomba de agua Kia Rio IV (YB/SC/FB) 1.25 G4LA y 1.4 G4LC, 01.2017-04.2023. Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "rio",
+   "categoria": "Bomba Agua",
+   "años": [
+    2017,
+    2023
+   ],
+   "codigo": "103672",
+   "referencias": [
+    "25100-03011",
+    "25100-03010"
+   ],
+   "fuente": "Febi 103672 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-103672-febi/p760483.html",
+   "aplicabilidad": "Bomba de agua Kia Rio IV (YB/SC/FB) 1.25 G4LA y 1.4 G4LC, 01.2017-04.2023. Datos mercado europeo.",
+   "motorVersion": "1.4L G4LC",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2017
+   ],
+   "codigo": "103672",
+   "referencias": [
+    "25100-03011",
+    "25100-03010"
+   ],
+   "fuente": "Febi 103672 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-103672-febi/p760483.html",
+   "aplicabilidad": "Bomba de agua Kia Picanto II (TA) 1.2, motor G4LA, 05.2011-03.2017. Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Bomba Agua",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "103672",
+   "referencias": [
+    "25100-03011",
+    "25100-03010"
+   ],
+   "fuente": "Febi 103672 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-103672-febi/p760483.html",
+   "aplicabilidad": "Bomba de agua Kia Picanto III (JA) 1.2, motor G4LA, desde 03.2017 (sin fecha de término). Datos mercado europeo.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sportage",
+   "categoria": "Bomba Agua",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "172280",
+   "referencias": [
+    "25100-2E000",
+    "25100-2E005",
+    "25100-2E020"
+   ],
+   "fuente": "Febi 172280 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-172280-febi/p1328208.html",
+   "aplicabilidad": "Bomba de agua Kia Sportage III (SL) 2.0 CVVT, motor G4NA (110/113 kW), 06.2010-12.2016. Datos mercado europeo.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sportage",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2022
+   ],
+   "codigo": "172280",
+   "referencias": [
+    "25100-2E000",
+    "25100-2E005",
+    "25100-2E020"
+   ],
+   "fuente": "Febi 172280 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-172280-febi/p1328208.html",
+   "aplicabilidad": "Bomba de agua Kia Sportage IV (QL/QLE) 2.0, motor G4NA (110/114 kW), 09.2015-09.2022. Datos mercado europeo.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sportage",
+   "categoria": "Termostato",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "725132",
+   "referencias": [
+    "25500-2E000"
+   ],
+   "fuente": "NRF 725132 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-easy-fit/p1449027.html",
+   "aplicabilidad": "Termostato 88 °C Kia Sportage III (SL) 2.0 CVVT, motor G4NA, 06.2010-12.2016. Datos mercado europeo.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sportage",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2022
+   ],
+   "codigo": "725132",
+   "referencias": [
+    "25500-2E000"
+   ],
+   "fuente": "NRF 725132 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-easy-fit/p1449027.html",
+   "aplicabilidad": "Termostato 88 °C Kia Sportage IV (QL/QLE) 2.0, motor G4NA, 09.2015-09.2022. Datos mercado europeo.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Bomba Agua",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "KW-1623",
+   "referencias": [
+    "25100-2F700",
+    "25100-2F000",
+    "25100-2F800"
+   ],
+   "fuente": "Kavo Parts KW-1623 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-kw-1623-kavo-parts/p397906.html",
+   "aplicabilidad": "Bomba de agua Kia Sorento II (XM) 2.2 CRDi, motor D4HB (145/147 kW), 11.2009-12.2015. Datos mercado europeo.",
+   "motorVersion": "2.2D D4HB",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Bomba Agua",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "KW-1623",
+   "referencias": [
+    "25100-2F700",
+    "25100-2F000",
+    "25100-2F800"
+   ],
+   "fuente": "Kavo Parts KW-1623 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/water-pump/c650/water-pump-kw-1623-kavo-parts/p397906.html",
+   "aplicabilidad": "Bomba de agua Kia Sorento III (UM) 2.2 CRDi, motor D4HB (145/147 kW), 01.2015-12.2020. Datos mercado europeo.",
+   "motorVersion": "2.2D D4HB",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Termostato",
+   "años": [
+    2010,
+    2015
+   ],
+   "codigo": "TH-3002",
+   "referencias": [],
+   "fuente": "Kavo Parts TH-3002 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-th-3002-kavo-parts/p268367.html",
+   "aplicabilidad": "Termostato 82 °C Kia Sorento II (XM) 2.2 CRDi, motor D4HB, 11.2009-12.2015. Datos mercado europeo.",
+   "motorVersion": "2.2D D4HB",
+   "marca": "kia"
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Termostato",
+   "años": [
+    2015,
+    2020
+   ],
+   "codigo": "TH-3002",
+   "referencias": [],
+   "fuente": "Kavo Parts TH-3002 (tienda Winparts UK que reproduce la aplicación del fabricante)",
+   "url": "https://www.winparts.co.uk/cooling-system-heating/cooling-system/thermostats/c652/thermostat-coolant-th-3002-kavo-parts/p268367.html",
+   "aplicabilidad": "Termostato 82 °C Kia Sorento III (UM) 2.2 CRDi, motor D4HB, 01.2015-12.2020. Datos mercado europeo.",
+   "motorVersion": "2.2D D4HB",
+   "marca": "kia"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "stonic",
+   "categoria": "*",
+   "motivo": "El texto de motor del catálogo (1.6L Kappa GDi Hybrid / 2.0L Nu) no corresponde a Stonic; las páginas encontradas lo listan con 1.2 G4LA / 1.4 G4LC / 1.0T, por lo que no se asignó nada. Revisar los motores del modelo."
+  },
+  {
+   "modelo": "sonet",
+   "categoria": "*",
+   "motivo": "El texto de motor (1.6L Kappa GDi Hybrid / 2.0L Nu) no parece corresponder a Sonet; no se buscaron códigos hasta corregir los motores."
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "*",
+   "motivo": "El texto de motor (2.0L Nu / 1.6T Smartstream) no corresponde a Telluride (3.8 V6 en EE.UU.); sin candidatos."
+  },
+  {
+   "modelo": "frontier",
+   "categoria": "Filtro Cabina, Termostato, Bomba Agua, Disco Del., Pastillas Tras., Sensor Cigueñal, Sensor Arbol Levas",
+   "motivo": "No se encontró catálogo público con año y motor para K2500/K2700 (D4BH/J2) en el tiempo disponible."
+  },
+  {
+   "modelo": "carnival",
+   "categoria": "Bomba Agua, Termostato, Pastillas Del., Pastillas Tras., Disco Del.",
+   "motivo": "Fuentes encontradas cubren Carnival/Sedona VQ (hasta 06/2015) pero no Carnival YP/KA4 2015+ con D4HB; Carnival de EE.UU. usa V6. No asignado."
+  },
+  {
+   "modelo": "carnival",
+   "categoria": "Filtro Aire/Filtro Cabina (motor 2.4L G4KJ)",
+   "motivo": "Las páginas WIX listan Carnival YP solo con 2.2 D4HB y 3.3 G6DH; no hay 2.4 G4KJ."
+  },
+  {
+   "modelo": "sorento",
+   "categoria": "Pastillas Del., Pastillas Tras. (2.2D D4HB)",
+   "motivo": "Datos OEM EE.UU. solo para motores gasolina; no se encontró página con D4HB."
+  },
+  {
+   "modelo": "sportage",
+   "categoria": "Pastillas Del., Pastillas Tras., Disco Del.",
+   "motivo": "Sportage de EE.UU. usa 2.4/2.0T/2.5 (no coincide); la página europea encontrada (Febi 116265 en spareto) no muestra motores."
+  },
+  {
+   "modelo": "cerato, seltos, sportage",
+   "categoria": "Componentes motor 1.6L G4FG",
+   "motivo": "En EE.UU. el 1.6 Gamma de Forte/Seltos 2014-2023 es turbo (G4FJ); no se asignó a 1.6L G4FG atmosférico."
+  },
+  {
+   "modelo": "rio, soluto",
+   "categoria": "Pastillas Tras., Bobina (Soluto), Bomba Agua (Soluto)",
+   "motivo": "No se encontró página con Rio IV trasero ni ninguna aplicación que nombre Soluto; Brembo no cargó (robots.txt)."
+  },
+  {
+   "modelo": "morning",
+   "categoria": "Pastillas Tras., Bobina/Bomba Agua 1.4L G4LC, Pastillas Del./Disco Del. 2014-2016",
+   "motivo": "Sin página verificada en el tiempo disponible."
+  },
+  {
+   "modelo": "niro, optima-k5, sonet, stonic, telluride, cerato, seltos, sorento, sportage",
+   "categoria": "Alternador, Sensor MAP",
+   "motivo": "Fuera de prioridad; no buscado."
+  },
+  {
+   "modelo": "*",
+   "categoria": "*",
+   "motivo": "El límite compartido de WebFetch (400 por hora) se agotó a mitad de la tarea; después se siguió solo con una consulta a la vez."
+  }
+ ]
+}

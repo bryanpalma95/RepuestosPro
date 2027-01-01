@@ -1,0 +1,516 @@
+{
+ "metadata": {
+  "tema": "Hyundai",
+  "fecha": "2027-01-01",
+  "nota": "Datos de catálogos públicos; códigos de mercado EE.UU., Europa, México o Brasil quedan como candidatos por confirmar con VIN."
+ },
+ "candidates": [
+  {
+   "modelo": "porter",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "FAA-HY22",
+   "referencias": [
+    "971334F000",
+    "971334F010",
+    "ASHIKA 21-HY-H22"
+   ],
+   "fuente": "JAPANPARTS FAA-HY22 (tienda motordoctor.es, lista de aplicación del fabricante)",
+   "url": "https://www.motordoctor.es/filtro-de-polen/hyundai/porter/porter-pick-up/26997-2-5-crdi",
+   "aplicabilidad": "Hyundai Porter Pick-up 2.5 CRDi 140 CV, motor D4CB, desde 02/2003 (dato mercado europeo, tienda que reproduce catálogo).",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "palisade",
+   "categoria": "Termostato",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "25500-3L300",
+   "referencias": [],
+   "fuente": "Hyundai genuino 25500-3L300 (hyundaipartsdeal.com)",
+   "url": "https://www.hyundaipartsdeal.com/genuine/hyundai-thermostat-assy~25500-3l300.html",
+   "aplicabilidad": "Hyundai Palisade 2020-2026, motor DOHC-GDI (3.8 V6), 7 y 8 pasajeros. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "palisade",
+   "categoria": "Bobina",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "27310-3L030",
+   "referencias": [
+    "27310-3L000 (bancada trasera, según Q&A de la página)"
+   ],
+   "fuente": "Hyundai genuino 27310-3L030 (hyundaipartsdeal.com)",
+   "url": "https://www.hyundaipartsdeal.com/genuine/hyundai-coil-ignition~27310-3l030.html",
+   "aplicabilidad": "Hyundai Palisade 2020-2026 DOHC-GDI (también Genesis G70/G80/G90). Según la página, 3L030 es bancada delantera y 3L000 trasera. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "palisade",
+   "categoria": "Bomba Agua",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "25100-3CAC0",
+   "referencias": [],
+   "fuente": "Hyundai genuino 25100-3CAC0 (hyundaipartsdeal.com)",
+   "url": "https://www.hyundaipartsdeal.com/genuine/hyundai-pump-assy-coolant~25100-3cac0.html",
+   "aplicabilidad": "Hyundai Palisade 2020-2026 DOHC-GDI (3.8 V6); también Genesis 2014-2016 y G80 2017-2020. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "palisade",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "58101-S8A00",
+   "referencias": [
+    "58101-S8A05 (2023-2026)"
+   ],
+   "fuente": "Hyundai genuino 58101-S8A00 (hyundaipartsdeal.com)",
+   "url": "https://www.hyundaipartsdeal.com/oem-hyundai-palisade-brake_pad_set.html",
+   "aplicabilidad": "Kit pastillas delanteras Palisade 2020-2026 DOHC-GDI; la página lista además 58101-S8A05 para 2023-2026. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "palisade",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "58302-S9A35",
+   "referencias": [
+    "58302-S9A30 (reemplazado por S9A35)"
+   ],
+   "fuente": "Hyundai genuino 58302-S9A35 (hyundaipartsdeal.com)",
+   "url": "https://www.hyundaipartsdeal.com/oem-hyundai-palisade-brake_pad_set.html",
+   "aplicabilidad": "Kit pastillas traseras Palisade 2020-2026 DOHC-GDI; 58302-S9A30 reemplazado por 58302-S9A35. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "palisade",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "39318-3L000",
+   "referencias": [],
+   "fuente": "Hyundai genuino 39318-3L000 (hyundaipartsdeal.com)",
+   "url": "https://www.hyundaipartsdeal.com/oem-hyundai-palisade-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor de posición árbol de levas, Palisade 2020-2026 DOHC-GDI, 7P y 8P. Dato mercado EE.UU. (verificar: el prefijo 39318 es inusual para este sensor).",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "palisade",
+   "categoria": "Disco Del.",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "51712-B8000",
+   "referencias": [
+    "58411-S1300 (disco trasero)"
+   ],
+   "fuente": "Hyundai genuino 51712-B8000 (hyundaipartsdeal.com)",
+   "url": "https://hyundaipartsdeal.com/oem-hyundai-palisade-brake_disc.html",
+   "aplicabilidad": "Disco freno delantero Palisade 2020-2026 DOHC-GDI (texto menciona 3.8 V6). Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Termostato",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "25500-3L300",
+   "referencias": [
+    "255003L300"
+   ],
+   "fuente": "Kia genuino 255003L300 (kiapartsnow.com)",
+   "url": "https://www.kiapartsnow.com/genuine/kia-thermostat-assy~255003l300.html",
+   "aplicabilidad": "Kia Telluride 2020-2025 3.8L Lambda 2 (también Cadenza/Sedona/Sorento 3.3). Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2020,
+    2022
+   ],
+   "codigo": "97133-G8000",
+   "referencias": [
+    "97133J5000",
+    "S9C79AC100 (reemplazo)"
+   ],
+   "fuente": "Kia genuino 97133G8000 (kiapartsnow.com)",
+   "url": "https://kiapartsnow.com/oem-kia-telluride-cabin_air_filter.html",
+   "aplicabilidad": "Filtro de cabina Kia Telluride 2020-2022 3.8L Lambda 2; reemplazado por S9C79AC100. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2023,
+    2025
+   ],
+   "codigo": "97133-C0000",
+   "referencias": [
+    "S9C79AC100 (reemplazo)"
+   ],
+   "fuente": "Kia genuino 97133C0000 (kiapartsnow.com)",
+   "url": "https://kiapartsnow.com/oem-kia-telluride-cabin_air_filter.html",
+   "aplicabilidad": "Filtro de cabina Kia Telluride 2023-2025 3.8L Lambda 2; reemplazado por S9C79AC100. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Filtro Aire",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "28113-A9100",
+   "referencias": [
+    "28113A9100"
+   ],
+   "fuente": "Kia genuino 28113A9100 (kiapartsnow.com)",
+   "url": "https://kiapartsnow.com/oem-kia-telluride-air_filter.html",
+   "aplicabilidad": "Filtro de aire motor Kia Telluride 2020-2025 3.8L Lambda 2. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "58101-S9A00",
+   "referencias": [
+    "58101S9A05 (2023-2025)"
+   ],
+   "fuente": "Kia genuino 58101S9A00 (kiapartsnow.com)",
+   "url": "https://kiapartsnow.com/oem-kia-telluride-brake_pad_set.html",
+   "aplicabilidad": "Pastillas delanteras Kia Telluride 2020-2025 3.8L Lambda 2 (posición delantera según URL del producto); 58101S9A05 para 2023-2025. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "58302-S9A35",
+   "referencias": [
+    "58302S9A30 (reemplazado)"
+   ],
+   "fuente": "Kia genuino 58302S9A35 (kiapartsnow.com)",
+   "url": "https://kiapartsnow.com/oem-kia-telluride-brake_pad_set.html",
+   "aplicabilidad": "Pastillas traseras Kia Telluride 2020-2025 3.8L Lambda 2. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Bomba Agua",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "25100-3CAC0",
+   "referencias": [
+    "251003CAC0"
+   ],
+   "fuente": "Kia genuino 251003CAC0 (kiapartsnow.com)",
+   "url": "https://www.kiapartsnow.com/oem-kia-telluride-water_pump.html",
+   "aplicabilidad": "Bomba de agua Kia Telluride 2020-2025 3.8L Lambda 2. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "39318-3L000",
+   "referencias": [
+    "393183L000"
+   ],
+   "fuente": "Kia genuino 393183L000 (kiapartsnow.com)",
+   "url": "https://www.kiapartsnow.com/oem-kia-telluride-camshaft_position_sensor.html",
+   "aplicabilidad": "Sensor posición árbol de levas Kia Telluride 2020-2025 3.8L Lambda 2. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Bobina",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "27310-3L030",
+   "referencias": [
+    "273103L000 (lado pasajero)"
+   ],
+   "fuente": "Kia genuino 273103L030 (kiapartsnow.com)",
+   "url": "https://www.kiapartsnow.com/oem-kia-telluride-ignition_coil.html",
+   "aplicabilidad": "Bobina de encendido Kia Telluride 2020-2025 3.8L Lambda 2, lado conductor; 273103L000 lado pasajero. Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "telluride",
+   "categoria": "Disco Del.",
+   "años": [
+    2020,
+    2025
+   ],
+   "codigo": "51712-S9000",
+   "referencias": [
+    "58411S2300 (disco trasero)"
+   ],
+   "fuente": "Kia genuino 51712S9000 (kiapartsnow.com)",
+   "url": "https://kiapartsnow.com/oem-kia-telluride-brake_disc.html",
+   "aplicabilidad": "Disco de freno delantero Kia Telluride 2020-2025 3.8L Lambda 2 (posición según URL del producto). Dato mercado EE.UU.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "grand-i10",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2015,
+    2022
+   ],
+   "codigo": "BIO 9159-D1935",
+   "referencias": [
+    "FMSI 9159-D1935"
+   ],
+   "fuente": "Dacomsa Bioceramic BIO 9159-D1935",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/All-lines/BIOCERAMIC-BRAKE-PADS/BRAKE-DISC-PAD/p/BIO+9159-D1935",
+   "aplicabilidad": "Pastilla delantera Hyundai Grand i10 GL/GL Mid/GLS/NS 2015-2022, motor 1.2 L (1248 cc) y rotulado 1.3 L 1250 cc en 2015-2017, DOHC 16V (Kappa). Mercado México.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "grand-i10",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2017,
+    2023
+   ],
+   "codigo": "M-91X9-Z",
+   "referencias": [
+    "FMSI 91X9-F467"
+   ],
+   "fuente": "Dacomsa Fritec Formula M-91X9-Z",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/FRITEC-DISC-BRAKE-PADS/DISC-BRAKE-PAD/p/M-91X9-Z",
+   "aplicabilidad": "Pastilla delantera semimetálica Hyundai Grand i10 GL/GL Mid/GLS/NS 2017-2023, motor 1.2 L 1248 cc (1.3 L 1250 en 2017) DOHC 16V. Mercado México.",
+   "motorVersion": "1.2L G4LA",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "creta",
+   "categoria": "Pastillas Tras.",
+   "años": [
+    2017,
+    2020
+   ],
+   "codigo": "BIO 8506-D2034",
+   "referencias": [
+    "FMSI 8506-D2034"
+   ],
+   "fuente": "Dacomsa Bioceramic BIO 8506-D2034",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/All-lines/BIOCERAMIC-BRAKE-PADS/DISC-BRAKE-PAD/p/BIO+8506-D2034",
+   "aplicabilidad": "Pastilla trasera Hyundai Creta GLS/GLS Premium/Limited 2017-2020, motor 1.6 L 1591 cc DOHC 16V. Mercado México.",
+   "motorVersion": "1.6L G4FG",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "i30",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2016,
+    2017
+   ],
+   "codigo": "SPC-9197-Z",
+   "referencias": [
+    "FMSI 9197-D1971"
+   ],
+   "fuente": "Dacomsa Fritec SPC-9197-Z",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/es/All-lines/FRITEC-DISC-BRAKE-PADS/DISC-BRAKE/p/SPC-9197-Z",
+   "aplicabilidad": "Pastilla delantera Hyundai Elantra GT (nombre de i30 en México/EE.UU.) 2016-2017, motor 2.0 L 1999 cc DOHC 16V; también Kia Forte 2017-2019. Mercado México.",
+   "motorVersion": "2.0L G4NA",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "porter",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2024
+   ],
+   "codigo": "WA11296",
+   "referencias": [
+    "28113-4F000"
+   ],
+   "fuente": "WIX WA11296",
+   "url": "https://www.wixfilters.com/en-mea/catalog/results/product.html/wa11296_wix.html",
+   "aplicabilidad": "Hyundai HR (Porter II) 2.5 16V Diesel CRDi Euro V, 96 kW, desde 01/2014; también H100 2.5 CRDi D4CB desde 01/2004. La línea 'Porter 2.5 CRDi' de la página es sólo 02/03-04/04, por eso se usa la entrada HR/H100. Dato catálogo WIX Medio Oriente/África; confirmar equivalencia HR=Porter en Chile.",
+   "marca": "hyundai"
+  },
+  {
+   "modelo": "kia-frontier",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "C 16 006",
+   "referencias": [
+    "28113-4E500"
+   ],
+   "fuente": "MANN-FILTER C 16 006",
+   "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/c16006_mann-filter.html",
+   "aplicabilidad": "Kia K-Serie K2500 2.5 CRDi (Euro 4), motor D4CB, 95 kW, desde 01/2010 (también Bongo III 2.9). Catálogo MANN internacional; K2500 es la denominación de exportación de la Frontier/Bongo.",
+   "marca": "hyundai"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "h-1",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sólo se hallaron tiendas europeas con OEM 39180-4A101 sin tabla de aplicación por motor/año; no se verificó D4CB."
+  },
+  {
+   "modelo": "h-1",
+   "categoria": "Termostato",
+   "motivo": "Fuentes encontradas (Denso DTM82240) cubren H-1 1997-2004 motores antiguos, no D4CB 2014+."
+  },
+  {
+   "modelo": "h-1",
+   "categoria": "Bomba Agua",
+   "motivo": "No se encontró página pública de fabricante con D4CB y años; presupuesto de consultas web agotado."
+  },
+  {
+   "modelo": "h-1",
+   "categoria": "Pastillas Tras.",
+   "motivo": "No investigado por falta de presupuesto de consultas web."
+  },
+  {
+   "modelo": "h-1",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "No se encontró fuente con D4CB; presupuesto agotado."
+  },
+  {
+   "modelo": "porter",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin fuente verificada para D4CB; presupuesto agotado."
+  },
+  {
+   "modelo": "porter",
+   "categoria": "Sensor Arbol Levas",
+   "motivo": "Sin fuente verificada para D4CB; presupuesto agotado."
+  },
+  {
+   "modelo": "porter",
+   "categoria": "Termostato",
+   "motivo": "Sin fuente verificada para D4CB; presupuesto agotado."
+  },
+  {
+   "modelo": "porter",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin fuente verificada; presupuesto agotado."
+  },
+  {
+   "modelo": "kia-frontier",
+   "categoria": "Filtro Cabina",
+   "motivo": "motordoctor.es lista FAA-HY22/97133-4F000 sólo para Porter, no para K2500/Frontier; no confirmado."
+  },
+  {
+   "modelo": "kia-frontier",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "Sin fuente verificada; presupuesto agotado."
+  },
+  {
+   "modelo": "kia-frontier",
+   "categoria": "Termostato",
+   "motivo": "Sin fuente verificada; presupuesto agotado."
+  },
+  {
+   "modelo": "elantra",
+   "categoria": "Termostato",
+   "motivo": "hyundaipartsdeal lista 25500-2E000/2E085/03HB0 pero sólo con rótulo 'DOHC-MPI/GDI', sin nombrar el motor (2.0 Nu vs 1.8); no se asignó motorVersion."
+  },
+  {
+   "modelo": "tucson",
+   "categoria": "Bomba Agua",
+   "motivo": "hyundaipartsdeal lista 25100-2E020 (2016-2021 DOHC-GDI), 25100-2S000 (2022-2026) etc., sin nombre de motor; normreeveshyundai indica 25100-2E020 para motores 1.8/2.0 sin tabla clara. No asignado."
+  },
+  {
+   "modelo": "elantra",
+   "categoria": "Bomba Agua",
+   "motivo": "Gates GWP8508 figura para Elantra AD 2.0 G4NA (australianonlinecarparts) pero sin años en la página."
+  },
+  {
+   "modelo": "tucson",
+   "categoria": "Pastillas Del.",
+   "motivo": "Dacomsa BIO 8614-D1295 (Tucson 2016) y BIO 9626-D2398 (Tucson 2021-2024) sin motor en la página; omitidos por regla de motorVersion."
+  },
+  {
+   "modelo": "tucson",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Dacomsa BIO 8428-D1813 (Tucson 2016-2019) sin motor en la página; omitido."
+  },
+  {
+   "modelo": "creta",
+   "categoria": "Pastillas Del.",
+   "motivo": "Dacomsa BIO 9049-D1815 (Creta 2018-2019) sin motor en la página; omitido."
+  },
+  {
+   "modelo": "santa-fe",
+   "categoria": "Pastillas Del.",
+   "motivo": "Dacomsa BIO 9439-D2198 es Santa Fe 2019-2020 2.0 L (Theta turbo) / 2.4 L; no coincide con G4FG/G4NA/G4FP del input."
+  },
+  {
+   "modelo": "sonata",
+   "categoria": "Pastillas Del.",
+   "motivo": "Dacomsa BIO 8614-D1295 lista Sonata 2015-2018 sin motor; omitido."
+  },
+  {
+   "modelo": "accent",
+   "categoria": "Pastillas Del.",
+   "motivo": "No se encontró fuente con motores G3LA/G4LA/G4LC; presupuesto agotado."
+  },
+  {
+   "modelo": "verna-accent",
+   "categoria": "Termostato",
+   "motivo": "No investigado; presupuesto de consultas web agotado."
+  },
+  {
+   "modelo": "atos-i10",
+   "categoria": "Filtro Aire",
+   "motivo": "No investigado; presupuesto agotado. Nota: el texto de motor del input (G4FA/G4FC) no corresponde a Atos/i10."
+  },
+  {
+   "modelo": "ioniq",
+   "categoria": "Filtro Aire",
+   "motivo": "No investigado; presupuesto agotado."
+  }
+ ]
+}
