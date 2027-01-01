@@ -1,0 +1,1098 @@
+{
+ "metadata": {
+  "tema": "VW Saveiro y Gol 1.6 EA111 / 1.6 MSI",
+  "fecha": "2027-01-01",
+  "notas": [
+   "Línea de tiempo de motores: 1.6 MSI EA211 llegó en la línea 2015 (Gol Rallye y Saveiro Cross; MANN muestra CNXA desde 03/14). Desde 2022 la Saveiro usa solo el 1.6 16V EA211 y Gol/Voyage pasan a solo 1.0 (autoo.com.br 09/02/2022). DS muestra Gol 1.6 8V EA111 hasta 2021 y Gol G8 1.6 MSI 2018-2022.",
+   "Códigos de motor vistos: EA111 = CCRA, CFZA, 'EA111 TEC/VHT'; MSI = CNXA (120 cv) y CWSA (110 cv).",
+   "Dacomsa es catálogo del mercado México; los años de Saveiro 1.6 8V 2018-2022 corresponden a México.",
+   "Los catálogos VW Economy no nombran el motor en frenos; los códigos de freno dependen de la medida de disco/versión."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "C 2295/2",
+   "referencias": [
+    "5Z0 129 620",
+    "6Y0 129 620"
+   ],
+   "fuente": "MANN-FILTER C 2295/2",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c2295/2_mann-filter.html",
+   "aplicabilidad": "Gol 1.6 8V Total Flex (G5/G6), motor CCRA, 76 kW, desde 07/08. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2013
+   ],
+   "codigo": "C 2295/2",
+   "referencias": [
+    "5Z0 129 620",
+    "6Y0 129 620"
+   ],
+   "fuente": "MANN-FILTER C 2295/2",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c2295/2_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 8V Totalflex (G5), motor CCRA, 77 kW, 09/09 a 12/13.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "C 2295/2",
+   "referencias": [
+    "5Z0 129 620",
+    "6Y0 129 620"
+   ],
+   "fuente": "MANN-FILTER C 2295/2",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c2295/2_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 8V Flex (Rock in Rio/Surf/Startline/Trendline), motor EA111 TEC/VHT, 76 kW, desde 01/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aire",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "C 21 014/1",
+   "referencias": [
+    "04E 129 620 A",
+    "04E 129 620 B"
+   ],
+   "fuente": "MANN-FILTER C 21 014/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/c21014/1_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 16V Flex (G6/Cross CE/Cross I-Motion) motor CNXA 88 kW desde 03/14, y Saveiro 1.6 MSI motor CWSA 81 kW desde 12/14 (la página también escribe 'EA111 CFZ' en esa fila). Sin filas de Gol en la página. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "W 712/53",
+   "referencias": [],
+   "fuente": "MANN-FILTER W 712/53",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/w712/53_mann-filter.html",
+   "aplicabilidad": "Gol 1.6 8V Total Flex (G5/G6), motor CCRA, 76 kW, desde 07/08. Página sin números OE. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2012,
+    2013
+   ],
+   "codigo": "W 712/53",
+   "referencias": [],
+   "fuente": "MANN-FILTER W 712/53",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/w712/53_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 8V Totalflex (G5), motor CCRA, 09/09 a 12/13.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "W 712/53",
+   "referencias": [],
+   "fuente": "MANN-FILTER W 712/53",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/w712/53_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 8V Flex (Rock in Rio/Surf/Startline/Trendline), motor EA111 TEC/VHT, desde 01/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "W 712/89",
+   "referencias": [],
+   "fuente": "MANN-FILTER W 712/89",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/w712/89_mann-filter.html",
+   "aplicabilidad": "Gol 1.6 16V DOHC (G6/Rallye/Rallye I-Motion), motor CNXA (EA211 1.6 MSI), 88 kW, desde 03/14. Página sin números OE. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "W 712/89",
+   "referencias": [],
+   "fuente": "MANN-FILTER W 712/89",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/w712/89_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 16V Flex (G6/Cross) motor CNXA desde 03/14, y Saveiro 1.6 MSI motor CWSA 81 kW desde 12/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aceite",
+   "años": [
+    2024,
+    2024
+   ],
+   "codigo": "HP-1002",
+   "referencias": [
+    "SO-1002"
+   ],
+   "fuente": "K&N HP-1002",
+   "url": "https://www.knfilters.com/oil-filters/volkswagen/saveiro/1.6l-l4-gas/2024",
+   "aplicabilidad": "Saveiro 2024 1.6L L4 gasolina, 'All Models' (en 2024 la Saveiro solo usa el 1.6 MSI). SO-1002 es la versión sin tuerca en la misma página.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2012
+   ],
+   "codigo": "CU 2545/1",
+   "referencias": [
+    "6Q0 820 367",
+    "6Q0 820 367 A",
+    "6Q0 820 367 B",
+    "6Q0 819 653"
+   ],
+   "fuente": "MANN-FILTER CU 2545/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545/1_mann-filter.html",
+   "aplicabilidad": "Gol 1.6 8V Total Flex (G5/G6) hasta 07/12, motor CCRA.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2013
+   ],
+   "codigo": "CU 2545/1",
+   "referencias": [
+    "6Q0 820 367",
+    "6Q0 820 367 A",
+    "6Q0 820 367 B",
+    "6Q0 819 653"
+   ],
+   "fuente": "MANN-FILTER CU 2545/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545/1_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 8V Totalflex (G5), motor CCRA, 09/09 a 12/13.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "CU 2545/1",
+   "referencias": [
+    "6Q0 820 367",
+    "6Q0 820 367 A",
+    "6Q0 820 367 B",
+    "6Q0 819 653"
+   ],
+   "fuente": "MANN-FILTER CU 2545/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545/1_mann-filter.html",
+   "aplicabilidad": "Gol 1.6 16V DOHC (G6/Rallye/Rallye I-Motion), motor CNXA, desde 03/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "CU 2545/1",
+   "referencias": [
+    "6Q0 820 367",
+    "6Q0 820 367 A",
+    "6Q0 820 367 B",
+    "6Q0 819 653"
+   ],
+   "fuente": "MANN-FILTER CU 2545/1",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545/1_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 16V Flex (G6/Cross CE/Cross I-Motion), motor CNXA, desde 03/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "CU 26 010/2",
+   "referencias": [
+    "6R0 819 653",
+    "6R0 820 367"
+   ],
+   "fuente": "MANN-FILTER CU 26 010/2",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26010/2_mann-filter.html",
+   "aplicabilidad": "Gol 1.6 8V Total Flex (G5/G6) desde 08/12, motor CCRA. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "CU 26 010/2",
+   "referencias": [
+    "6R0 819 653",
+    "6R0 820 367"
+   ],
+   "fuente": "MANN-FILTER CU 26 010/2",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26010/2_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 8V Flex (Rock in Rio/Surf/Startline/Trendline), motor EA111 TEC/VHT, desde 01/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2015,
+    2026
+   ],
+   "codigo": "CU 26 010/2",
+   "referencias": [
+    "6R0 819 653",
+    "6R0 820 367"
+   ],
+   "fuente": "MANN-FILTER CU 26 010/2",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu26010/2_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 MSI, motor CWSA, 81 kW, desde 12/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2012
+   ],
+   "codigo": "CU 2545",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2545",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545_mann-filter.html",
+   "aplicabilidad": "Gol 1.6 8V Total Flex (G5/G6) hasta 07/12, motor CCRA. OE no leídos (página cortada).",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2012,
+    2013
+   ],
+   "codigo": "CU 2545",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2545",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 8V Totalflex (G5), motor CCRA, 09/09 a 12/13.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2022
+   ],
+   "codigo": "CU 2545",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2545",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545_mann-filter.html",
+   "aplicabilidad": "Gol 1.6 16V DOHC (G6/Rallye/Rallye I-Motion), motor CNXA, desde 03/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Cabina",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "CU 2545",
+   "referencias": [],
+   "fuente": "MANN-FILTER CU 2545",
+   "url": "https://www.mann-filter.com/br-pt/catalogo/search-results/product.html/cu2545_mann-filter.html",
+   "aplicabilidad": "Saveiro 1.6 16V Flex (G6/Cross CE/Cross I-Motion), motor CNXA, desde 03/14. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "5Z0-129-620",
+   "referencias": [
+    "JZZ-129-620-C",
+    "JZZ-129-620-F",
+    "Fram CA9410",
+    "Tecfil ART6098"
+   ],
+   "fuente": "Volkswagen 5Z0-129-620",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy: 'Gol 1.6l' 2009>>. El catálogo no nombra el motor; 5Z0 corresponde al 1.6 8V (MANN C 2295/2 lista este OE).",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aire",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "5Z0-129-620",
+   "referencias": [
+    "JZZ-129-620-C",
+    "JZZ-129-620-F",
+    "Fram CA9410",
+    "Tecfil ART6098"
+   ],
+   "fuente": "Volkswagen 5Z0-129-620",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy: 'Saveiro 1.6l' 2010>>. Motor no nombrado; ver nota en Gol.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Filtro Aire",
+   "años": [
+    2017,
+    2022
+   ],
+   "codigo": "04E-129-620-B",
+   "referencias": [
+    "JZZ-129-620-D",
+    "Tecfil ARL6080"
+   ],
+   "fuente": "Volkswagen 04E-129-620-B",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy: 'Gol 1.6l' 2017>>. 04E = familia EA211 (MANN C 21 014/1 lista este OE para Saveiro 1.6 MSI).",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Filtro Aire",
+   "años": [
+    2017,
+    2026
+   ],
+   "codigo": "04E-129-620-B",
+   "referencias": [
+    "JZZ-129-620-D",
+    "Tecfil ARL6080"
+   ],
+   "fuente": "Volkswagen 04E-129-620-B",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy: 'Saveiro 1.6l' 2017>>.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Bujias",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "101-905-610-C",
+   "referencias": [
+    "JZZ-998-905",
+    "NGK BKR7ESB",
+    "Bosch 0241.245.660"
+   ],
+   "fuente": "Volkswagen 101-905-610-C",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy, 'Motores EA 111 (Jogo com 4 Velas)': Gol 2006>2017 (vela unitaria 101-905-610-C; juego Economy JZZ-998-905).",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Bujias",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "101-905-610-C",
+   "referencias": [
+    "JZZ-998-905",
+    "NGK BKR7ESB",
+    "Bosch 0241.245.660"
+   ],
+   "fuente": "Volkswagen 101-905-610-C",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy, 'Motores EA 111': Saveiro 2006>2017.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Bobina",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "032-905-106-D",
+   "referencias": [
+    "032-905-106-E",
+    "JZZ-905-106",
+    "Bosch F000.ZS0.209",
+    "NGK U2003",
+    "Marelli BI0017MM",
+    "Delphi CE20118",
+    "Gauss GC4210"
+   ],
+   "fuente": "Volkswagen 032-905-106-D",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy, 'Motores EA111': Gol 2003>2017.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Bobina",
+   "años": [
+    2012,
+    2017
+   ],
+   "codigo": "032-905-106-D",
+   "referencias": [
+    "032-905-106-E",
+    "JZZ-905-106",
+    "Bosch F000.ZS0.209",
+    "NGK U2003",
+    "Marelli BI0017MM",
+    "Delphi CE20118",
+    "Gauss GC4210"
+   ],
+   "fuente": "Volkswagen 032-905-106-D",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy, 'Motores EA111': Saveiro 2010>2017.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Bobina",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "5DA 358.000-171",
+   "referencias": [
+    "32905106",
+    "32905106B",
+    "32905106D",
+    "32905106E",
+    "32905106F"
+   ],
+   "fuente": "HELLA 5DA 358.000-171",
+   "url": "https://www.hella.com/forvia-com/assets/documents/Catalogo_General_Bobinas_HCSA_2025_SP.pdf",
+   "aplicabilidad": "Catálogo HELLA bobinas 09.2025: 'Jetta, Polo, Gol, CrossFox'. No indica motor ni años; se asigna al EA111 por los OE 032 905 106 (bobina EA111 según catálogo VW). Saveiro no aparece.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "DS 1867",
+   "referencias": [
+    "VW 04L906433A",
+    "VW 04L906433B",
+    "MTE 70591",
+    "TSA T080080"
+   ],
+   "fuente": "DS 1867",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1867",
+   "aplicabilidad": "Gol G6 Rallye 1.6 4cil 16v Flex 14>16, MSI.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2018,
+    2022
+   ],
+   "codigo": "DS 1867",
+   "referencias": [
+    "VW 04L906433A",
+    "VW 04L906433B",
+    "MTE 70591",
+    "TSA T080080"
+   ],
+   "fuente": "DS 1867",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1867",
+   "aplicabilidad": "Gol G8 1.6 4cil 16v Flex 18>22, MSI motor EA211.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "DS 1867",
+   "referencias": [
+    "VW 04L906433A",
+    "VW 04L906433B",
+    "MTE 70591",
+    "TSA T080080"
+   ],
+   "fuente": "DS 1867",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1867",
+   "aplicabilidad": "Saveiro G6 1.6 4cil 16v Flex 14>16, MSI. (La página no lista Saveiro G7/G8.)",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2012,
+    2015
+   ],
+   "codigo": "DS 1846",
+   "referencias": [
+    "VW 030906433K",
+    "Bosch 0261210208",
+    "MTE 70412",
+    "TSA T080025"
+   ],
+   "fuente": "DS 1846",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1846",
+   "aplicabilidad": "Gol G5 1.6 4cil 8v Flex 08>15 (sin nota de motor; 1.6 8V = EA111). Saveiro solo G3/G4 en esta página.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Sensor Cigueñal",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "DS 1847",
+   "referencias": [
+    "VW 041906433A",
+    "VDO 340215002R",
+    "MTE 70302",
+    "TSA T080037"
+   ],
+   "fuente": "DS 1847",
+   "url": "https://www.ds.ind.br/en/products/crankshaft-position-sensor-pms-ckp/1847",
+   "aplicabilidad": "Gol G5 1.6 4cil 8v Flex '08 >' (abierto). Alternativa a DS 1846 para el mismo motor; verificar conector/tipo. Fecha abierta en la página ('→'); año final inferido por el fin del motor en ese modelo.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "DS 1873",
+   "referencias": [
+    "VW 030907601E",
+    "VW 030907601D",
+    "VW 090907601E",
+    "Bosch 0986280453",
+    "MTE 7057",
+    "TSA T081007"
+   ],
+   "fuente": "DS 1873",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/1873",
+   "aplicabilidad": "Gol G5 1.6 8v 08>12, G6 1.6 8v 12>16, G7 1.6 8v 16>18, G8 1.6 8v 18>21, motor EA111.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "DS 1873",
+   "referencias": [
+    "VW 030907601E",
+    "VW 030907601D",
+    "VW 090907601E",
+    "Bosch 0986280453",
+    "MTE 7057",
+    "TSA T081007"
+   ],
+   "fuente": "DS 1873",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/1873",
+   "aplicabilidad": "Saveiro G5 1.6 8v Flex 09>14 y G6 1.6 8v Flex 14>16, motor EA111.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2016
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "VW 04C907601",
+    "VW 04C907601K",
+    "VW 04C907601L",
+    "MTE 70595",
+    "TSA T081031",
+    "Gauss GS9007",
+    "Facet 90793"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Gol G6 Rallye 1.6 4cil 16v Flex 14>16, MSI (EA211).",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2018,
+    2022
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "VW 04C907601",
+    "VW 04C907601K",
+    "VW 04C907601L",
+    "MTE 70595",
+    "TSA T081031",
+    "Gauss GS9007",
+    "Facet 90793"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Gol G8 1.6 4cil 16v Flex 18>22, MSI (EA211).",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Sensor Arbol Levas",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "DS 18115",
+   "referencias": [
+    "VW 04C907601",
+    "VW 04C907601K",
+    "VW 04C907601L",
+    "MTE 70595",
+    "TSA T081031",
+    "Gauss GS9007",
+    "Facet 90793"
+   ],
+   "fuente": "DS 18115",
+   "url": "https://www.ds.ind.br/en/products/camshaft-position-sensor-cmp/18115",
+   "aplicabilidad": "Saveiro G6 1.6 4cil 16v Flex, MSI, desde 2014 (abierto).",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2015
+   ],
+   "codigo": "BD9614",
+   "referencias": [],
+   "fuente": "Dacomsa BD9614",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en//BRAKE-ROTOR/p/BD9614",
+   "aplicabilidad": "Disco delantero ventilado 255,8 x 22 mm: Saveiro 2015 Cross 1.6 EA211 16V.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Disco Del.",
+   "años": [
+    2015,
+    2015
+   ],
+   "codigo": "BD9614",
+   "referencias": [],
+   "fuente": "Dacomsa BD9614",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en//BRAKE-ROTOR/p/BD9614",
+   "aplicabilidad": "Disco delantero ventilado 255,8 x 22 mm: Saveiro 2015 Highline/Startline/Trendline 1.6 EA111 8V.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Disco Del.",
+   "años": [
+    2013,
+    2013
+   ],
+   "codigo": "BD9614",
+   "referencias": [],
+   "fuente": "Dacomsa BD9614",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en//BRAKE-ROTOR/p/BD9614",
+   "aplicabilidad": "Disco delantero ventilado 255,8 x 22 mm: Gol 2013 Comfortline/GT/Trendline 1.6 L SOHC 8V (mercado México).",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Disco Del.",
+   "años": [
+    2018,
+    2022
+   ],
+   "codigo": "BD9611",
+   "referencias": [],
+   "fuente": "Dacomsa BD9611",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en//BRAKE-ROTOR/p/BD9611",
+   "aplicabilidad": "Disco delantero ventilado 280 x 22 mm: Saveiro 2018-2022 1.6 8V (CFZA/EA111), mercado México. Encabezado: Gol G6 2013-, Saveiro G6 2014-, Voyage G6 2013-.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Disco Del.",
+   "años": [
+    2018,
+    2022
+   ],
+   "codigo": "FR28039",
+   "referencias": [],
+   "fuente": "Dacomsa FR28039",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en/All-class/DISC-BRAKE-ROTORS/BRAKE-ROTOR/p/FR28039",
+   "aplicabilidad": "Disco delantero ventilado 280 x 22 mm: VW Saveiro 2018-2022, 1.6 8V CFZA/EA111 (Startline, Base, Doble Cabina, Robust).",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2013
+   ],
+   "codigo": "BD5298",
+   "referencias": [],
+   "fuente": "Dacomsa BD5298",
+   "url": "https://dacomsa.com/dacomsastorefront/dacomsa/en//BRAKE-ROTOR/p/BD5298",
+   "aplicabilidad": "Disco delantero ventilado 238,8 x 18 mm: Gol 1.6 L SOHC 8V 2009-2013 (Comfortline/GT/Trendline 2012-2013).",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Disco Del.",
+   "años": [
+    2013,
+    2021
+   ],
+   "codigo": "1S0-615-301-F",
+   "referencias": [
+    "JZZ-698-302-A (par 256 x 22 mm)"
+   ],
+   "fuente": "Volkswagen 1S0-615-301-F",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CAT_ECONOMY_REV16-V6(PRESS).pdf",
+   "aplicabilidad": "Catálogo VW Economy: Gol 2013>2017 (ed. 9) / 2013>> (ed. 8). El catálogo no nombra motor; medida 256 x 22 coincide con Dacomsa BD9614 para Gol 1.6 8V.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "1S0-615-301-F",
+   "referencias": [
+    "JZZ-698-302-A (par 256 x 22 mm)"
+   ],
+   "fuente": "Volkswagen 1S0-615-301-F",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Catálogo VW Economy ed. 8: Saveiro 2014>>. Motor no nombrado; Dacomsa BD9614 (misma medida) cubre Saveiro 2015 EA111.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2026
+   ],
+   "codigo": "1S0-615-301-F",
+   "referencias": [
+    "JZZ-698-302-A (par 256 x 22 mm)"
+   ],
+   "fuente": "Volkswagen 1S0-615-301-F",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Catálogo VW Economy ed. 8: Saveiro 2014>>. Motor no nombrado; Dacomsa BD9614 (misma medida) cubre Saveiro 2015 Cross EA211.",
+   "motorVersion": "1.6L MSI"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Disco Del.",
+   "años": [
+    2014,
+    2021
+   ],
+   "codigo": "5U0-615-301-D",
+   "referencias": [
+    "JZZ-698-302-F (par 280 x 22 mm)",
+    "TRW RCDI07820"
+   ],
+   "fuente": "Volkswagen 5U0-615-301-D",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Catálogo VW Economy: Saveiro 2014>2016 y 2017>>; Gol 2013>2016. Motor no nombrado; la medida 280 x 22 coincide con Dacomsa FR28039/BD9611 para Saveiro 1.6 8V.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "5U0-615-301-C",
+   "referencias": [
+    "JZZ-698-302-C (par 256 x 18 mm)",
+    "Fremax BD-5297"
+   ],
+   "fuente": "Volkswagen 5U0-615-301-C",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Catálogo VW Economy: Saveiro 2010>2016 (Gol 2009>>). Motor no nombrado (Saveiro 2012-2016 es mayormente 1.6 8V).",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Disco Del.",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "5U0-615-301-C",
+   "referencias": [
+    "JZZ-698-302-C (par 256 x 18 mm)",
+    "Fremax BD-5297"
+   ],
+   "fuente": "Volkswagen 5U0-615-301-C",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Catálogo VW Economy: Gol 2009>>. Motor no nombrado; el Gol también tuvo 1.0, verificar versión.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "gol",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2021
+   ],
+   "codigo": "5U0-698-151-B",
+   "referencias": [
+    "JZZ-698-151-AG",
+    "Cobreq N-286"
+   ],
+   "fuente": "Volkswagen 5U0-698-151-B",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Catálogo VW Economy: Gol 2012>> (Voyage 2012>>). Motor no nombrado; depende del disco/versión.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "5U0-698-151-B",
+   "referencias": [
+    "JZZ-698-151-AG",
+    "Cobreq N-286"
+   ],
+   "fuente": "Volkswagen 5U0-698-151-B",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Catálogo VW Economy: Saveiro 2012>2016. Motor no nombrado.",
+   "motorVersion": "1.6L EA111"
+  },
+  {
+   "marca": "volkswagen",
+   "modelo": "saveiro",
+   "categoria": "Pastillas Del.",
+   "años": [
+    2012,
+    2016
+   ],
+   "codigo": "5U0-698-151-A",
+   "referencias": [
+    "6N0-698-151-C",
+    "JZZ-698-151-AF",
+    "Cobreq N-288"
+   ],
+   "fuente": "Volkswagen 5U0-698-151-A",
+   "url": "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/pos-vendas/CATECONOMY_08_2020.pdf",
+   "aplicabilidad": "Catálogo VW Economy: Saveiro 2010>2016 (Gol 2009>>, Voyage 2009>>). Motor no nombrado.",
+   "motorVersion": "1.6L EA111"
+  }
+ ],
+ "unresolved": [
+  {
+   "modelo": "saveiro",
+   "categoria": "Termostato",
+   "motivo": "Ningún catálogo público legible encontrado (VW Economy no lo trae; DS no lo fabrica; MTE/Wahler solo en tiendas). Sin código para EA111 ni MSI."
+  },
+  {
+   "modelo": "saveiro",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin fuente de fabricante legible (catálogos Urba/SKF/Nakata son JS o no indexados). Sin código para EA111 ni MSI."
+  },
+  {
+   "modelo": "saveiro",
+   "categoria": "Bujias",
+   "motivo": "1.6 MSI: no se encontró código (catálogo Bosch velas/bobinas 2019 no carga; NGK Brasil es JS; Hella corta antes de VW)."
+  },
+  {
+   "modelo": "saveiro",
+   "categoria": "Bobina",
+   "motivo": "1.6 MSI: no se encontró código en catálogo de fabricante legible."
+  },
+  {
+   "modelo": "saveiro",
+   "categoria": "Pastillas Del.",
+   "motivo": "1.6 MSI: el catálogo VW Economy no distingue motor; no se asignó código al MSI."
+  },
+  {
+   "modelo": "saveiro",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Zapatas de tambor trasero 2012-2026 no encontradas (VW Economy solo tiene zapatas hasta 2006)."
+  },
+  {
+   "modelo": "gol",
+   "categoria": "Termostato",
+   "motivo": "Ningún catálogo público legible encontrado (VW Economy no lo trae; DS no lo fabrica; MTE/Wahler solo en tiendas). Sin código para EA111 ni MSI."
+  },
+  {
+   "modelo": "gol",
+   "categoria": "Bomba Agua",
+   "motivo": "Sin fuente de fabricante legible (catálogos Urba/SKF/Nakata son JS o no indexados). Sin código para EA111 ni MSI."
+  },
+  {
+   "modelo": "gol",
+   "categoria": "Bujias",
+   "motivo": "1.6 MSI: no se encontró código (catálogo Bosch velas/bobinas 2019 no carga; NGK Brasil es JS; Hella corta antes de VW)."
+  },
+  {
+   "modelo": "gol",
+   "categoria": "Bobina",
+   "motivo": "1.6 MSI: no se encontró código en catálogo de fabricante legible."
+  },
+  {
+   "modelo": "gol",
+   "categoria": "Pastillas Del.",
+   "motivo": "1.6 MSI: el catálogo VW Economy no distingue motor; no se asignó código al MSI."
+  },
+  {
+   "modelo": "gol",
+   "categoria": "Pastillas Tras.",
+   "motivo": "Zapatas de tambor trasero 2012-2026 no encontradas (VW Economy solo tiene zapatas hasta 2006)."
+  },
+  {
+   "modelo": "saveiro",
+   "categoria": "Sensor Cigueñal",
+   "motivo": "1.6 EA111: la página DS del CKP 8V (1846/1847) no lista Saveiro G5/G6; Saveiro MSI solo verificado 2014-2016."
+  },
+  {
+   "modelo": "gol",
+   "categoria": "Filtro Aire",
+   "motivo": "1.6 MSI en MANN: C 21 014/1 no lista Gol; solo OEM VW 04E-129-620-B."
+  },
+  {
+   "modelo": "saveiro",
+   "categoria": "Bobina",
+   "motivo": "1.6 EA111: Hella 5DA 358.000-171 lista solo Gol; para Saveiro solo OEM VW."
+  },
+  {
+   "modelo": "saveiro/gol",
+   "categoria": "Pastillas Tras.",
+   "motivo": "El catálogo VW Economy lista varios códigos juntos sin decir a qué modelo va cada uno, y la mayoría de las Saveiro usa tambor; no se aplica."
+  }
+ ]
+}

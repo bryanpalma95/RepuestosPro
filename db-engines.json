@@ -459,11 +459,13 @@
   "1.6L EA111 / 1.6L MSI": [
    {
     "id": "1-6l-ea111",
-    "label": "1.6L EA111"
+    "label": "1.6L EA111",
+    "code": "1.6 EA111"
    },
    {
     "id": "1-6l-msi",
-    "label": "1.6L MSI"
+    "label": "1.6L MSI",
+    "code": "1.6 MSI"
    }
   ],
   "1.6L F16D3 / 1.8L T18SED (Optra)": [
