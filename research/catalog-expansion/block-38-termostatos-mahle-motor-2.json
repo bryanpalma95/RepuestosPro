@@ -1,0 +1,71 @@
+{
+ "metadata": {
+  "block": 38,
+  "title": "Termostatos por código de motor, segunda pasada (catálogo oficial Mahle)",
+  "generatedAt": "2027-01-01",
+  "market": "Chile",
+  "status": "research-candidates",
+  "method": "Búsqueda por código de motor en el catálogo Mahle (TecDoc) y lectura de la ficha de termostato por tipo de vehículo. Solo generación y años que la ficha cubre.",
+  "constraints": [
+   "Nada desde memoria.",
+   "Mahle no lista bombas de agua para estos vehículos."
+  ]
+ },
+ "candidates": [
+  {
+   "marca": "suzuki",
+   "modelo": "grand-vitara",
+   "categoria": "Termostato",
+   "años": [
+    2018,
+    2019
+   ],
+   "codigo": "TX 85 82",
+   "referencias": [],
+   "fuente": "Mahle TX 85 82",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=31383&typeNumber=31383",
+   "aplicabilidad": "Catálogo Mahle: Grand Vitara II (JT) 2.4 J24B desde 01/2009 y 1.6 M16A 04/2005-02/2015, 82 °C sin junta",
+   "motorContiene": "J24B"
+  },
+  {
+   "marca": "suzuki",
+   "modelo": "grand-nomade",
+   "categoria": "Termostato",
+   "años": [
+    2018,
+    2019
+   ],
+   "codigo": "TX 85 82",
+   "referencias": [],
+   "fuente": "Mahle TX 85 82",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=31383&typeNumber=31383",
+   "aplicabilidad": "Catálogo Mahle: Grand Vitara II (JT) 2.4 J24B desde 01/2009 y 1.6 M16A 04/2005-02/2015, 82 °C sin junta",
+   "motorContiene": "J24B"
+  },
+  {
+   "marca": "chevrolet",
+   "modelo": "captiva",
+   "categoria": "Termostato",
+   "años": [
+    2011,
+    2018
+   ],
+   "codigo": "TX 122 82",
+   "referencias": [],
+   "fuente": "Mahle TX 122 82",
+   "url": "https://web.tecalliance.net/mahle-catalog/en/parts/cars/assigned?assemblyGroupId=100094&targetId=9538&typeNumber=9538",
+   "aplicabilidad": "Catálogo Mahle: Captiva (C100, C140) 2.4 LE5 desde 03/2011, 82 °C con junta; el 2.2 diésel Z22D1 y el 1.5T no están revisados",
+   "motorContiene": "LE5"
+  }
+ ],
+ "unresolved": [
+  {
+   "tema": "Sin termostato en Mahle",
+   "detalle": "Mazda 2.5 PY-VPS (CX-5 KF) y Nissan 2.4 KA24DE (D22): la ficha no muestra termostato."
+  },
+  {
+   "tema": "Otra generación o motor distinto",
+   "detalle": "Fiat 1.4 Fire europeo (Grande Punto), Opel C16SE (Astra F), Nissan QR25DE (X-Trail T31, dos piezas), HR16DE (Juke), Mitsubishi 4G64 (L200 K7), Hyundai D4BH (Terracan), D4HB y G4KJ (Santa Fe III), Suzuki K14C (Vitara LY, dos piezas) y M15A (Swift III): la ficha no calza con la generación o el motor de los autos del catálogo con el dato pendiente."
+  }
+ ]
+}
