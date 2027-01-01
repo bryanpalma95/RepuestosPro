@@ -256,6 +256,7 @@ function showDetail(v){
     h += '</div></div>'
     if(v.crossNote)h+='<div class="cross">'+v.crossNote+'</div>';
     document.getElementById('detailHeader').innerHTML=h;
+    const yearRow=document.querySelector('#detailHeader .year-row');const yearOn=yearRow&&yearRow.querySelector?yearRow.querySelector('.year-chip.on'):null;if(yearOn&&typeof yearOn.offsetLeft==='number')yearRow.scrollLeft=Math.max(0,yearOn.offsetLeft-(yearRow.clientWidth-yearOn.clientWidth)/2);
     let c='';
     for(const cat in v.categories){
         v.categories[cat].forEach(p0=>{

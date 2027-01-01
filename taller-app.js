@@ -135,13 +135,15 @@
         const completed = steps.filter(function (step) { return step.count > 0; }).length;
         els.onboardingProgressText.textContent = completed === steps.length ? 'Configuración esencial completada' : completed + ' de ' + steps.length + ' pasos listos';
         els.onboardingProgressBar.style.width = String((completed / steps.length) * 100) + '%';
+        const nextIndex = steps.findIndex(function (step) { return step.count === 0; });
         els.onboardingSteps.innerHTML = steps.map(function (step, index) {
             const complete = step.count > 0;
-            return '<article class="onboarding-step" data-complete="' + complete + '">' +
+            const next = index === nextIndex;
+            return '<article class="onboarding-step" data-complete="' + complete + '" data-next="' + next + '">' +
                 '<span class="onboarding-step-number">' + (complete ? '✓' : index + 1) + '</span>' +
                 '<h3>' + step.title + '</h3><p>' + step.copy + '</p>' +
                 '<span class="step-status">' + (complete ? step.count + ' registro' + (step.count === 1 ? ' listo' : 's listos') : 'Pendiente') + '</span>' +
-                '<button type="button" class="button ' + (complete ? 'secondary' : 'primary') + '" data-action="' + step.action + '">' + (complete ? 'Agregar otro' : step.button) + '</button></article>';
+                '<button type="button" class="button ' + (next ? 'primary' : 'secondary') + '" data-action="' + step.action + '">' + (complete ? 'Agregar otro' : step.button) + '</button></article>';
         }).join('');
         els.onboardingPanel.hidden = onboardingIsDismissed();
     }
